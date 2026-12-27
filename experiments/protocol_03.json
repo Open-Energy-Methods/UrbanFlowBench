@@ -1,0 +1,13 @@
+{
+  "grids": {"coarse":[11,5,16,10,11],"medium":[14,7,20,14,14],"fine":[17,9,24,18,17]},
+  "expansion": [14,22],
+  "inlets":["measured","equilibrium"],
+  "domains":["empty","building"],
+  "steps":1000,
+  "write_interval":200,
+  "residual_window":50,
+  "residual_limit":0.001,
+  "flux_limit":0.00001,
+  "checkpoint_limit":0.01,
+  "U_H":4.491
+}
