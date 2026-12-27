@@ -9,25 +9,49 @@ from pathlib import Path
 
 from audit import ROOT
 from drift import field, numbers
-from experiment import DATA, FIELDS, NX, NY, NZ, SPEC, N, Z, inlet, input_hashes, linear
+from experiment import DATA, FIELDS, NX, NY, SPEC, Z, inlet, input_hashes, linear
 
 ARCHIVE = ROOT / "results" / "transport"
 T = SPEC["iterations"]
 T0 = T - SPEC["write_interval"]
 RES = ("Ux", "Uy", "Uz", "p", "k", "epsilon")
-# x intervals start at -0.84 and have length 0.04 m.
-XS, YS = (0, 20, NX - 1), (0, NY // 2, NY - 1)
 LOW, HIGH = SPEC["height_range_m"]
-LEVELS = [i for i, z in enumerate(Z) if LOW <= z <= HIGH]
 MEASURED = [row for row in DATA if LOW <= row[0] <= HIGH]
-# The two extra profiles bracket x=0 at y=0 for height interpolation.
-PROBES = {(x, y, i) for x in XS for y in YS for i in LEVELS}
-PLANE = {(x, NY // 2, i) for x in (20, 21) for i in range(LEVELS[0], LEVELS[-1] + 2)}
-KEYS = sorted(PROBES | PLANE)
 
 
-def check_order(case):
-    """Check that the sampled cells own the expected vertices, from mesh connectivity."""
+class Grid:
+    """Sampling layout shared by the v0.2 reference and v0.2.1 grid checks."""
+
+    def __init__(self, nx, ny, z):
+        self.nx, self.ny, self.z = nx, ny, z
+        self.n = nx * ny * len(z)
+        self.x = [round(-0.84 + 2.48 * (i + 0.5) / nx, 14) for i in range(nx)]
+        left = max(j for j, x in enumerate(self.x) if x < 0)
+        self.xs = (0, left, nx - 1)
+        self.ys = (0, ny // 2, ny - 1)
+        self.levels = [i for i, h in enumerate(z) if LOW <= h <= HIGH]
+        self.probes = {(x, y, i) for x in self.xs for y in self.ys for i in self.levels}
+        self.plane_levels = range(self.levels[0], self.levels[-1] + 2)
+        plane = {(x, ny // 2, i) for x in (left, left + 1) for i in self.plane_levels}
+        self.keys = sorted(self.probes | plane)
+
+    def centre(self, samples, z, j):
+        left = self.xs[1]
+        xs = self.x[left : left + 2]
+        values = [
+            linear(
+                0.0, xs, [samples[x, self.ny // 2, i][3 + j] for x in (left, left + 1)]
+            )
+            for i in self.plane_levels
+        ]
+        return linear(z, [self.z[i] for i in self.plane_levels], values)
+
+
+BASE = Grid(NX, NY, Z)
+XS, YS, LEVELS, PROBES, KEYS = BASE.xs, BASE.ys, BASE.levels, BASE.probes, BASE.keys
+
+
+def check_order(case, grid=BASE):
     mesh = case / "constant/polyMesh"
     points = [
         tuple(map(float, p.split()))
@@ -36,7 +60,7 @@ def check_order(case):
         )
     ]
     faces = re.findall(r"^4\(([^()]+)\)$", (mesh / "faces").read_text(), re.MULTILINE)
-    cells = {x + NX * (y + NY * i): (x, y, i) for x, y, i in KEYS}
+    cells = {x + grid.nx * (y + grid.ny * i): (x, y, i) for x, y, i in grid.keys}
     vertices = {c: set() for c in cells}
     for side in ("owner", "neighbour"):
         labels = (
@@ -47,7 +71,7 @@ def check_order(case):
             if idx in cells:
                 vertices[idx].update(map(int, face.split()))
     for c, (x, y, i) in cells.items():
-        expected = [-0.84 + 0.04 * (x + 0.5), -0.84 + 1.68 * (y + 0.5) / NY, Z[i]]
+        expected = [grid.x[x], -0.84 + 1.68 * (y + 0.5) / grid.ny, grid.z[i]]
         if len(vertices[c]) != 8:
             raise ValueError(f"Vertex count for {c}")
         coords = zip(*(points[p] for p in vertices[c]))
@@ -55,34 +79,48 @@ def check_order(case):
             raise ValueError(f"Unexpected cell order at {c}")
 
 
-def snapshot(case, step, name):
+def check_velocity(text, count):
+    """Check all internal vector components, including the unscored vertical one."""
+    rows = (
+        text.split("internalField", 1)[1]
+        .split("\n(\n", 1)[1]
+        .split("\n)", 1)[0]
+        .splitlines()
+    )
+    if len(rows) != count:
+        raise ValueError("Invalid velocity count")
+    peak = 0.0
+    for line in rows:
+        u, v, w = map(float, line.strip().strip("()").split())
+        if not all(map(math.isfinite, (u, v, w))):
+            raise ValueError("Nonfinite velocity")
+        peak = max(peak, abs(v))
+    return peak
+
+
+def snapshot(case, step, name, grid=BASE, prescribed=inlet):
     columns = []
     folder = case / str(step)
     for j, key in enumerate(FIELDS):
         txt = (folder / key).read_text()
-        xs = numbers(txt.split("internalField", 1)[1], N)
-        if key != "U" and min(xs) <= 0:
+        xs = numbers(txt.split("internalField", 1)[1], grid.n)
+        if key == "U":
+            peak_uy = check_velocity(txt, grid.n)
+        elif min(xs) <= 0:
             raise ValueError(f"Nonpositive {key} at {step}")
-        for n, val in enumerate(field(txt, "inlet", NZ * NY)):
-            if not math.isclose(val, inlet(name, Z[n // NY])[j], rel_tol=1e-8):
+        for n, val in enumerate(field(txt, "inlet", len(grid.z) * grid.ny)):
+            if not math.isclose(
+                val, prescribed(name, grid.z[n // grid.ny])[j], rel_tol=1e-8
+            ):
                 raise ValueError(f"Inlet mismatch at face {n} for {key}")
         columns.append(xs)
-    v = [
-        float(line.split()[1])
-        for line in (folder / "U")
-        .read_text()
-        .split("internalField", 1)[1]
-        .split("\n(\n", 1)[1]
-        .split("\n)", 1)[0]
-        .splitlines()
-    ]
-    if len(v) != N or not all(map(math.isfinite, v)):
-        raise ValueError("Invalid spanwise component")
     data = {
-        key: tuple(col[key[0] + NX * (key[1] + NY * key[2])] for col in columns)
-        for key in KEYS
+        key: tuple(
+            col[key[0] + grid.nx * (key[1] + grid.ny * key[2])] for col in columns
+        )
+        for key in grid.keys
     }
-    return data, max(map(abs, v))
+    return data, peak_uy
 
 
 def residuals(log):
@@ -108,23 +146,26 @@ def residuals(log):
     return values
 
 
-def extract(case, out, name):
+def extract(case, out, name, grid=BASE, prescribed=inlet):
     if (case / "variant").read_text().strip() != name:
         raise ValueError("Case identity mismatch")
-    check_order(case)
+    check_order(case, grid)
     mesh = (case / "log.checkMesh").read_text()
     log = (case / "log.simpleFoam").read_text()
-    if "Mesh OK." not in mesh or not re.search(rf"cells:\s+{N}\b", mesh):
+    if "Mesh OK." not in mesh or not re.search(rf"cells:\s+{grid.n}\b", mesh):
         raise ValueError("Missing mesh acceptance")
-    first, _ = snapshot(case, T0, name)
-    final, uy = snapshot(case, T, name)
+    first, _ = snapshot(case, T0, name, grid, prescribed)
+    final, uy = snapshot(case, T, name, grid, prescribed)
     phi = (case / str(T) / "phi").read_text()
-    qin, qout = -sum(field(phi, "inlet", NZ * NY)), sum(field(phi, "outlet", NZ * NY))
+    qin, qout = (
+        -sum(field(phi, "inlet", len(grid.z) * grid.ny)),
+        sum(field(phi, "outlet", len(grid.z) * grid.ny)),
+    )
     evidence = {
         "case": name,
         "input_sha256": input_hashes(case),
         "solver_build": re.search(r"^Build\s*:\s*(.+)$", log, re.MULTILINE)[1],
-        "cells": N,
+        "cells": grid.n,
         "peak_abs_Uy_m_s": uy,
         "q_in": qin,
         "q_out": qout,
@@ -140,11 +181,11 @@ def extract(case, out, name):
         writer.writerow(
             ["ix", "iy", "iz", *(f"{key}_{step}" for step in (T0, T) for key in FIELDS)]
         )
-        for point in KEYS:
+        for point in grid.keys:
             writer.writerow([*point, *first[point], *final[point]])
 
 
-def read(folder):
+def read(folder, grid=BASE):
     with (folder / "samples.csv").open() as stream:
         reader = csv.reader(stream)
         if next(reader) != [
@@ -166,23 +207,22 @@ def read(folder):
             ):
                 raise ValueError("Bad sample")
             samples[pos] = values
-    if set(samples) != set(KEYS):
+    if set(samples) != set(grid.keys):
         raise ValueError("Missing or unexpected probes")
     return samples, json.loads((folder / "run.json").read_text())
 
 
 def centre(samples, z, j):
-    levels = range(LEVELS[0], LEVELS[-1] + 2)
-    values = [
-        (samples[20, NY // 2, i][3 + j] + samples[21, NY // 2, i][3 + j]) / 2
-        for i in levels
-    ]
-    return linear(z, [Z[i] for i in levels], values)
+    return BASE.centre(samples, z, j)
 
 
-def score(name, samples, run):
+def score(name, samples, run, grid=BASE, prescribed=inlet):
     lim = SPEC["limits"]
-    if run["case"] != name or run["cells"] != N or tuple(run["residual_order"]) != RES:
+    if (
+        run["case"] != name
+        or run["cells"] != grid.n
+        or tuple(run["residual_order"]) != RES
+    ):
         raise ValueError("Mismatched metadata")
     residual = run["residuals"]
     if set(residual) != {
@@ -202,17 +242,18 @@ def score(name, samples, run):
     for j, key in enumerate(FIELDS):
 
         def error(point, change=False, j=j):
-            target = inlet(name, Z[point[2]])[j]
+            target = prescribed(name, grid.z[point[2]])[j]
             row = samples[point]
             return 100 * abs(row[j + 3] - (row[j] if change else target)) / target
 
-        peak = max(sorted(PROBES), key=error)
+        peak = max(sorted(grid.probes), key=error)
         drift[key] = error(peak)
         worst[key] = list(peak)
-        changes[key] = max(error(pt, True) for pt in PROBES)
+        changes[key] = max(error(pt, True) for pt in grid.probes)
         if j < 2:
             tunnel[key] = max(
-                100 * abs(centre(samples, r[0], j) / r[j + 1] - 1) for r in MEASURED
+                100 * abs(grid.centre(samples, r[0], j) / r[j + 1] - 1)
+                for r in MEASURED
             )
     checks = {
         "residual": max(maxima.values()) <= lim["initial_residual"],

@@ -2,13 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.2 · Five 3D empty-domain runs completed. Neither inlet qualified for the building study.** Prescribing measured velocity and turbulent kinetic energy reduced the worst k error at the future building location from 68.55% to 22.75%. The limit was 20%. The prescribed profile also changed too much downstream.
+**v0.2.1 · Neither shear-based inlet qualified.** Six new OpenFOAM runs tested grid resolution, dissipation and ground roughness in an empty tunnel. The five-point shear estimate reduced the worst discrepancy in turbulent kinetic energy (k) at the future building location from 22.75% to 20.77%. The limit was 20%. Across the tunnel its peak k drift reached 27.09% against a 10% limit.
 
-![Comparison of equilibrium and measured inlet conditions at the future building location](results/transport/plane.svg)
+![Comparison of profile reconstruction and drift in the empty domain](results/sensitivity/profiles.svg)
 
-[Results and decision](docs/RESULTS_02.md) · [Frozen criteria](docs/PROTOCOL_02.md) · [Reproduce the runs](docs/REPRODUCE_02.md) · [Study plan](docs/PLAN.md)
+[Results and decision](docs/RESULTS_021.md) · [Frozen protocol](docs/PROTOCOL_021.md) · [Reproduce the runs](docs/REPRODUCE_021.md) · [Study plan](docs/PLAN.md)
 
-The [v0.1 pilot](docs/PILOT.md) showed that finer spacing near the ground reduced dissipation drift. The new comparison asks whether an inlet that travels well also reproduces the tunnel observations.
+The [pilot](docs/PILOT.md) tested near-ground spacing. The [five v0.2 runs](docs/RESULTS_02.md) showed why inlet preservation and reconstruction need separate checks. The same approach measurements prescribe the inlet and supply the reconstruction target. Predictive building studies remain on hold.
 
 ## Wind-tunnel evidence
 
@@ -31,9 +31,11 @@ python -m unittest discover -s tests -v
 python audit.py --check
 python transport.py
 python transport_plot.py
+python sensitivity_report.py
+python sensitivity_plot.py
 ~~~
 
-The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_02.md) reproduce the separate 3D solver runs.
+The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six new CFD runs.
 
 ## What this does not show
 

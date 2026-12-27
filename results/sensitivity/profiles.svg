@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="590" viewBox="0 0 1060 590">
+<title>Case A empty domain, three inlet prescriptions on the medium grid</title>
+<desc>Left, signed k errors at the future building centre. Right, maximum profile drift across the domain, with each field’s limit.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="40" text-anchor="start" fill="#162d42" font-size="26" font-weight="700">Can the inlet profile survive the empty tunnel?</text>
+<text x="32" y="68" text-anchor="start" fill="#4d6175" font-size="16" font-weight="400">AIJ Case A   /   55,924 cells   /   Same inlet U and k, three estimates of dissipation</text>
+<path d="M34 101 l32 0" fill="none" stroke="#33455d" stroke-width="4" stroke-dasharray="none"/>
+<text x="75" y="106" text-anchor="start" fill="#162d42" font-size="16" font-weight="400">Length scale</text>
+<path d="M240 101 l32 0" fill="none" stroke="#bd520b" stroke-width="4" stroke-dasharray="7 4"/>
+<text x="281" y="106" text-anchor="start" fill="#162d42" font-size="16" font-weight="400">3-point shear</text>
+<path d="M446 101 l32 0" fill="none" stroke="#00756b" stroke-width="4" stroke-dasharray="none"/>
+<text x="487" y="106" text-anchor="start" fill="#162d42" font-size="16" font-weight="400">5-point shear</text>
+<path d="M32 125 l996 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="161" text-anchor="start" fill="#162d42" font-size="19" font-weight="700">At the building location</text>
+<text x="32" y="185" text-anchor="start" fill="#4d6175" font-size="15" font-weight="400">Signed k error (%) at 17 heights, x = y = 0</text>
+<text x="563" y="161" text-anchor="start" fill="#162d42" font-size="19" font-weight="700">Across the domain</text>
+<text x="563" y="185" text-anchor="start" fill="#4d6175" font-size="15" font-weight="400">Peak absolute drift (%) from the prescribed inlet</text>
+<text x="74" y="490.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">10</text>
+<path d="M85 485.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="454.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">50</text>
+<path d="M85 449.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="409.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">100</text>
+<path d="M85 404.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="355.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">160</text>
+<path d="M85 350.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="319.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">200</text>
+<path d="M85 314.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="274.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">250</text>
+<path d="M85 269.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="229.0" text-anchor="end" fill="#4d6175" font-size="14" font-weight="400">300</text>
+<path d="M85 224.0 l410 0" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="208" text-anchor="end" fill="#4d6175" font-size="13" font-weight="400">mm</text>
+<path d="M142 224 l0 270" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="142" y="516" text-anchor="middle" fill="#4d6175" font-size="14" font-weight="400">-20</text>
+<path d="M242 224 l0 270" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="242" y="516" text-anchor="middle" fill="#4d6175" font-size="14" font-weight="400">-10</text>
+<path d="M342 224 l0 270" fill="none" stroke="#4d6175" stroke-width="1" stroke-dasharray="none"/>
+<text x="342" y="516" text-anchor="middle" fill="#4d6175" font-size="14" font-weight="400">0</text>
+<path d="M442 224 l0 270" fill="none" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="442" y="516" text-anchor="middle" fill="#4d6175" font-size="14" font-weight="400">10</text>
+<path d="M142 224 l0 270" fill="none" stroke="#984455" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="114.48" cy="485.00" r="3.3" fill="#33455d"/>
+<circle cx="154.25" cy="476.00" r="3.3" fill="#33455d"/>
+<circle cx="206.43" cy="458.00" r="3.3" fill="#33455d"/>
+<circle cx="236.93" cy="440.00" r="3.3" fill="#33455d"/>
+<circle cx="264.17" cy="422.00" r="3.3" fill="#33455d"/>
+<circle cx="316.95" cy="404.00" r="3.3" fill="#33455d"/>
+<circle cx="307.02" cy="386.00" r="3.3" fill="#33455d"/>
+<circle cx="339.81" cy="368.00" r="3.3" fill="#33455d"/>
+<circle cx="348.32" cy="350.00" r="3.3" fill="#33455d"/>
+<circle cx="369.81" cy="345.50" r="3.3" fill="#33455d"/>
+<circle cx="354.54" cy="341.00" r="3.3" fill="#33455d"/>
+<circle cx="377.29" cy="332.00" r="3.3" fill="#33455d"/>
+<circle cx="372.51" cy="323.00" r="3.3" fill="#33455d"/>
+<circle cx="381.92" cy="305.00" r="3.3" fill="#33455d"/>
+<circle cx="402.43" cy="287.00" r="3.3" fill="#33455d"/>
+<circle cx="441.26" cy="269.00" r="3.3" fill="#33455d"/>
+<circle cx="457.69" cy="224.00" r="3.3" fill="#33455d"/>
+<polyline points="114.48,485.00 154.25,476.00 206.43,458.00 236.93,440.00 264.17,422.00 316.95,404.00 307.02,386.00 339.81,368.00 348.32,350.00 369.81,345.50 354.54,341.00 377.29,332.00 372.51,323.00 381.92,305.00 402.43,287.00 441.26,269.00 457.69,224.00" fill="none" stroke-width="2.6" stroke="#33455d" stroke-dasharray="none"/>
+<circle cx="128.18" cy="485.00" r="3.3" fill="#bd520b"/>
+<circle cx="164.21" cy="476.00" r="3.3" fill="#bd520b"/>
+<circle cx="206.94" cy="458.00" r="3.3" fill="#bd520b"/>
+<circle cx="223.47" cy="440.00" r="3.3" fill="#bd520b"/>
+<circle cx="235.02" cy="422.00" r="3.3" fill="#bd520b"/>
+<circle cx="270.60" cy="404.00" r="3.3" fill="#bd520b"/>
+<circle cx="246.99" cy="386.00" r="3.3" fill="#bd520b"/>
+<circle cx="264.48" cy="368.00" r="3.3" fill="#bd520b"/>
+<circle cx="260.26" cy="350.00" r="3.3" fill="#bd520b"/>
+<circle cx="276.97" cy="345.50" r="3.3" fill="#bd520b"/>
+<circle cx="260.31" cy="341.00" r="3.3" fill="#bd520b"/>
+<circle cx="275.46" cy="332.00" r="3.3" fill="#bd520b"/>
+<circle cx="265.97" cy="323.00" r="3.3" fill="#bd520b"/>
+<circle cx="264.67" cy="305.00" r="3.3" fill="#bd520b"/>
+<circle cx="273.84" cy="287.00" r="3.3" fill="#bd520b"/>
+<circle cx="299.42" cy="269.00" r="3.3" fill="#bd520b"/>
+<circle cx="294.79" cy="224.00" r="3.3" fill="#bd520b"/>
+<polyline points="128.18,485.00 164.21,476.00 206.94,458.00 223.47,440.00 235.02,422.00 270.60,404.00 246.99,386.00 264.48,368.00 260.26,350.00 276.97,345.50 260.31,341.00 275.46,332.00 265.97,323.00 264.67,305.00 273.84,287.00 299.42,269.00 294.79,224.00" fill="none" stroke-width="2.6" stroke="#bd520b" stroke-dasharray="7 4"/>
+<circle cx="134.29" cy="485.00" r="3.3" fill="#00756b"/>
+<circle cx="170.84" cy="476.00" r="3.3" fill="#00756b"/>
+<circle cx="213.23" cy="458.00" r="3.3" fill="#00756b"/>
+<circle cx="228.70" cy="440.00" r="3.3" fill="#00756b"/>
+<circle cx="239.17" cy="422.00" r="3.3" fill="#00756b"/>
+<circle cx="273.95" cy="404.00" r="3.3" fill="#00756b"/>
+<circle cx="249.56" cy="386.00" r="3.3" fill="#00756b"/>
+<circle cx="266.62" cy="368.00" r="3.3" fill="#00756b"/>
+<circle cx="262.08" cy="350.00" r="3.3" fill="#00756b"/>
+<circle cx="278.75" cy="345.50" r="3.3" fill="#00756b"/>
+<circle cx="261.99" cy="341.00" r="3.3" fill="#00756b"/>
+<circle cx="277.05" cy="332.00" r="3.3" fill="#00756b"/>
+<circle cx="267.42" cy="323.00" r="3.3" fill="#00756b"/>
+<circle cx="265.84" cy="305.00" r="3.3" fill="#00756b"/>
+<circle cx="274.69" cy="287.00" r="3.3" fill="#00756b"/>
+<circle cx="299.93" cy="269.00" r="3.3" fill="#00756b"/>
+<circle cx="294.61" cy="224.00" r="3.3" fill="#00756b"/>
+<polyline points="134.29,485.00 170.84,476.00 213.23,458.00 228.70,440.00 239.17,422.00 273.95,404.00 249.56,386.00 266.62,368.00 262.08,350.00 278.75,345.50 261.99,341.00 277.05,332.00 267.42,323.00 265.84,305.00 274.69,287.00 299.93,269.00 294.61,224.00" fill="none" stroke-width="2.6" stroke="#00756b" stroke-dasharray="none"/>
+<text x="32" y="559" text-anchor="start" fill="#984455" font-size="15" font-weight="400">Dashed vertical line marks the −20% threshold.</text>
+<text x="563" y="250" text-anchor="start" fill="#162d42" font-size="15" font-weight="700">Velocity U</text>
+<text x="563" y="272" text-anchor="start" fill="#4d6175" font-size="14" font-weight="400">Limit 5%</text>
+<path d="M686 230 l93.89619218652233 0" fill="none" stroke="#33455d" stroke-width="13" stroke-dasharray="none"/>
+<text x="789.8961921865223" y="235" text-anchor="start" fill="#33455d" font-size="14" font-weight="700">17.88</text>
+<path d="M686 253 l71.64151524018723 0" fill="none" stroke="#bd520b" stroke-width="13" stroke-dasharray="none"/>
+<text x="767.6415152401872" y="258" text-anchor="start" fill="#bd520b" font-size="14" font-weight="700">13.65</text>
+<path d="M686 276 l71.79702876283102 0" fill="none" stroke="#00756b" stroke-width="13" stroke-dasharray="none"/>
+<text x="767.797028762831" y="281" text-anchor="start" fill="#00756b" font-size="14" font-weight="700">13.68</text>
+<path d="M712.25 219 l0 68" fill="none" stroke="#162d42" stroke-width="2" stroke-dasharray="none"/>
+<text x="563" y="350" text-anchor="start" fill="#162d42" font-size="15" font-weight="700">Energy k</text>
+<text x="563" y="372" text-anchor="start" fill="#4d6175" font-size="14" font-weight="400">Limit 10%</text>
+<path d="M686 330 l121.46068791412505 0" fill="none" stroke="#33455d" stroke-width="13" stroke-dasharray="none"/>
+<text x="817.4606879141251" y="335" text-anchor="start" fill="#33455d" font-size="14" font-weight="700">23.14</text>
+<path d="M686 353 l142.21598309334294 0" fill="none" stroke="#bd520b" stroke-width="13" stroke-dasharray="none"/>
+<text x="838.215983093343" y="358" text-anchor="start" fill="#bd520b" font-size="14" font-weight="700">27.09</text>
+<path d="M686 376 l142.2250370059071 0" fill="none" stroke="#00756b" stroke-width="13" stroke-dasharray="none"/>
+<text x="838.2250370059071" y="381" text-anchor="start" fill="#00756b" font-size="14" font-weight="700">27.09</text>
+<path d="M738.5 319 l0 68" fill="none" stroke="#162d42" stroke-width="2" stroke-dasharray="none"/>
+<text x="563" y="450" text-anchor="start" fill="#162d42" font-size="15" font-weight="700">Dissipation ε</text>
+<text x="563" y="472" text-anchor="start" fill="#4d6175" font-size="14" font-weight="400">Limit 15%</text>
+<path d="M686 430 l277.42931773843804 0" fill="none" stroke="#33455d" stroke-width="13" stroke-dasharray="none"/>
+<text x="973.429317738438" y="435" text-anchor="start" fill="#33455d" font-size="14" font-weight="700">52.84</text>
+<path d="M686 453 l283.81197561054114 0" fill="none" stroke="#bd520b" stroke-width="13" stroke-dasharray="none"/>
+<text x="979.8119756105411" y="458" text-anchor="start" fill="#bd520b" font-size="14" font-weight="700">54.06</text>
+<path d="M686 476 l233.32554943709738 0" fill="none" stroke="#00756b" stroke-width="13" stroke-dasharray="none"/>
+<text x="929.3255494370974" y="481" text-anchor="start" fill="#00756b" font-size="14" font-weight="700">44.44</text>
+<path d="M764.75 419 l0 68" fill="none" stroke="#162d42" stroke-width="2" stroke-dasharray="none"/>
+<text x="563" y="559" text-anchor="start" fill="#4d6175" font-size="15" font-weight="400">Black ticks mark the three drift limits.</text>
+</g>
+</svg>

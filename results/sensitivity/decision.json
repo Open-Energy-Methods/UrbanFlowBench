@@ -1,0 +1,381 @@
+{
+  "reports": {
+    "coarse": {
+      "residual_max": {
+        "Ux": 1.64364776263e-09,
+        "Uy": 0.000671842913702,
+        "Uz": 4.55370016688e-08,
+        "p": 1.99922953054e-06,
+        "k": 5.89639103023e-08,
+        "epsilon": 2.27628847249e-08
+      },
+      "flux_relative": 6.46553294320568e-14,
+      "stationarity_pct": {
+        "U": 0.0,
+        "k": 0.0,
+        "epsilon": 0.0
+      },
+      "drift_pct": {
+        "U": 17.772426262902272,
+        "k": 22.565798391750004,
+        "epsilon": 51.743616424356716
+      },
+      "worst_drift_indices": {
+        "U": [
+          45,
+          8,
+          9
+        ],
+        "k": [
+          15,
+          0,
+          3
+        ],
+        "epsilon": [
+          15,
+          0,
+          8
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.384542145902382,
+        "k": 22.485399516576564
+      },
+      "checks": {
+        "residual": true,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "medium": {
+      "residual_max": {
+        "Ux": 5.90011025061e-12,
+        "Uy": 8.8172197462e-06,
+        "Uz": 2.0184981666e-10,
+        "p": 1.17933979869e-09,
+        "k": 9.62836366677e-10,
+        "epsilon": 8.89209817529e-10
+      },
+      "flux_relative": 3.2236339519913787e-14,
+      "stationarity_pct": {
+        "U": 3.9197082132599285e-07,
+        "k": 7.704856363168031e-07,
+        "epsilon": 3.049082236316612e-06
+      },
+      "drift_pct": {
+        "U": 17.884988987909015,
+        "k": 23.13536912650001,
+        "epsilon": 52.84367956922629
+      },
+      "worst_drift_indices": {
+        "U": [
+          61,
+          10,
+          12
+        ],
+        "k": [
+          20,
+          10,
+          4
+        ],
+        "epsilon": [
+          20,
+          10,
+          9
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.341012423130365,
+        "k": 22.751667117750006
+      },
+      "checks": {
+        "residual": true,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "fine": {
+      "residual_max": {
+        "Ux": 1.97492035156e-10,
+        "Uy": 5.45594482167e-05,
+        "Uz": 2.32851866402e-09,
+        "p": 2.98579989161e-09,
+        "k": 1.00082300632e-09,
+        "epsilon": 1.0014559479e-09
+      },
+      "flux_relative": 6.543520498144517e-13,
+      "stationarity_pct": {
+        "U": 1.0166635243533815e-05,
+        "k": 8.561511922865516e-06,
+        "epsilon": 1.714393819189e-05
+      },
+      "drift_pct": {
+        "U": 17.952796325911066,
+        "k": 23.028363611750006,
+        "epsilon": 53.29848946140238
+      },
+      "worst_drift_indices": {
+        "U": [
+          81,
+          6,
+          15
+        ],
+        "k": [
+          27,
+          0,
+          5
+        ],
+        "epsilon": [
+          27,
+          0,
+          11
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.329137868006639,
+        "k": 22.869302282979863
+      },
+      "checks": {
+        "residual": true,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "shear3": {
+      "residual_max": {
+        "Ux": 4.42536736402e-11,
+        "Uy": 3.76438834691e-05,
+        "Uz": 3.60668365861e-09,
+        "p": 1.31063585184e-07,
+        "k": 5.76747159897e-08,
+        "epsilon": 2.92445850004e-09
+      },
+      "flux_relative": 5.39421414633224e-12,
+      "stationarity_pct": {
+        "U": 1.4656434335396463e-07,
+        "k": 1.4224998956535728e-07,
+        "epsilon": 5.451458051865993e-07
+      },
+      "drift_pct": {
+        "U": 13.646002902892807,
+        "k": 27.088758684446272,
+        "epsilon": 54.059423925817356
+      },
+      "worst_drift_indices": {
+        "U": [
+          61,
+          5,
+          12
+        ],
+        "k": [
+          61,
+          5,
+          8
+        ],
+        "epsilon": [
+          61,
+          5,
+          4
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.797832981699647,
+        "k": 21.382266529250018
+      },
+      "checks": {
+        "residual": true,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "shear5": {
+      "residual_max": {
+        "Ux": 1.23746521907e-09,
+        "Uy": 0.00168291684932,
+        "Uz": 4.48831678392e-08,
+        "p": 2.3784194907e-06,
+        "k": 9.94425649367e-09,
+        "epsilon": 2.46060125429e-08
+      },
+      "flux_relative": 1.2926583630880048e-12,
+      "stationarity_pct": {
+        "U": 4.1013327395803905e-08,
+        "k": 2.0090143533795735e-07,
+        "epsilon": 1.1276607126830037e-07
+      },
+      "drift_pct": {
+        "U": 13.675624526253527,
+        "k": 27.0904832392204,
+        "epsilon": 44.44296179754236
+      },
+      "worst_drift_indices": {
+        "U": [
+          61,
+          5,
+          12
+        ],
+        "k": [
+          61,
+          5,
+          8
+        ],
+        "epsilon": [
+          61,
+          5,
+          39
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.95061565211914,
+        "k": 20.771295158500013
+      },
+      "checks": {
+        "residual": false,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "smooth": {
+      "residual_max": {
+        "Ux": 1.2569040368e-09,
+        "Uy": 0.00269567556718,
+        "Uz": 4.2157678356e-08,
+        "p": 1.80390292036e-06,
+        "k": 9.81178220138e-09,
+        "epsilon": 2.79035126976e-08
+      },
+      "flux_relative": 1.1320422153045748e-12,
+      "stationarity_pct": {
+        "U": 1.0486823958892553e-08,
+        "k": 4.408967997708749e-08,
+        "epsilon": 3.269797131958432e-08
+      },
+      "drift_pct": {
+        "U": 15.777268823043745,
+        "k": 33.29869304800001,
+        "epsilon": 45.21931027997782
+      },
+      "worst_drift_indices": {
+        "U": [
+          61,
+          10,
+          11
+        ],
+        "k": [
+          61,
+          10,
+          4
+        ],
+        "epsilon": [
+          61,
+          5,
+          39
+        ]
+      },
+      "tunnel_pct": {
+        "U": 6.92263842557741,
+        "k": 25.413721832500013
+      },
+      "checks": {
+        "residual": false,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": false
+      },
+      "passed": false
+    },
+    "rough": {
+      "residual_max": {
+        "Ux": 1.07883807584e-09,
+        "Uy": 0.0018026153942,
+        "Uz": 4.91530014164e-08,
+        "p": 4.15850738401e-06,
+        "k": 1.21533436083e-08,
+        "epsilon": 1.92674959212e-08
+      },
+      "flux_relative": 5.0541301902274185e-12,
+      "stationarity_pct": {
+        "U": 3.006406804579291e-08,
+        "k": 1.6435872599778743e-07,
+        "epsilon": 1.4235796063580162e-07
+      },
+      "drift_pct": {
+        "U": 11.850702359396207,
+        "k": 23.76189828289993,
+        "epsilon": 70.60890678260726
+      },
+      "worst_drift_indices": {
+        "U": [
+          61,
+          5,
+          17
+        ],
+        "k": [
+          61,
+          5,
+          23
+        ],
+        "epsilon": [
+          61,
+          5,
+          4
+        ]
+      },
+      "tunnel_pct": {
+        "U": 5.528351913991014,
+        "k": 14.25782495550001
+      },
+      "checks": {
+        "residual": false,
+        "flux": true,
+        "stationarity": true,
+        "drift": false,
+        "tunnel": true
+      },
+      "passed": false
+    }
+  },
+  "selected": null,
+  "grid_change": {
+    "coarse_to_medium": {
+      "U": {
+        "max_pct": 0.3178598620431484,
+        "at_m": 0.01,
+        "mean_pct": 0.04913755202690242
+      },
+      "k": {
+        "max_pct": 0.26626760117344495,
+        "at_m": 0.01,
+        "mean_pct": 0.06683675752070267
+      }
+    },
+    "medium_to_fine": {
+      "U": {
+        "max_pct": 0.2577416537066538,
+        "at_m": 0.01,
+        "mean_pct": 0.025176936219863257
+      },
+      "k": {
+        "max_pct": 0.11763516522986239,
+        "at_m": 0.01,
+        "mean_pct": 0.040711836013864695
+      }
+    }
+  }
+}

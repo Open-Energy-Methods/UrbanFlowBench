@@ -20,9 +20,9 @@ BANDS = SPEC["mesh"]["z_bands"]
 FIELDS = ("U", "k", "epsilon")
 
 
-def centres():
+def centres(bands=BANDS):
     edges = [0.0]
-    for length, count, expansion in BANDS:
+    for length, count, expansion in bands:
         r = expansion ** (1 / (count - 1))
         first = length / sum(r**i for i in range(count))
         for i in range(count):
@@ -81,8 +81,15 @@ def foam_list(values, vector=False):
 
 def setup(case, name):
     rough = SPEC["cases"][name]["wall_z0_m"]
-    grading = "(" + " ".join(f"({a} {b} {c})" for a, b, c in BANDS) + ")"
-    generate(case, steps=SPEC["iterations"], volume=(NX, NY, NZ, grading))
+    write_case(case, name, NX, NY, BANDS, rough, [inlet(name, z) for z in Z])
+
+
+def write_case(case, name, nx, ny, bands, rough, values):
+    nz = sum(row[1] for row in bands)
+    if len(values) != nz:
+        raise ValueError("Inlet size mismatch")
+    grading = "(" + " ".join(f"({a} {b} {c})" for a, b, c in bands) + ")"
+    generate(case, steps=SPEC["iterations"], volume=(nx, ny, nz, grading))
     p = case / "system/controlDict"
     p.write_text(
         re.sub(
@@ -96,9 +103,9 @@ def setup(case, name):
     for j, key in enumerate(FIELDS):
         p = case / "0" / key
         original = p.read_text()
-        column = [inlet(name, z)[j] for z in Z]
-        boundary = foam_list((v for v in column for _ in range(NY)), j == 0)
-        internal = foam_list((v for v in column for _ in range(NX * NY)), j == 0)
+        column = [row[j] for row in values]
+        boundary = foam_list((v for v in column for _ in range(ny)), j == 0)
+        internal = foam_list((v for v in column for _ in range(nx * ny)), j == 0)
         header, body = original.split("internalField uniform ", 1)
         tail = body.split("    outlet", 1)[1]
         # epsilon's wall placeholder cannot inherit a volume-sized list.
@@ -134,10 +141,15 @@ def execute(case, cmd):
 
 def run(case, name):
     setup(case, name)
+    solve(case, name, NX, NY, Z)
+
+
+def solve(case, name, nx, ny, heights):
+    cells = nx * ny * len(heights)
     execute(case, "blockMesh")
     execute(case, "checkMesh")
     log = (case / "log.checkMesh").read_text()
-    if "Mesh OK." not in log or not re.search(rf"cells:\s+{N}\b", log):
+    if "Mesh OK." not in log or not re.search(rf"cells:\s+{cells}\b", log):
         raise ValueError("Check log.checkMesh")
     # Check patch ordering from actual mesh before prescribing a nonuniform list.
     mesh = case / "constant/polyMesh"
@@ -148,11 +160,11 @@ def run(case, name):
             1
         ]
     )
-    for n in range(NY * NZ):
+    for n in range(ny * len(heights)):
         height = (
             sum(float(points[int(i)].split()[2]) for i in faces[start + n].split()) / 4
         )
-        if not math.isclose(height, Z[n // NY], abs_tol=1e-10):
+        if not math.isclose(height, heights[n // ny], abs_tol=1e-10):
             raise ValueError(f"Unexpected inlet face {n} at {height} m")
     seconds = execute(case, "simpleFoam")
     (case / "seconds").write_text(str(seconds))

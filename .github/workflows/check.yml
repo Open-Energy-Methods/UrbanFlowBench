@@ -22,3 +22,8 @@ jobs:
           python transport.py
           python transport_plot.py
           git diff --exit-code -- results/transport/
+      - name: Recompute grid, dissipation and roughness diagnostics
+        run: |
+          python sensitivity_report.py
+          python sensitivity_plot.py
+          git diff --exit-code -- results/sensitivity/
