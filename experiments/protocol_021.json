@@ -1,0 +1,18 @@
+{
+  "base_commit": "6c6b8f82bfd79f62595ed8b7c60f7294e7ec5aa2",
+  "grids": {
+    "coarse": [46, 9, 7, 5, 50],
+    "medium": [62, 11, 9, 6, 67],
+    "fine": [82, 13, 11, 8, 87]
+  },
+  "runs": {
+    "fine":    ["fine",   0, 0.0001],
+    "coarse":  ["coarse", 0, 0.0001],
+    "shear3":  ["medium", 3, 0.0001],
+    "shear5":  ["medium", 5, 0.0001],
+    "smooth":  ["medium", 5, 0.00005],
+    "rough":   ["medium", 5, 0.0002]
+  },
+  "candidates": ["shear3", "shear5"],
+  "timebox_working_days": 3
+}
