@@ -1,0 +1,21 @@
+{
+  "cases": {
+    "equilibrium": {"measured": false, "epsilon_factor": 1.0, "wall_z0_m": 0.0001},
+    "measured":    {"measured": true,  "epsilon_factor": 1.0, "wall_z0_m": 0.0001},
+    "half":        {"measured": true,  "epsilon_factor": 0.5, "wall_z0_m": 0.0001},
+    "double":      {"measured": true,  "epsilon_factor": 2.0, "wall_z0_m": 0.0001},
+    "rougher":     {"measured": true,  "epsilon_factor": 1.0, "wall_z0_m": 0.0002}
+  },
+  "mesh": {"nx": 62, "ny": 11, "z_bands": [[0.02,9,1], [0.02,6,1.6], [0.92,67,9]]},
+  "iterations": 1600,
+  "write_interval": 200,
+  "last_residual_window": 50,
+  "height_range_m": [0.01,0.30],
+  "limits": {
+    "initial_residual": 0.001,
+    "flux_relative": 0.00001,
+    "stationarity_pct": 1.0,
+    "drift_pct": {"U": 5, "k": 10, "epsilon": 15},
+    "tunnel_pct": {"U": 10, "k": 20}
+  }
+}
