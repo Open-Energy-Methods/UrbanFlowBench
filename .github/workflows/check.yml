@@ -1,4 +1,4 @@
-name: Measurement audit
+name: Benchmark checks
 on: [push, pull_request]
 permissions:
   contents: read
@@ -12,3 +12,8 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s tests -v
       - run: python audit.py --check
+      - run: |
+          python inventory.py > results/coverage.json
+          python inflow.py > results/inflow.json
+          python compare.py
+          git diff --exit-code -- results/

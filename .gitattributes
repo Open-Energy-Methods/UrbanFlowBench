@@ -1,2 +1,2 @@
 * text=auto eol=lf
-data/A/*.csv -text
+data/*/*.csv -text

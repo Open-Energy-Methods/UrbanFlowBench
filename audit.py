@@ -78,7 +78,7 @@ def summarize(af, rs):
 def plot(af, rs):
     """Plot individual sample locations. Average U at repeated coordinates for display only."""
     z = 0.01
-    u0 = dict(r[:2] for r in af)[z]
+    u0 = dict(r[:2] for r in af)[HEIGHT]
     pts = [(x, y, sum(r[4] for r in rows)/len(rows)/u0, len(rows))
            for (x, y, h), rows in group_points(rs).items() if h == z]
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626">',
@@ -89,7 +89,7 @@ def plot(af, rs):
         svg.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}">{s}</text>')
     label(44, 37, "URBANFLOWBENCH     /     AIJ CASE A     /     WIND TUNNEL", 14)
     label(44, 78, "Near-ground streamwise flow", 30)
-    label(44, 108, f"z = 10 mm     ·     {len(pts)} locations     ·     U divided by approach speed at the same height ({u0:g} m/s)")
+    label(44, 108, f"z = 10 mm     ·     {len(pts)} locations     ·     U divided by roof-height approach speed ({u0:g} m/s)")
     X = lambda x: round(260 + 2400*x)
     Y = lambda y: round(150 - 2400*y)
     for x in range(-60, 261, 40):
@@ -107,12 +107,12 @@ def plot(af, rs):
     label(260, 210, "half plan", 13, "middle")
     colors = ["#c03e19", "#98afb8", "#168580", "#1a3e85"]
     for x, y, u, n in pts:
-        color = colors[sum(u >= edge for edge in (0, 0.5, 1))]
+        color = colors[sum(u >= edge for edge in (0, 0.5, 0.75))]
         a, b = X(x), Y(y)
         if n > 1:
             svg.append(f'<circle cx="{a}" cy="{b}" r="12" fill="none" stroke="#142d42"/>')
         svg.append(f'<circle cx="{a}" cy="{b}" r="8" fill="{color}"><title>{u:.3f}</title></circle>')
-    for x, color, name in zip([52, 200, 378, 550], colors, ["U &lt; 0", "0 to &lt;0.5", "0.5 to &lt;1", "1 or more"]):
+    for x, color, name in zip([52, 200, 378, 550], colors, ["U &lt; 0", "0 to &lt;0.5", "0.5 to &lt;0.75", "0.75 or more"]):
         svg.append(f'<circle cx="{x}" cy="600" r="7" fill="{color}"/>')
         label(x+15, 605, name, 14)
     label(705, 605, "Ring = two readings averaged", 14)

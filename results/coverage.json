@@ -1,0 +1,60 @@
+{
+  "approach_heights": {
+    "C": 16,
+    "D": 13
+  },
+  "coverage_by_case_series_degrees": {
+    "C/0D/0": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/0D/22.5": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/0D/45": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/1D/0": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/1D/22.5": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/1D/45": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/2D/0": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/2D/22.5": {
+      "valid": 120,
+      "missing": 0
+    },
+    "C/2D/45": {
+      "valid": 120,
+      "missing": 0
+    },
+    "D/hotwire/0": {
+      "valid": 33,
+      "missing": 45
+    },
+    "D/thermistor/0": {
+      "valid": 66,
+      "missing": 12
+    },
+    "D/thermistor/22.5": {
+      "valid": 66,
+      "missing": 12
+    },
+    "D/thermistor/45": {
+      "valid": 66,
+      "missing": 12
+    }
+  }
+}

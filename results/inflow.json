@@ -1,0 +1,218 @@
+[
+  {
+    "z_m": 0.005,
+    "U_measured": 2.745,
+    "U_inlet": 2.3931839,
+    "k_measured": 0.372,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -12.8166,
+    "k_bias_pct": -44.1958
+  },
+  {
+    "z_m": 0.01,
+    "U_measured": 2.935,
+    "U_inlet": 2.8090849,
+    "k_measured": 0.4,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -4.2901,
+    "k_bias_pct": -48.1021
+  },
+  {
+    "z_m": 0.02,
+    "U_measured": 3.175,
+    "U_inlet": 3.227962,
+    "k_measured": 0.437,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 1.6681,
+    "k_bias_pct": -52.4962
+  },
+  {
+    "z_m": 0.04,
+    "U_measured": 3.435,
+    "U_inlet": 3.6483438,
+    "k_measured": 0.492,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 6.2109,
+    "k_bias_pct": -57.8066
+  },
+  {
+    "z_m": 0.06,
+    "U_measured": 3.627,
+    "U_inlet": 3.8946321,
+    "k_measured": 0.538,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 7.3789,
+    "k_bias_pct": -61.4142
+  },
+  {
+    "z_m": 0.08,
+    "U_measured": 3.824,
+    "U_inlet": 4.0694822,
+    "k_measured": 0.574,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 6.4195,
+    "k_bias_pct": -63.8342
+  },
+  {
+    "z_m": 0.1,
+    "U_measured": 4.021,
+    "U_inlet": 4.205151,
+    "k_measured": 0.585,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 4.5797,
+    "k_bias_pct": -64.5142
+  },
+  {
+    "z_m": 0.12,
+    "U_measured": 4.21,
+    "U_inlet": 4.3160233,
+    "k_measured": 0.627,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 2.5184,
+    "k_bias_pct": -66.8913
+  },
+  {
+    "z_m": 0.14,
+    "U_measured": 4.362,
+    "U_inlet": 4.4097778,
+    "k_measured": 0.635,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 1.0953,
+    "k_bias_pct": -67.3084
+  },
+  {
+    "z_m": 0.16,
+    "U_measured": 4.491,
+    "U_inlet": 4.491,
+    "k_measured": 0.652,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 0.0,
+    "k_bias_pct": -68.1608
+  },
+  {
+    "z_m": 0.165,
+    "U_measured": 4.502,
+    "U_inlet": 4.5097183,
+    "k_measured": 0.643,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": 0.1714,
+    "k_bias_pct": -67.7151
+  },
+  {
+    "z_m": 0.17,
+    "U_measured": 4.586,
+    "U_inlet": 4.527878,
+    "k_measured": 0.657,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -1.2674,
+    "k_bias_pct": -68.4031
+  },
+  {
+    "z_m": 0.18,
+    "U_measured": 4.606,
+    "U_inlet": 4.5626487,
+    "k_measured": 0.65,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -0.9412,
+    "k_bias_pct": -68.0628
+  },
+  {
+    "z_m": 0.19,
+    "U_measured": 4.712,
+    "U_inlet": 4.59554,
+    "k_measured": 0.659,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -2.4716,
+    "k_bias_pct": -68.499
+  },
+  {
+    "z_m": 0.21,
+    "U_measured": 4.854,
+    "U_inlet": 4.6564273,
+    "k_measured": 0.661,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -4.0703,
+    "k_bias_pct": -68.5943
+  },
+  {
+    "z_m": 0.23,
+    "U_measured": 4.993,
+    "U_inlet": 4.7117739,
+    "k_measured": 0.651,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -5.6324,
+    "k_bias_pct": -68.1119
+  },
+  {
+    "z_m": 0.25,
+    "U_measured": 5.132,
+    "U_inlet": 4.7625046,
+    "k_measured": 0.626,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -7.1998,
+    "k_bias_pct": -66.8384
+  },
+  {
+    "z_m": 0.3,
+    "U_measured": 5.449,
+    "U_inlet": 4.8734377,
+    "k_measured": 0.593,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -10.5627,
+    "k_bias_pct": -64.993
+  },
+  {
+    "z_m": 0.35,
+    "U_measured": 5.782,
+    "U_inlet": 4.9672356,
+    "k_measured": 0.521,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -14.0914,
+    "k_bias_pct": -60.1551
+  },
+  {
+    "z_m": 0.4,
+    "U_measured": 6.077,
+    "U_inlet": 5.0484904,
+    "k_measured": 0.434,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -16.9246,
+    "k_bias_pct": -52.1678
+  },
+  {
+    "z_m": 0.45,
+    "U_measured": 6.338,
+    "U_inlet": 5.1201645,
+    "k_measured": 0.352,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -19.2148,
+    "k_bias_pct": -41.0251
+  },
+  {
+    "z_m": 0.5,
+    "U_measured": 6.588,
+    "U_inlet": 5.1842808,
+    "k_measured": 0.254,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -21.3072,
+    "k_bias_pct": -18.271
+  },
+  {
+    "z_m": 0.55,
+    "U_measured": 6.693,
+    "U_inlet": 5.2422821,
+    "k_measured": 0.175,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -21.6752,
+    "k_bias_pct": 18.6239
+  },
+  {
+    "z_m": 0.6,
+    "U_measured": 6.751,
+    "U_inlet": 5.2952341,
+    "k_measured": 0.106,
+    "k_inlet": 0.2075918,
+    "U_bias_pct": -21.5637,
+    "k_bias_pct": 95.8413
+  }
+]

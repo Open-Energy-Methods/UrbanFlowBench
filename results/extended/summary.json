@@ -1,0 +1,52 @@
+{
+  "seconds": 88.808,
+  "peak_child_rss_KiB": 131460,
+  "refined": false,
+  "cells": 29760,
+  "relative_flux_imbalance": {
+    "2000": 4.821206477818805e-10,
+    "2400": 3.8438477221794427e-10
+  },
+  "drift": {
+    "2000": {
+      "U": {
+        "max_pct": 1.14937,
+        "x_m": 1.63,
+        "z_m": 0.034,
+        "passed": true
+      },
+      "k": {
+        "max_pct": 3.46303,
+        "x_m": 1.63,
+        "z_m": 0.01,
+        "passed": true
+      },
+      "epsilon": {
+        "max_pct": 17.35027,
+        "x_m": 1.63,
+        "z_m": 0.01,
+        "passed": false
+      }
+    },
+    "2400": {
+      "U": {
+        "max_pct": 1.17867,
+        "x_m": 1.63,
+        "z_m": 0.034,
+        "passed": true
+      },
+      "k": {
+        "max_pct": 3.48312,
+        "x_m": 1.63,
+        "z_m": 0.01,
+        "passed": true
+      },
+      "epsilon": {
+        "max_pct": 17.40077,
+        "x_m": 1.63,
+        "z_m": 0.01,
+        "passed": false
+      }
+    }
+  }
+}

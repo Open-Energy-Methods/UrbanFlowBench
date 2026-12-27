@@ -1,9 +1,25 @@
-# Study design · draft for review
+# UrbanFlowBench master plan v0.2
+
+This is the working roadmap for the repository. Plan versions and software milestones are separate.
+
+| Milestone | Evidence required | Status |
+|---|---|---|
+| v0.1 | Seven verified CSVs, Case A geometry, solver tutorial, inlet and empty-domain sensitivity | [Pilot complete](PILOT.md). The prescribed k profile misses the experiment. |
+| v0.2 | Compare measured and equilibrium inlet options. Test empty-domain transport on the intended 3D mesh, document rough-wall compatibility, and commit acceptance criteria before production. | Next |
+| v0.3 | Case A, three mesh levels and turbulence sensitivity. Release a short note and freeze the method. | Pending |
+| v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
+| v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
+| v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
+| v0.8–v1.0 | Separate pressure benchmark, ventilation, solar and thermal screening, then an integrated report. | Deferred |
+
+Case A is **80 mm wide, 80 mm deep and 160 mm high**. A single block spans 1 × 1 × 2 in width, depth and height units. Use [the generated STL](../results/caseA.stl) after checking the experimental coordinate origin. The archived [Case A note](CASE_A.md) documents repeated points.
+
+Each milestone includes a short technical note, exact commands, limitations and a decision. A failed gate stays visible and blocks dependent claims. Timing estimates for a laptop remain open until runs on that machine.
 
 ## Before the first production simulation
 
 1. Reproduce the measurement audit. Inspect the original measurement diagrams and confirm the coordinate mapping. Record the solver distribution, version, operating system and memory available.
-2. Run an OpenFOAM tutorial and generate one figure from its output. Record wall time, peak memory and cell count on a pilot case. Keep pilot and production runs separate.
+2. Retain the completed tutorial and pilot as baseline checks. Measure cost again on the target machine and keep pilot and production runs separate.
 3. Commit profile heights, drift limits, normalization, residual limits, monitor windows, mass imbalance limits and mesh acceptance rules before production. An unresolved drift failure blocks predictive claims. Report pilot failures.
 4. Check empty-domain profiles upstream, at the future building and downstream. Test mean velocity, k and the appropriate dissipation variable for each model against its prescribed inlet. Separately compare the incoming velocity and turbulence with measured approach profiles.
 

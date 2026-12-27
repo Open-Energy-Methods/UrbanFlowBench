@@ -2,30 +2,39 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**First milestone · Case A measurement audit.** The repository currently reproduces a wind-tunnel data check and a sample map. OpenFOAM simulations, comparisons with predictions and pedestrian comfort estimates are pending.
+**v0.1 · Measurement audit and empty-domain pilot.** A finer mesh near the floor reduced the peak drift in turbulent dissipation from 17.40% to 8.25%. The inlet still underestimates measured turbulent kinetic energy at roof height by 68%. The next decision is how to represent the measured inflow before simulating a building.
 
-![Measured streamwise velocity ratio around half of the Case A building, with repeated points circled](docs/measurements.svg)
+![Effect of vertical spacing on turbulent dissipation drift](results/drift.svg)
 
-At 10 mm above the tunnel floor the streamwise velocity reverses at some points downstream. A comparison based on speed alone would hide this reversal. The plot uses signed mean U divided by the measured approach velocity at 10 mm. It shows only the sampled side of the building. The footprint assumes the centre of its base is the origin.
+[OpenFOAM pilot and run instructions](docs/PILOT.md) · [Study plan](docs/PLAN.md) · [Measurement sources](data/README.md)
 
-## Reproduce the audit
+## Wind-tunnel evidence
 
-Run from the repository root with Python 3.12. All inputs are included. The Python standard library is sufficient.
+![Measured signed streamwise velocity ratio, with repeated locations circled](docs/measurements.svg)
+
+At 10 mm above the tunnel floor the streamwise flow reverses at some points downstream. A speed-only comparison would hide this reversal. The plot and proposed Case A score both use the measured approach speed at roof height, U_H = 4.491 m/s, as denominator. The map shows the sampled side of the building and assumes its base centre is the origin.
+
+| Case | Measurements included | Role |
+|---|---|---|
+| [A · isolated block](docs/CASE_A.md) | 24 approach heights and 186 spatial readings at 181 locations. The k check covers all 210 rows. | Model selection |
+| [C · 3 × 3 blocks](results/coverage.json) | 1,080 scalar readings over three centre heights and three directions | Reserved for evaluation |
+| [D · urban high-rise](results/coverage.json) | 33 hot-wire records and 198 thermistor readings after missing-value masking | Reserved for evaluation |
+
+## Reproduce the checks
+
+Python 3.12 and the standard library suffice for the offline tests. Run from the repository root.
 
 ~~~sh
 python -m unittest discover -s tests -v
 python audit.py --check
 ~~~
 
-Run `python audit.py` to regenerate the [audit summary](docs/audit.json) and plot. The check command fails if the outputs differ. The two original CSVs retain their published byte sequences, including line endings.
+The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/PILOT.md) reproduce the separate solver runs.
 
-## Evidence
+## What this does not show
 
-- 24 approach heights, including a mean speed of 4.491 m/s at roof height.
-- 186 measurement IDs at 181 distinct coordinates. Five locations have two observations each. Both survive in the source files.
-- [Technical note](docs/CASE_A.md) covers the measurement definitions, repeated locations, and limitations.
-- [Study design](docs/PLAN.md) separates model selection on A from evaluation on C and D.
+This learning benchmark covers a tutorial and two-dimensional empty-domain tests. The building flow shown above comes from wind-tunnel measurements. Building CFD, independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
 
-## Sources and authorship
+## Licence and contributions
 
-The [data attribution](data/README.md) lists the original researchers and licences. The measurement files are from AIJ, and the plot and summary are derived from those files. AI assistance was used to prepare the initial code, checks and documentation.
+Original code uses the [MIT licence](LICENSE). AIJ datasets and their derived measurement summaries retain [CC BY 4.0 attribution](data/README.md). AI tools contributed to the study design, implementation, automated runs, analysis and documentation. Independent review of the modelling choices is pending.
