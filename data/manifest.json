@@ -1,0 +1,41 @@
+{
+  "A": {
+    "record": "15050148",
+    "license": "CC BY 4.0",
+    "role": "selection",
+    "md5": {
+      "AF_caseA.csv": "9f116e2ec5f6984c12c4076bbf242986",
+      "LF-caseA.xls": "e3fa35b3f739d910398f6bbba0476bb2",
+      "MP-y_caseA.png": "7b6aa5b4b6926b387402d7b19e72e3a3",
+      "MP-z_caseA.png": "b982746636e0e9e12bdff66a92762bf8",
+      "readme_caseA.md": "1b0c46bb2fae8d3defd48571640aee4d",
+      "RS-caseA.csv": "fc0fe3c1b6c36f20bca135ad1c37f83b"
+    }
+  },
+  "C": {
+    "record": "15401792",
+    "license": "CC BY 4.0",
+    "role": "evaluation",
+    "md5": {
+      "AF_caseC.csv": "6ac8b4dd70ade935bbd1002fd8853f20",
+      "LF-caseC.xls": "ea892e67986588671048731adc6f98fe",
+      "MP-z-caseC.png": "6e95e370708aa1e925d49beb7b350d5a",
+      "readme_caseC.md": "bb84320dc7ab9fcba5d808cc117b963b",
+      "RS_caseC.csv": "f08cff4dbb3a071846870b61a4d26f7a"
+    }
+  },
+  "D": {
+    "record": "15402669",
+    "license": "CC BY 4.0",
+    "role": "evaluation",
+    "md5": {
+      "AF_caseD.csv": "2440cd71eaea1902757bb500ed825b61",
+      "BD_caseD.stl": "951a7fc90ef734e4d958bbe9afeb84b1",
+      "LF_caseD.xls": "8f297cefe67a87f833bfcb2d341bf452",
+      "MP_caseD.png": "ef2870350134e2bb8d1755bf5a469010",
+      "readme_caseD.md": "a3e668835b6b38ffba97a9a66ff27811",
+      "RS-S_caseD.csv": "f765f6c8e520c516fd03411d30a32d66",
+      "RS-T_caseD.csv": "0bd0b3200562fea00a73390d83b9fb75"
+    }
+  }
+}
