@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552">
+<title>Approach profiles at the intended building centre, empty domain</title>
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<g fill="#173348" font-family="DejaVu Sans,sans-serif" font-size="15">
+<text x="32" y="38" text-anchor="start" font-size="25">Approach flow at the future building location</text>
+<text x="32" y="66" text-anchor="start" font-size="15">Case A   /   x = 0, y = 0   /   No building   /   1,600 iterations</text>
+<circle cx="41" cy="99" r="4" fill="#173348"/>
+<text x="54" y="104" text-anchor="start" font-size="15">Tunnel data</text>
+<path d="M210 99h32" stroke="#b44b12" stroke-width="3"/>
+<text x="252" y="104" text-anchor="start" font-size="15">Equilibrium inlet</text>
+<path d="M440 99h32" stroke="#007979" stroke-width="3"/>
+<text x="482" y="104" text-anchor="start" font-size="15">Measured U and k at inlet</text>
+<text x="80" y="139" text-anchor="start" font-size="17">Streamwise velocity U (m/s)</text>
+<path d="M80 458.0h390" stroke="#d3dde6"/>
+<text x="68" y="463.0" text-anchor="end" font-size="13">0</text>
+<path d="M80 408.0h390" stroke="#d3dde6"/>
+<text x="68" y="413.0" text-anchor="end" font-size="13">50</text>
+<path d="M80 358.0h390" stroke="#d3dde6"/>
+<text x="68" y="363.0" text-anchor="end" font-size="13">100</text>
+<path d="M80 308.0h390" stroke="#d3dde6"/>
+<text x="68" y="313.0" text-anchor="end" font-size="13">150</text>
+<path d="M80 258.0h390" stroke="#d3dde6"/>
+<text x="68" y="263.0" text-anchor="end" font-size="13">200</text>
+<path d="M80 208.0h390" stroke="#d3dde6"/>
+<text x="68" y="213.0" text-anchor="end" font-size="13">250</text>
+<path d="M80 158.0h390" stroke="#d3dde6"/>
+<text x="68" y="163.0" text-anchor="end" font-size="13">300</text>
+<text x="80.0" y="482" text-anchor="middle" font-size="13">2.5</text>
+<text x="145.0" y="482" text-anchor="middle" font-size="13">3.0</text>
+<text x="210.0" y="482" text-anchor="middle" font-size="13">3.5</text>
+<text x="275.0" y="482" text-anchor="middle" font-size="13">4.0</text>
+<text x="340.0" y="482" text-anchor="middle" font-size="13">4.5</text>
+<text x="405.0" y="482" text-anchor="middle" font-size="13">5.0</text>
+<text x="470.0" y="482" text-anchor="middle" font-size="13">5.5</text>
+<polyline points="121.92,448.00 177.07,438.00 230.96,418.00 262.39,398.00 284.87,378.00 302.39,358.00 316.79,338.00 328.97,318.00 339.52,298.00 341.97,293.00 344.33,288.00 348.86,278.00 353.13,268.00 361.05,248.00 368.25,228.00 374.86,208.00 389.31,158.00" stroke="#b44b12" stroke-width="3" fill="none"/>
+<polyline points="137.14,448.00 180.38,438.00 223.06,418.00 251.69,398.00 275.70,378.00 297.41,358.00 317.71,338.00 336.97,318.00 355.41,298.00 359.91,293.00 364.37,288.00 373.18,278.00 381.84,268.00 398.74,248.00 415.14,228.00 431.07,208.00 468.94,158.00" stroke="#007979" stroke-width="3" fill="none"/>
+<circle cx="136.55" cy="448.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="167.75" cy="438.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="201.55" cy="418.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="226.51" cy="398.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="252.12" cy="378.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="277.73" cy="358.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="302.30" cy="338.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="322.06" cy="318.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="338.83" cy="298.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="340.26" cy="293.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="351.18" cy="288.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="353.78" cy="278.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="367.56" cy="268.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="386.02" cy="248.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="404.09" cy="228.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="422.16" cy="208.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="463.37" cy="158.00" r="4" fill="#173348" stroke="white"/>
+<text x="565" y="139" text-anchor="start" font-size="17">Turbulent kinetic energy k (m²/s²)</text>
+<path d="M565 458.0h390" stroke="#d3dde6"/>
+<text x="553" y="463.0" text-anchor="end" font-size="13">0</text>
+<path d="M565 408.0h390" stroke="#d3dde6"/>
+<text x="553" y="413.0" text-anchor="end" font-size="13">50</text>
+<path d="M565 358.0h390" stroke="#d3dde6"/>
+<text x="553" y="363.0" text-anchor="end" font-size="13">100</text>
+<path d="M565 308.0h390" stroke="#d3dde6"/>
+<text x="553" y="313.0" text-anchor="end" font-size="13">150</text>
+<path d="M565 258.0h390" stroke="#d3dde6"/>
+<text x="553" y="263.0" text-anchor="end" font-size="13">200</text>
+<path d="M565 208.0h390" stroke="#d3dde6"/>
+<text x="553" y="213.0" text-anchor="end" font-size="13">250</text>
+<path d="M565 158.0h390" stroke="#d3dde6"/>
+<text x="553" y="163.0" text-anchor="end" font-size="13">300</text>
+<text x="565.0" y="482" text-anchor="middle" font-size="13">0.1</text>
+<text x="620.71" y="482" text-anchor="middle" font-size="13">0.2</text>
+<text x="676.43" y="482" text-anchor="middle" font-size="13">0.3</text>
+<text x="732.14" y="482" text-anchor="middle" font-size="13">0.4</text>
+<text x="787.86" y="482" text-anchor="middle" font-size="13">0.5</text>
+<text x="843.57" y="482" text-anchor="middle" font-size="13">0.6</text>
+<text x="899.29" y="482" text-anchor="middle" font-size="13">0.7</text>
+<text x="955.0" y="482" text-anchor="middle" font-size="13">0.8</text>
+<polyline points="624.35,448.00 624.33,438.00 625.06,418.00 625.43,398.00 625.54,378.00 625.50,358.00 625.41,338.00 625.32,318.00 625.24,298.00 625.22,293.00 625.20,288.00 625.17,278.00 625.14,268.00 625.10,248.00 625.07,228.00 625.04,208.00 625.00,158.00" stroke="#b44b12" stroke-width="3" fill="none"/>
+<polyline points="681.44,448.00 707.05,438.00 746.24,418.00 777.53,398.00 804.19,378.00 827.05,358.00 846.39,338.00 862.30,318.00 874.84,298.00 877.49,293.00 879.92,288.00 884.21,278.00 887.65,268.00 892.26,248.00 893.90,228.00 892.68,208.00 877.89,158.00" stroke="#007979" stroke-width="3" fill="none"/>
+<circle cx="732.14" cy="448.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="752.76" cy="438.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="783.40" cy="418.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="809.03" cy="398.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="829.09" cy="378.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="835.21" cy="358.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="858.61" cy="338.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="863.07" cy="318.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="872.54" cy="298.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="867.53" cy="293.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="875.33" cy="288.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="871.43" cy="278.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="876.44" cy="268.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="877.56" cy="248.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="871.99" cy="228.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="858.06" cy="208.00" r="4" fill="#173348" stroke="white"/>
+<circle cx="839.67" cy="158.00" r="4" fill="#173348" stroke="white"/>
+<text x="32" y="518" text-anchor="start" font-size="14">Vertical axes show height above the floor (mm). Lines join the 17 sampled heights.</text>
+<text x="32" y="539" text-anchor="start" font-size="14">The measured inlet reuses the tunnel observations. This tests reconstruction of the approach flow.</text>
+</g></svg>

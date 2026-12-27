@@ -17,3 +17,8 @@ jobs:
           python inflow.py > results/inflow.json
           python compare.py
           git diff --exit-code -- results/
+      - name: Rescore archived 3D runs and reproduce comparison
+        run: |
+          python transport.py
+          python transport_plot.py
+          git diff --exit-code -- results/transport/

@@ -5,8 +5,9 @@ This is the working roadmap for the repository. Plan versions and software miles
 | Milestone | Evidence required | Status |
 |---|---|---|
 | v0.1 | Seven verified CSVs, Case A geometry, solver tutorial, inlet and empty-domain sensitivity | [Pilot complete](PILOT.md). The prescribed k profile misses the experiment. |
-| v0.2 | Compare measured and equilibrium inlet options. Test empty-domain transport on the intended 3D mesh, document rough-wall compatibility, and commit acceptance criteria before production. | Next |
-| v0.3 | Case A, three mesh levels and turbulence sensitivity. Release a short note and freeze the method. | Pending |
+| v0.2 | Compare measured and equilibrium inlet options. Test empty-domain transport on the intended 3D mesh, document rough-wall compatibility, and commit acceptance criteria before production. | [Five runs complete](RESULTS_02.md). Neither baseline passed. |
+| v0.2.1 | Check grid sensitivity and inlet–wall compatibility under a new protocol. Repeat the empty-domain gates before adding the building. | Next |
+| v0.3 | Case A, three mesh levels and turbulence sensitivity. Release a short note and freeze the method. | Blocked by inflow acceptance |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |

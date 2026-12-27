@@ -61,7 +61,7 @@ def reference():
     return dict(r[:2] for r in af)[HEIGHT]
 
 
-def generate(case, steps=STEPS, refined=False):
+def generate(case, steps=STEPS, refined=False, *, volume=None):
     nz = 245 if refined else NZ
     grading = "((0.020 9 1) (0.020 6 1.6) (0.920 230 1))" if refined else "1"
 
@@ -77,14 +77,19 @@ def generate(case, steps=STEPS, refined=False):
     bounds = Block().bounds()
     a, b = bounds["x"]
     h = bounds["z"][1]
+    nx, ny, y0, y1, sides = NX, 1, 0, .01, "empty"
+    if volume is not None:
+        nx, ny, nz, grading = volume
+        y0, y1 = bounds["y"]
+        sides = "symmetry"
     write("system/blockMeshDict", f"""
 scale 1;
 vertices
 (
-    ({a} 0 0) ({b} 0 0) ({b} 0.01 0) ({a} 0.01 0)
-    ({a} 0 {h}) ({b} 0 {h}) ({b} 0.01 {h}) ({a} 0.01 {h})
+    ({a} {y0} 0) ({b} {y0} 0) ({b} {y1} 0) ({a} {y1} 0)
+    ({a} {y0} {h}) ({b} {y0} {h}) ({b} {y1} {h}) ({a} {y1} {h})
 );
-blocks (hex (0 1 2 3 4 5 6 7) ({NX} 1 {nz}) simpleGrading (1 1 {grading}));
+blocks (hex (0 1 2 3 4 5 6 7) ({nx} {ny} {nz}) simpleGrading (1 1 {grading}));
 edges ();
 boundary
 (
@@ -92,7 +97,7 @@ boundary
     outlet {{ type patch; faces ((1 2 6 5)); }}
     ground {{ type wall; faces ((0 3 2 1)); }}
     top {{ type symmetryPlane; faces ((4 5 6 7)); }}
-    sides {{ type empty; faces ((0 1 5 4) (3 7 6 2)); }}
+    sides {{ type {sides}; faces ((0 1 5 4) (3 7 6 2)); }}
 );
 mergePatchPairs ();
 """)
@@ -163,7 +168,7 @@ boundaryField
     inlet {{ type {inlet} }}
     outlet {{ type {outlet} }}
     ground {{ type {wall} }}
-    sides {{ type empty; }}
+    sides {{ type {sides}; }}
     top {{ type symmetryPlane; }}
 }}
 """, "volVectorField" if name == "U" else "volScalarField")

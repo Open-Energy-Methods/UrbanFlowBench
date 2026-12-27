@@ -2,11 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.1 · Measurement audit and empty-domain pilot.** A finer mesh near the floor reduced the peak drift in turbulent dissipation from 17.40% to 8.25%. The inlet still underestimates measured turbulent kinetic energy at roof height by 68%. The next decision is how to represent the measured inflow before simulating a building.
+**v0.2 · Five 3D empty-domain runs completed. Neither inlet qualified for the building study.** Prescribing measured velocity and turbulent kinetic energy reduced the worst k error at the future building location from 68.55% to 22.75%. The limit was 20%. The prescribed profile also changed too much downstream.
 
-![Effect of vertical spacing on turbulent dissipation drift](results/drift.svg)
+![Comparison of equilibrium and measured inlet conditions at the future building location](results/transport/plane.svg)
 
-[OpenFOAM pilot and run instructions](docs/PILOT.md) · [Study plan](docs/PLAN.md) · [Measurement sources](data/README.md)
+[Results and decision](docs/RESULTS_02.md) · [Frozen criteria](docs/PROTOCOL_02.md) · [Reproduce the runs](docs/REPRODUCE_02.md) · [Study plan](docs/PLAN.md)
+
+The [v0.1 pilot](docs/PILOT.md) showed that finer spacing near the ground reduced dissipation drift. The new comparison asks whether an inlet that travels well also reproduces the tunnel observations.
 
 ## Wind-tunnel evidence
 
@@ -27,13 +29,15 @@ Python 3.12 and the standard library suffice for the offline tests. Run from the
 ~~~sh
 python -m unittest discover -s tests -v
 python audit.py --check
+python transport.py
+python transport_plot.py
 ~~~
 
-The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/PILOT.md) reproduce the separate solver runs.
+The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_02.md) reproduce the separate 3D solver runs.
 
 ## What this does not show
 
-This learning benchmark covers a tutorial and two-dimensional empty-domain tests. The building flow shown above comes from wind-tunnel measurements. Building CFD, independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
+This learning benchmark covers a tutorial and two- and three-dimensional empty-domain tests. The building flow shown above comes from wind-tunnel measurements. Building CFD, independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
 
 ## Licence and contributions
 
