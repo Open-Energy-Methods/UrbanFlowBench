@@ -2,11 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.3 · None of six inlet tests preserved the approach flow.** At 20 mm above the floor, the proposed inlet reproduced the tunnel velocity within 0.08% at the building location while underpredicting turbulent kinetic energy by 32.86%. The test used an empty domain to isolate changes that happen before adding a building.
+**v0.3.4 · Why does the approach flow change in an empty domain?** The measured shear profile conflicts with exact parallel flow under the imposed boundaries. In the main case, turbulence production at the building station supplied 80.4% of the turbulent kinetic energy lost to dissipation. Net diffusion removed another 3.9%. Advection accounted for the remaining 23.4% in the reconstructed balance.
 
-[Results and source audit](docs/RESULTS_033.md) · [Frozen protocol](docs/PROTOCOL_033.md) · [Reproduce the six runs](docs/REPRODUCE_033.md) · [Study plan](docs/PLAN.md)
+[Transport audit](docs/RESULTS_034.md) · [Frozen scope](docs/PROTOCOL_034.md) · [Reproduce the analysis](docs/REPRODUCE_034.md) · [Study plan](docs/PLAN.md)
 
-![Six inlet tests show the difference between profile preservation and agreement at one station](results/stress/qualification.svg)
+![Incident stress constraints and the stress18 turbulence budget](results/balance/budget.svg)
+
+This analysis reuses [six empty-domain solutions](docs/RESULTS_033.md). None preserved the prescribed profiles within the agreed limits. The three-station tunnel average cannot establish how the flow changed between stations.
 
 The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. Model selection and independent evaluation on C and D remain on hold.
 
@@ -43,6 +45,8 @@ python diagnostics_report.py
 python diagnostics_plot.py
 python stress_report.py
 python stress_plot.py
+python balance_report.py
+python balance_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

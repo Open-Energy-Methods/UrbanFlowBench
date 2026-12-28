@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.3.3
+# UrbanFlowBench master plan v0.3.4
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -11,6 +11,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.1 | Compare four turbulence treatments with matched empty domains and targeted refinement. Inspect wall shear and model spread. | [Eight runs complete](RESULTS_031.md). SST building checks failed and inlet drift persists. |
 | v0.3.2 | Isolate SST relaxation and velocity convection, refine the lower grid and examine two equilibrium controls. | [Eight new runs](RESULTS_032.md). First-order upwind settles SST but misses the wake direction. |
 | v0.3.3 | Reconstruct the approach-flow evidence and test stress-based dissipation against the original empty-domain screen. | [Six runs complete](RESULTS_033.md). No inlet qualified. |
+| v0.3.4 | Test the parallel-flow assumptions and reconstruct k and ε transport from archived cells and faces. | [Audit complete](RESULTS_034.md). Horizontal transport persists across all six cases. |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
@@ -29,6 +30,8 @@ The [paired building study](RESULTS_03.md) found persistent excess reverse flow.
 The [SST diagnostics](RESULTS_032.md) showed that a numerically settled solution can still predict the wrong flow direction. Keep first-order upwind as a diagnostic only. End this matrix here.
 
 The [incident stress study](RESULTS_033.md) found that changing dissipation and roughness did not preserve the approach flow. End this inlet matrix. Separate station profiles, floor layout and an independent turbulence length scale would help isolate the upstream conditions. Until then retain the experimental reconstruction limits and keep predictive use blocked. Cases C and D stay reserved.
+
+The [transport audit](RESULTS_034.md) rules out exact parallel preservation of the observed stress under the assumed boundaries. A follow-up can examine spatial development across the three tunnel station locations without changing the existing gates. Experimental differences between stations remain unknown.
 
 ## Before the first production simulation
 

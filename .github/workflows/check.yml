@@ -47,3 +47,8 @@ jobs:
           python stress_report.py
           python stress_plot.py
           git diff --exit-code -- results/stress/
+      - name: Rebuild the parallel-flow controls and six transport budgets
+        run: |
+          python balance_report.py
+          python balance_plot.py
+          git diff --exit-code -- results/balance/
