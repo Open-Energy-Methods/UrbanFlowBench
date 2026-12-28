@@ -1,0 +1,13 @@
+{
+  "base": "b65ea0e7ee8c557630d77a3a92d14957acf79e06",
+  "tau_sha256": "dd5459859fc948858cdca90f24785c73fa1b276225266bff18ee1336cf8f2687",
+  "candidate": "stress18",
+  "runs": {
+    "shear10": ["equilibrium", 0.0001],
+    "shear18": ["equilibrium", 0.00018],
+    "stress10": ["stress", 0.0001],
+    "stress18": ["stress", 0.00018],
+    "production10": ["production", 0.0001],
+    "production18": ["production", 0.00018]
+  }
+}
