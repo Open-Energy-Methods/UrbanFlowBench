@@ -1,0 +1,14 @@
+{
+  "base": "3da4fbafa5bf6a1b8f4332de0e630f9682b22e94",
+  "variants": {
+    "relaxed": ["empty", "building"],
+    "upwind": ["empty", "building"],
+    "lower": ["empty", "building"],
+    "equilibrium": ["empty"],
+    "equilibriumLower": ["empty"]
+  },
+  "lower_cells": 28,
+  "equation_relaxation": 0.4,
+  "checkpoints": [200, 400, 600, 800, 1000],
+  "monitor_m": [0.16, -0.07, 0.01]
+}
