@@ -27,3 +27,8 @@ jobs:
           python sensitivity_report.py
           python sensitivity_plot.py
           git diff --exit-code -- results/sensitivity/
+      - name: Recompute exploratory building scores and plots
+        run: |
+          python building_report.py
+          python building_plot.py
+          git diff --exit-code -- results/building/

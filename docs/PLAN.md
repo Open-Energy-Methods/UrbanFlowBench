@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.2.1
+# UrbanFlowBench master plan v0.3
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -7,13 +7,13 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.1 | Seven verified CSVs, Case A geometry, solver tutorial, inlet and empty-domain sensitivity | [Pilot complete](PILOT.md). The prescribed k profile misses the experiment. |
 | v0.2 | Compare measured and equilibrium inlet options. Test empty-domain transport on the intended 3D mesh, document rough-wall compatibility, and commit acceptance criteria before production. | [Five runs complete](RESULTS_02.md). Neither baseline passed. |
 | v0.2.1 | Check grid sensitivity and inlet–wall compatibility under a new protocol. Repeat the empty-domain gates before adding the building. | [Fixed matrix complete](RESULTS_021.md). Neither shear inlet passed. |
-| v0.3 | Exploratory Case A with matched empty domains and explicit inflow sensitivity. Document three mesh levels before any model ranking. | Exploratory only. Predictive use stays blocked. |
+| v0.3 | Exploratory Case A with matched empty domains and explicit inflow sensitivity. Document three mesh levels before any model ranking. | [Twelve runs complete](RESULTS_03.md). Predictive use stays blocked. |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
 | v0.8–v1.0 | Separate pressure benchmark, ventilation, solar and thermal screening, then an integrated report. | Deferred |
 
-Case A is **80 mm wide, 80 mm deep and 160 mm high**. A single block spans 1 × 1 × 2 in width, depth and height units. Use [the generated STL](../results/caseA.stl) after checking the experimental coordinate origin. The archived [Case A note](CASE_A.md) documents repeated points.
+Case A is **80 mm wide, 80 mm deep and 160 mm high**. A single block spans 1 × 1 × 2 in width, depth and height units. The [reference STL](../results/caseA.stl) and the fitted block mesh share the verified coordinates. The archived [Case A note](CASE_A.md) documents repeated points.
 
 Each milestone includes a short technical note, exact commands, limitations and a decision. A failed gate stays visible and blocks dependent claims. Timing estimates for a laptop remain open until runs on that machine.
 
@@ -21,7 +21,7 @@ Each milestone includes a short technical note, exact commands, limitations and 
 
 The [v0.2.1 protocol](PROTOCOL_021.md) stops the present search after six solves or three working days, whichever comes first. The six solves are complete. Further roughness tuning against these observations would compromise interpretation.
 
-The next useful question is how much a change in inflow affects the apparent building response. Confirm the geometry and coordinate mapping first. Predeclare two contrasting inflows and matched empty and occupied meshes. Report each raw profile alongside the difference between occupied and empty cases at identical physical points. Include residual failures. This comparison can reveal sensitivity, but cannot remove the effect of an inconsistent incident flow on the wake. Keep C and D reserved. Resume predictive work only after the intended empty mesh and closure pass a separately frozen inflow protocol.
+The [paired building study](RESULTS_03.md) found persistent excess reverse flow. Before any transfer, resolve the inlet qualification and Reynolds-number discrepancy, then freeze a new Case A protocol to distinguish near-wake resolution from turbulence-model effects. Report matched empty cases for each closure. The occupied minus empty difference measures sensitivity but cannot remove the effect of incoming turbulence on the wake. Keep C and D reserved.
 
 ## Before the first production simulation
 

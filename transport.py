@@ -123,14 +123,14 @@ def snapshot(case, step, name, grid=BASE, prescribed=inlet):
     return data, peak_uy
 
 
-def residuals(log):
+def residuals(log, steps=T, window=SPEC["last_residual_window"]):
     blocks = re.split(r"^Time = (\d+)\s*$", log, flags=re.MULTILINE)
-    if list(map(int, blocks[1::2])) != list(range(1, T + 1)) or not re.search(
+    if list(map(int, blocks[1::2])) != list(range(1, steps + 1)) or not re.search(
         r"^End\s*$", log, re.MULTILINE
     ):
         raise ValueError("Incomplete run")
     values = {}
-    for step in range(T - SPEC["last_residual_window"] + 1, T + 1):
+    for step in range(steps - window + 1, steps + 1):
         block = blocks[step * 2]
         row = {}
         for key, val in re.findall(

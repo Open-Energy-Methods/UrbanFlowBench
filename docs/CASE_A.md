@@ -2,7 +2,7 @@
 
 ## Geometry and units
 
-The [experiment description](https://zenodo.org/records/15050148/files/readme_caseA.md?download=1) specifies width, depth and height of 80, 80 and 160 mm respectively. Write dimensions with named axes. Confirm the origin and axis directions against the measurement diagrams before meshing.
+The [experiment description](https://zenodo.org/records/15050148/files/readme_caseA.md?download=1) specifies width, depth and height of 80, 80 and 160 mm respectively. The [diagram check](PROTOCOL_03.md#physical-frame) confirms the origin at the base centre, flow toward +x and measurements at y ≤ 0. The v0.3 mesh generator checks the coordinates of the 66 centre-plane readings and the two 60-point horizontal planes.
 
 The approach file reports height, mean streamwise velocity, three RMS fluctuation components and turbulent kinetic energy. The spatial file includes measurement IDs, coordinates and all three mean velocities. The RMS values are dimensional. Any intensity calculation must name its velocity denominator.
 
