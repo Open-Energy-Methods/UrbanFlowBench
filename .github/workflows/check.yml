@@ -42,3 +42,8 @@ jobs:
           python diagnostics_report.py
           python diagnostics_plot.py
           git diff --exit-code -- results/diagnostics/
+      - name: Recompute stress-based inlet qualification
+        run: |
+          python stress_report.py
+          python stress_plot.py
+          git diff --exit-code -- results/stress/

@@ -2,13 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.2 · The SST solver settled with first-order upwind and still predicted the wrong flow direction.** At the last wake probe, the wind tunnel measured +1.39 m/s and the upwind run predicted −0.31 m/s. Lowering equation relaxation alone left a 51.79% change in streamwise velocity between the last two checkpoints, relative to the roof-height approach speed.
+**v0.3.3 · None of six inlet tests preserved the approach flow.** At 20 mm above the floor, the proposed inlet reproduced the tunnel velocity within 0.08% at the building location while underpredicting turbulent kinetic energy by 32.86%. The test used an empty domain to isolate changes that happen before adding a building.
 
-![Velocity stability across iterations compared with the measured downstream flow](results/diagnostics/comparison.svg)
+[Results and source audit](docs/RESULTS_033.md) · [Frozen protocol](docs/PROTOCOL_033.md) · [Reproduce the six runs](docs/REPRODUCE_033.md) · [Study plan](docs/PLAN.md)
 
-[Results and inlet profiles](docs/RESULTS_032.md) · [Frozen protocol](docs/PROTOCOL_032.md) · [Reproduce the eight runs](docs/REPRODUCE_032.md) · [Study plan](docs/PLAN.md)
+![Six inlet tests show the difference between profile preservation and agreement at one station](results/stress/qualification.svg)
 
-The upwind scheme adds numerical diffusion. Its numerical pass leaves the wake error and incoming turbulence unresolved. Model selection and transfer to C and D remain on hold.
+The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. Model selection and independent evaluation on C and D remain on hold.
 
 Previous studies cover the [pilot](docs/PILOT.md), [3D inlet checks](docs/RESULTS_02.md), [grid and dissipation study](docs/RESULTS_021.md), [12-run building and inlet comparison](docs/RESULTS_03.md) and [four-model wake study](docs/RESULTS_031.md).
 
@@ -41,6 +41,8 @@ python wake_report.py
 python wake_plot.py
 python diagnostics_report.py
 python diagnostics_plot.py
+python stress_report.py
+python stress_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.
