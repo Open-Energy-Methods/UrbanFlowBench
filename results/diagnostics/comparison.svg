@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="592" viewBox="0 0 1160 592">
+<title>Case A solver stability and downstream flow direction</title>
+<desc>Maximum absolute change in streamwise velocity over 181 points between iterations. The right panel shows final U at 260 mm downstream of the building centre and 10 mm above the floor.</desc>
+<rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="43" text-anchor="start" font-size="27" fill="#142e43" font-weight="700">Does a steadier solution get the wake direction right?</text>
+<text x="32" y="73" text-anchor="start" font-size="16" fill="#4d6576" font-weight="400">Case A   /   Building runs   /   Numerical checks include all velocity components, turbulence, residuals and flux</text>
+<text x="32" y="121" text-anchor="start" font-size="17" fill="#142e43" font-weight="700">Configuration</text>
+<text x="264" y="121" text-anchor="start" font-size="17" fill="#142e43" font-weight="700">Peak change in U  (% of roof-height speed)</text>
+<text x="773" y="121" text-anchor="start" font-size="17" fill="#142e43" font-weight="700">Final U at x = 260 mm  (m/s)</text>
+<text x="319" y="153" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">200–400</text>
+<text x="433" y="153" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">400–600</text>
+<text x="547" y="153" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">600–800</text>
+<text x="661" y="153" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">800–1000</text>
+<text x="32" y="153" text-anchor="start" font-size="14" fill="#4d6576" font-weight="400">Building checks</text>
+<text x="773" y="153" text-anchor="start" font-size="14" fill="#4d6576" font-weight="400">Centreline, 10 mm above the floor</text>
+<path d="M772.0 184 l0 292" stroke="#d7e3ea" stroke-width="1" fill="none"/>
+<text x="772.0" y="176" text-anchor="middle" font-size="13" fill="#4d6576" font-weight="400">-2</text>
+<path d="M853.5 184 l0 292" stroke="#d7e3ea" stroke-width="1" fill="none"/>
+<text x="853.5" y="176" text-anchor="middle" font-size="13" fill="#4d6576" font-weight="400">-1</text>
+<path d="M935.0 184 l0 292" stroke="#7893a3" stroke-width="1" fill="none"/>
+<text x="935.0" y="176" text-anchor="middle" font-size="13" fill="#4d6576" font-weight="400">0</text>
+<path d="M1016.5 184 l0 292" stroke="#d7e3ea" stroke-width="1" fill="none"/>
+<text x="1016.5" y="176" text-anchor="middle" font-size="13" fill="#4d6576" font-weight="400">1</text>
+<path d="M1098.0 184 l0 292" stroke="#d7e3ea" stroke-width="1" fill="none"/>
+<text x="1098.0" y="176" text-anchor="middle" font-size="13" fill="#4d6576" font-weight="400">2</text>
+<path d="M1047.99975 184 v292" stroke="#00665f" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="1047.99975" y="500" text-anchor="middle" font-size="14" fill="#00665f" font-weight="700">Tunnel +1.39</text>
+<text x="32" y="208" text-anchor="start" font-size="16" fill="#142e43" font-weight="700">SST reference</text>
+<text x="32" y="229" text-anchor="start" font-size="14" fill="#a33b17" font-weight="400">Failed</text>
+<rect x="264" y="192" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="319" y="221" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">53.15</text>
+<rect x="378" y="192" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="433" y="221" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">50.13</text>
+<rect x="492" y="192" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="547" y="221" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">47.76</text>
+<rect x="606" y="192" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="661" y="221" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">43.64</text>
+<path d="M935 215 l-35.4102486414745 0" stroke="#142e43" stroke-width="3" fill="none"/>
+<circle cx="899.6" cy="215" r="5" fill="#142e43"/>
+<text x="889.5897513585255" y="220" text-anchor="end" font-size="14" fill="#142e43" font-weight="700">-0.43</text>
+<text x="32" y="268" text-anchor="start" font-size="16" fill="#142e43" font-weight="700">SST lower relaxation</text>
+<text x="32" y="289" text-anchor="start" font-size="14" fill="#a33b17" font-weight="400">Failed</text>
+<rect x="264" y="252" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="319" y="281" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">58.00</text>
+<rect x="378" y="252" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="433" y="281" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">23.21</text>
+<rect x="492" y="252" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="547" y="281" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">37.04</text>
+<rect x="606" y="252" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="661" y="281" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">51.79</text>
+<path d="M935 275 l-59.5736449660835 0" stroke="#142e43" stroke-width="3" fill="none"/>
+<circle cx="875.4" cy="275" r="5" fill="#142e43"/>
+<text x="865.4263550339165" y="280" text-anchor="end" font-size="14" fill="#142e43" font-weight="700">-0.73</text>
+<text x="32" y="328" text-anchor="start" font-size="16" fill="#142e43" font-weight="700">SST first-order upwind</text>
+<text x="32" y="349" text-anchor="start" font-size="14" fill="#00665f" font-weight="400">Passed</text>
+<rect x="264" y="312" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="319" y="341" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">0.11</text>
+<rect x="378" y="312" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="433" y="341" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<rect x="492" y="312" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="547" y="341" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<rect x="606" y="312" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="661" y="341" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<path d="M935 335 l-25.2458581007865 0" stroke="#142e43" stroke-width="3" fill="none"/>
+<circle cx="909.8" cy="335" r="5" fill="#142e43"/>
+<text x="899.7541418992136" y="340" text-anchor="end" font-size="14" fill="#142e43" font-weight="700">-0.31</text>
+<text x="32" y="388" text-anchor="start" font-size="16" fill="#142e43" font-weight="700">Standard k–ε reference</text>
+<text x="32" y="409" text-anchor="start" font-size="14" fill="#00665f" font-weight="400">Passed</text>
+<rect x="264" y="372" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="319" y="401" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">0.05</text>
+<rect x="378" y="372" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="433" y="401" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<rect x="492" y="372" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="547" y="401" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<rect x="606" y="372" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="661" y="401" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<path d="M935 395 l-28.8146396487615 0" stroke="#142e43" stroke-width="3" fill="none"/>
+<circle cx="906.2" cy="395" r="5" fill="#142e43"/>
+<text x="896.1853603512385" y="400" text-anchor="end" font-size="14" fill="#142e43" font-weight="700">-0.35</text>
+<text x="32" y="448" text-anchor="start" font-size="16" fill="#142e43" font-weight="700">Standard k–ε finer z</text>
+<text x="32" y="469" text-anchor="start" font-size="14" fill="#00665f" font-weight="400">Passed</text>
+<rect x="264" y="432" width="110" height="47" rx="4" fill="#fce5d8"/>
+<text x="319" y="461" text-anchor="middle" font-size="16" fill="#a33b17" font-weight="700">1.42</text>
+<rect x="378" y="432" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="433" y="461" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">0.02</text>
+<rect x="492" y="432" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="547" y="461" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<rect x="606" y="432" width="110" height="47" rx="4" fill="#d7eeeb"/>
+<text x="661" y="461" text-anchor="middle" font-size="16" fill="#00665f" font-weight="700">&lt;0.01</text>
+<path d="M935 455 l-22.178945026525998 0" stroke="#142e43" stroke-width="3" fill="none"/>
+<circle cx="912.8" cy="455" r="5" fill="#142e43"/>
+<text x="902.821054973474" y="460" text-anchor="end" font-size="14" fill="#142e43" font-weight="700">-0.27</text>
+<path d="M32 515 l1096 0" stroke="#d7e3ea" stroke-width="1" fill="none"/>
+<text x="32" y="544" text-anchor="start" font-size="15" fill="#142e43" font-weight="400">Teal cells meet the 1% U change limit. Only the last interval enters the numerical decision. Each interval covers 200 iterations.</text>
+<text x="32" y="570" text-anchor="start" font-size="15" fill="#4d6576" font-weight="400">Negative U indicates reverse flow. The dashed line marks the tunnel mean. Solver iterations have no physical time scale.</text>
+</g></svg>

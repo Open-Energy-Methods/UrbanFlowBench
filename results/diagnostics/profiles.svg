@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="586" viewBox="0 0 1110 586">
+<title>Measured, imposed and transported k profiles at 17 tunnel levels</title>
+<rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="40" text-anchor="start" font-size="26" fill="#142e43" font-weight="700">Where does the turbulence profile change?</text>
+<text x="32" y="69" text-anchor="start" font-size="16" fill="#4d6576" font-weight="400">Empty domain   /   Standard k–ε   /   Each curve connects the same 17 heights</text>
+<text x="32" y="106" text-anchor="start" font-size="15" fill="#182f43" font-weight="700">Tunnel</text>
+<text x="145" y="106" text-anchor="start" font-size="15" fill="#a04416" font-weight="700">14 lower cells</text>
+<text x="308" y="106" text-anchor="start" font-size="15" fill="#007572" font-weight="700">28 lower cells</text>
+<path d="M545 100 l43 0" stroke="#4d6576" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<text x="600" y="106" text-anchor="start" font-size="15" fill="#142e43" font-weight="400">Imposed inlet</text>
+<path d="M807 100 l43 0" stroke="#4d6576" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text x="865" y="106" text-anchor="start" font-size="15" fill="#142e43" font-weight="400">At building centre</text>
+<text x="86" y="151" text-anchor="start" font-size="19" fill="#142e43" font-weight="700">Measured inlet</text>
+<path d="M86 470 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="475" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">0</text>
+<path d="M86 420 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="425" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">50</text>
+<path d="M86 370 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="375" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">100</text>
+<path d="M86 320 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="325" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">150</text>
+<path d="M86 270 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="275" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">200</text>
+<path d="M86 220 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="225" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">250</text>
+<path d="M86 170 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="76" y="175" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">300</text>
+<path d="M86.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="86.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.0</text>
+<path d="M139.75 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="139.75" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.1</text>
+<path d="M193.5 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="193.5" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.2</text>
+<path d="M247.25 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="247.25" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.3</text>
+<path d="M301.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="301.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.4</text>
+<path d="M354.75 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="354.75" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.5</text>
+<path d="M408.5 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="408.5" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.6</text>
+<path d="M462.25 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="462.25" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.7</text>
+<path d="M516.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="516.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.8</text>
+<text x="301" y="523" text-anchor="middle" font-size="15" fill="#142e43" font-weight="400">Turbulent kinetic energy k (m²/s²)</text>
+<text transform="translate(34,320) rotate(-90)" text-anchor="middle" fill="#4d6576" font-size="15">Height (mm)</text>
+<polyline points="298.26,460.00 319.79,450.00 350.45,430.00 374.60,410.00 392.61,390.00 402.22,370.00 423.01,350.00 427.83,330.00 433.38,310.00 434.37,305.00 438.44,300.00 436.59,290.00 439.30,280.00 440.54,260.00 434.80,240.00 423.18,220.00 402.84,170.00" fill="none" stroke="#a04416" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="299.91,460.00 320.89,450.00 350.10,430.00 375.18,410.00 393.57,390.00 400.44,370.00 421.71,350.00 427.31,330.00 434.22,310.00 434.37,305.00 438.44,300.00 436.59,290.00 439.30,280.00 440.54,260.00 434.80,240.00 423.18,220.00 402.84,170.00" fill="none" stroke="#007572" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="246.55,460.00 276.53,450.00 313.52,430.00 343.01,410.00 368.46,390.00 390.48,370.00 409.23,350.00 424.50,330.00 436.59,310.00 439.13,305.00 441.49,300.00 445.55,290.00 448.84,280.00 453.22,260.00 454.66,240.00 453.37,220.00 438.71,170.00" fill="none" stroke="#a04416" stroke-width="2.4" stroke-dasharray="none"/>
+<polyline points="254.05,460.00 277.44,450.00 314.47,430.00 344.49,410.00 369.97,390.00 391.88,370.00 410.32,350.00 425.51,330.00 437.39,310.00 439.89,305.00 442.20,300.00 446.18,290.00 449.40,280.00 453.64,260.00 454.98,240.00 453.61,220.00 438.83,170.00" fill="none" stroke="#007572" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="301.00" cy="460.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="320.89" cy="450.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="350.45" cy="430.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="375.18" cy="410.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="394.52" cy="390.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="400.44" cy="370.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="423.01" cy="350.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="427.31" cy="330.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="436.45" cy="310.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="431.61" cy="305.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="439.14" cy="300.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="435.38" cy="290.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="440.21" cy="280.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="441.29" cy="260.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="435.91" cy="240.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="422.47" cy="220.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="404.74" cy="170.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<text x="619" y="151" text-anchor="start" font-size="19" fill="#142e43" font-weight="700">Equilibrium inlet</text>
+<path d="M619 470 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="475" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">0</text>
+<path d="M619 420 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="425" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">50</text>
+<path d="M619 370 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="375" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">100</text>
+<path d="M619 320 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="325" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">150</text>
+<path d="M619 270 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="275" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">200</text>
+<path d="M619 220 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="225" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">250</text>
+<path d="M619 170 l430 0" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="609" y="175" text-anchor="end" font-size="14" fill="#4d6576" font-weight="400">300</text>
+<path d="M619.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="619.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.0</text>
+<path d="M672.75 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="672.75" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.1</text>
+<path d="M726.5 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="726.5" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.2</text>
+<path d="M780.25 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="780.25" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.3</text>
+<path d="M834.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="834.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.4</text>
+<path d="M887.75 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="887.75" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.5</text>
+<path d="M941.5 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="941.5" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.6</text>
+<path d="M995.25 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="995.25" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.7</text>
+<path d="M1049.0 170 l0 300" stroke="#d7e3ea" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="1049.0" y="495" text-anchor="middle" font-size="14" fill="#4d6576" font-weight="400">0.8</text>
+<text x="834" y="523" text-anchor="middle" font-size="15" fill="#142e43" font-weight="400">Turbulent kinetic energy k (m²/s²)</text>
+<text transform="translate(567,320) rotate(-90)" text-anchor="middle" fill="#4d6576" font-size="15">Height (mm)</text>
+<polyline points="730.58,460.00 730.58,450.00 730.58,430.00 730.58,410.00 730.58,390.00 730.58,370.00 730.58,350.00 730.58,330.00 730.58,310.00 730.58,305.00 730.58,300.00 730.58,290.00 730.58,280.00 730.58,260.00 730.58,240.00 730.58,220.00 730.58,170.00" fill="none" stroke="#a04416" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="730.58,460.00 730.58,450.00 730.58,430.00 730.58,410.00 730.58,390.00 730.58,370.00 730.58,350.00 730.58,330.00 730.58,310.00 730.58,305.00 730.58,300.00 730.58,290.00 730.58,280.00 730.58,260.00 730.58,240.00 730.58,220.00 730.58,170.00" fill="none" stroke="#007572" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="735.03,460.00 736.68,450.00 732.43,430.00 731.41,410.00 731.12,390.00 731.03,370.00 730.98,350.00 730.92,330.00 730.86,310.00 730.85,305.00 730.83,300.00 730.80,290.00 730.78,280.00 730.73,260.00 730.69,240.00 730.66,220.00 730.61,170.00" fill="none" stroke="#a04416" stroke-width="2.4" stroke-dasharray="none"/>
+<polyline points="735.73,460.00 732.09,450.00 730.58,430.00 730.56,410.00 730.73,390.00 730.83,370.00 730.86,350.00 730.84,330.00 730.80,310.00 730.79,305.00 730.78,300.00 730.76,290.00 730.73,280.00 730.70,260.00 730.66,240.00 730.64,220.00 730.59,170.00" fill="none" stroke="#007572" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="834.00" cy="460.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="853.89" cy="450.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="883.45" cy="430.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="908.17" cy="410.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="927.52" cy="390.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="933.44" cy="370.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="956.01" cy="350.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="960.31" cy="330.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="969.45" cy="310.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="964.61" cy="305.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="972.14" cy="300.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="968.38" cy="290.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="973.21" cy="280.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="974.29" cy="260.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="968.91" cy="240.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="955.47" cy="220.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<circle cx="937.74" cy="170.00" r="3.6" fill="#182f43" stroke="white" stroke-width="0.9"/>
+<text x="32" y="565" text-anchor="start" font-size="15" fill="#4d6576" font-weight="400">The tunnel points inform the measured inlet. Overlapping dashed lines indicate similar imposed values on the two grids.</text>
+</g></svg>

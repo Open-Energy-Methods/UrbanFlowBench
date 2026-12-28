@@ -104,7 +104,7 @@ class Mesh:
             counts = (
                 (a, refinement["roof_x_cells"], sum(row[1] for row in wake)),
                 counts[1],
-                (h, sum(row[1] for row in upper)),
+                (refinement.get("lower_cells", h), sum(row[1] for row in upper)),
             )
             ratios = ((1 / r, 1, wake), ratios[1], (1, upper))
         self.counts = counts

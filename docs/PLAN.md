@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.3.1
+# UrbanFlowBench master plan v0.3.2
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -9,6 +9,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.2.1 | Check grid sensitivity and inlet–wall compatibility under a new protocol. Repeat the empty-domain gates before adding the building. | [Fixed matrix complete](RESULTS_021.md). Neither shear inlet passed. |
 | v0.3 | Exploratory Case A with matched empty domains and explicit inflow sensitivity. Document three mesh levels before any model ranking. | [Twelve runs complete](RESULTS_03.md). Predictive use stays blocked. |
 | v0.3.1 | Compare four turbulence treatments with matched empty domains and targeted refinement. Inspect wall shear and model spread. | [Eight runs complete](RESULTS_031.md). SST building checks failed and inlet drift persists. |
+| v0.3.2 | Isolate SST relaxation and velocity convection, refine the lower grid and examine two equilibrium controls. | [Eight new runs](RESULTS_032.md). First-order upwind settles SST but misses the wake direction. |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
@@ -24,7 +25,9 @@ The [v0.2.1 protocol](PROTOCOL_021.md) stops the present search after six solves
 
 The [paired building study](RESULTS_03.md) found persistent excess reverse flow. The [four-model comparison](RESULTS_031.md) reproduced the sign error in the three passing pairs and resolved the [Reynolds-number convention](CASE_A.md#reynolds-number-and-probe-height). The occupied minus empty difference measures sensitivity but cannot remove the effect of incoming turbulence on the wake.
 
-Next, investigate the failed SST run with off-centre monitoring under a separate frozen numerical protocol. Keep the failed reference. Establish the upstream development and floor conditions before changing the inflow. These are separate questions. Reducing the residuals alone cannot qualify the inlet. Keep C and D reserved.
+The [SST diagnostics](RESULTS_032.md) showed that a numerically settled solution can still predict the wrong flow direction. Keep first-order upwind as a diagnostic only. End this matrix here.
+
+Next, review the experimental upstream development, floor treatment and available approach measurements. Document what can be reconstructed and the uncertainties that remain. Require independent evidence for any new roughness or dissipation prescription, then freeze an empty-domain check before spending more runs on the building. Keep C and D reserved.
 
 ## Before the first production simulation
 

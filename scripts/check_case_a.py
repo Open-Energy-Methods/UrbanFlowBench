@@ -91,20 +91,56 @@ def check_wall(case, arch, coords):
     return total
 
 
-def check(root, arch, wake=False):
+def check_extra(case, arch, coords, axes, ijk):
+    """Compare earlier occupied U snapshots and final native drift profiles."""
+    if case.name.endswith("_building"):
+        data = np.loadtxt(arch / (case.name + "_early.csv"), skiprows=1, delimiter=",")
+        if data.shape != (181, 6):
+            raise ValueError("Missing early samples")
+        for j, step in enumerate(["200", "400", "600"]):
+            full = np.full(tuple(map(len, axes)), np.nan)
+            full[ijk] = read(case / step / "U", 3)[:, 0]
+            values = RegularGridInterpolator(axes, full)(data[:, :3])
+            np.testing.assert_allclose(
+                values, data[:, j + 3], atol=1e-7, rtol=0, equal_nan=False
+            )
+        return 181 * 3
+    data = np.loadtxt(arch / (case.name + "_native.csv"), skiprows=1, delimiter=",")
+    diss = "omega" if (case / "0/omega").exists() else "epsilon"
+    values = np.column_stack(
+        [
+            read(case / "1000" / field, n)[:, 0]
+            for field, n in (("U", 3), ("k", 1), (diss, 1))
+        ]
+    )
+    from scipy.spatial import cKDTree
+
+    distance, indices = cKDTree(coords).query(data[:, :3])
+    if distance.max() > 1e-9 or len(set(indices)) != len(indices):
+        raise ValueError("Native cell coordinate mismatch")
+    np.testing.assert_allclose(
+        values[indices], data[:, 3:], atol=1e-8, rtol=0, equal_nan=False
+    )
+    return 3 * len(indices)
+
+
+def check(root, arch, wake=False, diagnostics=False):
+    extra = 0
     total = 0
     worst = 0
     files = sorted(arch.glob("*_building.csv")) + sorted(arch.glob("*_empty.csv"))
     wall_count = 0
-    if len(files) != (8 if wake else 12):
+    if len(files) != (8 if wake or diagnostics else 12):
         raise ValueError("Missing or extra sample sets")
     for file in files:
         case = root / file.stem
         coords = cells(case)
-        if wake:
+        if wake or diagnostics:
             wall_count += check_wall(case, arch, coords)
         axes = [np.unique(v) for v in coords.T]
         ijk = tuple(np.searchsorted(a, c) for a, c in zip(axes, coords.T))
+        if diagnostics:
+            extra += check_extra(case, arch, coords, axes, ijk)
         data = np.loadtxt(arch / (case.name + ".csv"), skiprows=1, delimiter=",")
         for j, step in enumerate(["800", "1000"]):
             values = np.column_stack(
@@ -119,10 +155,16 @@ def check(root, arch, wake=False):
             worst = max(worst, diff)
             total += calculated.size
         print(case.name, diff, flush=True)
-    if total != (12064 if wake else 18096):
+    if total != (12184 if diagnostics else 12064 if wake else 18096):
         raise ValueError("Unexpected point count")
     if wake and wall_count != 944:
         raise ValueError("Unexpected wall count")
+    if diagnostics:
+        if extra != 5841:
+            raise ValueError("Unexpected history or native sample count")
+        if wall_count != 972:
+            raise ValueError("Unexpected wall count")
+        print("Additional U and native field values", extra)
     print(total, worst, wall_count)
 
 
@@ -130,8 +172,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--archive", type=Path, default=Path("results/building"))
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--diagnostics",
+        action="store_true",
+        help="Check v0.3.2 wall, native and history samples",
+    )
+    mode.add_argument(
         "--wake", action="store_true", help="Check v0.3.1 archive including wall inputs"
     )
     args = parser.parse_args()
-    check(args.root, args.archive, args.wake)
+    check(args.root, args.archive, args.wake, args.diagnostics)

@@ -37,3 +37,8 @@ jobs:
           python wake_report.py
           python wake_plot.py
           git diff --exit-code -- results/wake/
+      - name: Recompute SST, inlet and lower-grid comparisons
+        run: |
+          python diagnostics_report.py
+          python diagnostics_plot.py
+          git diff --exit-code -- results/diagnostics/
