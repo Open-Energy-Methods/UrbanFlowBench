@@ -1,0 +1,12 @@
+{
+  "base": "9579e6cda50a0f622a92ccbeece458edb4785d87",
+  "models": ["kEpsilon","realizableKE","RNGkEpsilon","kOmegaSST"],
+  "inlet": "measured",
+  "reference_grid": "medium",
+  "roof_x_cells": 13,
+  "downstream": [[0.28,25,1.8],[1.32,14,13]],
+  "above": [[0.12,12,2],[0.68,10,10]],
+  "omega_beta_star": 0.09,
+  "nu": 0.000015,
+  "domains": ["empty","building"]
+}
