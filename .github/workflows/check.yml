@@ -52,3 +52,8 @@ jobs:
           python balance_report.py
           python balance_plot.py
           git diff --exit-code -- results/balance/
+      - name: Recompute three-station profiles and averaging sensitivity
+        run: |
+          python stations_report.py
+          python stations_plot.py
+          git diff --exit-code -- results/stations/

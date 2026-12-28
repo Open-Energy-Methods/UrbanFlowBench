@@ -2,13 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.4 · Why does the approach flow change in an empty domain?** The measured shear profile conflicts with exact parallel flow under the imposed boundaries. In the main case, turbulence production at the building station supplied 80.4% of the turbulent kinetic energy lost to dissipation. Net diffusion removed another 3.9%. Advection accounted for the remaining 23.4% in the reconstructed balance.
+**v0.3.5 · Does sampling at three stations explain the turbulence deficit?** At 20 mm above the floor, simulated turbulent kinetic energy in the main case was 32.86% below the tunnel reference at the centre and 33.65% below it using the three-station average. At roof height the average differed from the centre by only 0.98%, even though the end-to-end change reached 12.90% of the centre value.
 
-[Transport audit](docs/RESULTS_034.md) · [Frozen scope](docs/PROTOCOL_034.md) · [Reproduce the analysis](docs/REPRODUCE_034.md) · [Study plan](docs/PLAN.md)
+[Three-station results](docs/RESULTS_035.md) · [Frozen scope](docs/PROTOCOL_035.md) · [Reproduce the analysis](docs/REPRODUCE_035.md) · [Study plan](docs/PLAN.md)
 
-![Incident stress constraints and the stress18 turbulence budget](results/balance/budget.svg)
+![Three simulated station values compared with the tunnel average at two heights](results/stations/comparison.svg)
 
-This analysis reuses [six empty-domain solutions](docs/RESULTS_033.md). None preserved the prescribed profiles within the agreed limits. The three-station tunnel average cannot establish how the flow changed between stations.
+This analysis reuses [six empty-domain solutions](docs/RESULTS_033.md). None preserved the prescribed profiles within the agreed limits. The [transport audit](docs/RESULTS_034.md) explains why spatial development matters. Only the tunnel average is available, so measured station-to-station changes remain unknown.
 
 The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. Model selection and independent evaluation on C and D remain on hold.
 
@@ -47,6 +47,8 @@ python stress_report.py
 python stress_plot.py
 python balance_report.py
 python balance_plot.py
+python stations_report.py
+python stations_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="586" viewBox="0 0 1140 586" role="img">
+<title>Simulated turbulent kinetic energy rises downstream at 20 mm and falls at 160 mm. Both averages fall below the tunnel reference.</title>
+<rect width="1140" height="586" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="40" text-anchor="start" font-size="26" font-weight="700" fill="#132e43">A three-station average can hide changes along the flow</text>
+<text x="32" y="70" text-anchor="start" font-size="16" font-weight="400" fill="#52657a">Case A   /   Empty domain   /   stress18   /   Turbulent kinetic energy k (m²/s²)</text>
+<line x1="33" y1="105" x2="70" y2="105" stroke="#00756c" stroke-width="3" stroke-dasharray="none"/>
+<text x="81" y="110" text-anchor="start" font-size="16" font-weight="400" fill="#00756c">Simulated at each station</text>
+<line x1="383" y1="105" x2="420" y2="105" stroke="#132e43" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="431" y="110" text-anchor="start" font-size="16" font-weight="400" fill="#132e43">Simulation average</text>
+<line x1="733" y1="105" x2="770" y2="105" stroke="#ad401a" stroke-width="3" stroke-dasharray="none"/>
+<text x="781" y="110" text-anchor="start" font-size="16" font-weight="400" fill="#ad401a">Tunnel average</text>
+<line x1="32" y1="131" x2="1108" y2="131" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<line x1="570" y1="150" x2="570" y2="515" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="170" text-anchor="start" font-size="21" font-weight="700" fill="#132e43">20 mm above the floor</text>
+<line x1="97" y1="440.0" x2="472" y2="440.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="445.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.2</text>
+<line x1="97" y1="392.0" x2="472" y2="392.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="397.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.3</text>
+<line x1="97" y1="344.0" x2="472" y2="344.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="349.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.4</text>
+<line x1="97" y1="296.0" x2="472" y2="296.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="301.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.5</text>
+<line x1="97" y1="248.00000000000003" x2="472" y2="248.00000000000003" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="253.00000000000003" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.6</text>
+<line x1="97" y1="200.00000000000003" x2="472" y2="200.00000000000003" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="205.00000000000003" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.7</text>
+<line x1="97" y1="326.24" x2="472" y2="326.24" stroke="#ad401a" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="487" y="331.24" text-anchor="start" font-size="14" font-weight="700" fill="#ad401a">0.437</text>
+<line x1="97" y1="396.82206672933467" x2="472" y2="396.82206672933467" stroke="#132e43" stroke-width="2.4" stroke-dasharray="8 4"/>
+<text x="487" y="401.82206672933467" text-anchor="start" font-size="14" font-weight="700" fill="#132e43">0.290</text>
+<line x1="97.0" y1="402.57197244607715" x2="284.5" y2="395.1678671417401" stroke="#00756c" stroke-width="3" stroke-dasharray="none"/>
+<line x1="284.5" y1="395.1678671417401" x2="472.0" y2="392.7263606001867" stroke="#00756c" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="97.0" cy="402.57197244607715" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="97.0" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">−320</text>
+<circle cx="284.5" cy="395.1678671417401" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="284.5" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">0</text>
+<circle cx="472.0" cy="392.7263606001867" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="472.0" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">+320</text>
+<text x="284.5" y="491" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">Streamwise position (mm)</text>
+<text x="35" y="531" text-anchor="start" font-size="16" font-weight="700" fill="#00756c">End to end   +6.99%</text>
+<text x="265" y="531" text-anchor="start" font-size="16" font-weight="700" fill="#132e43">Mean vs centre   -1.17%</text>
+<text x="585" y="170" text-anchor="start" font-size="21" font-weight="700" fill="#132e43">160 mm at roof height</text>
+<line x1="647" y1="440.0" x2="1022" y2="440.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="445.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.2</text>
+<line x1="647" y1="392.0" x2="1022" y2="392.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="397.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.3</text>
+<line x1="647" y1="344.0" x2="1022" y2="344.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="349.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.4</text>
+<line x1="647" y1="296.0" x2="1022" y2="296.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="301.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.5</text>
+<line x1="647" y1="248.00000000000003" x2="1022" y2="248.00000000000003" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="253.00000000000003" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.6</text>
+<line x1="647" y1="200.00000000000003" x2="1022" y2="200.00000000000003" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="635" y="205.00000000000003" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0.7</text>
+<line x1="647" y1="223.04" x2="1022" y2="223.04" stroke="#ad401a" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="1037" y="228.04" text-anchor="start" font-size="14" font-weight="700" fill="#ad401a">0.652</text>
+<line x1="647" y1="292.4022773216566" x2="1022" y2="292.4022773216566" stroke="#132e43" stroke-width="2.4" stroke-dasharray="8 4"/>
+<text x="1037" y="297.4022773216566" text-anchor="start" font-size="14" font-weight="700" fill="#132e43">0.507</text>
+<line x1="647.0" y1="275.66173668710803" x2="834.5" y2="294.76848150432295" stroke="#00756c" stroke-width="3" stroke-dasharray="none"/>
+<line x1="834.5" y1="294.76848150432295" x2="1022.0" y2="306.77661377353877" stroke="#00756c" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="647.0" cy="275.66173668710803" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="647.0" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">−320</text>
+<circle cx="834.5" cy="294.76848150432295" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="834.5" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">0</text>
+<circle cx="1022.0" cy="306.77661377353877" r="6.5" fill="#00756c" stroke="white" stroke-width="1.5"/>
+<text x="1022.0" y="465" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">+320</text>
+<text x="834.5" y="491" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">Streamwise position (mm)</text>
+<text x="585" y="531" text-anchor="start" font-size="16" font-weight="700" fill="#00756c">End to end   -12.90%</text>
+<text x="815" y="531" text-anchor="start" font-size="16" font-weight="700" fill="#132e43">Mean vs centre   +0.98%</text>
+<text x="32" y="569" text-anchor="start" font-size="16" font-weight="400" fill="#52657a">Both changes use the centre value as denominator. Only the tunnel average is available at each height.</text>
+</g>
+</svg>
