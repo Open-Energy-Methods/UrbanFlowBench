@@ -123,7 +123,7 @@ def snapshot(case, step, name, grid=BASE, prescribed=inlet):
     return data, peak_uy
 
 
-def residuals(log, steps=T, window=SPEC["last_residual_window"]):
+def residuals(log, steps=T, window=SPEC["last_residual_window"], equations=RES):
     blocks = re.split(r"^Time = (\d+)\s*$", log, flags=re.MULTILINE)
     if list(map(int, blocks[1::2])) != list(range(1, steps + 1)) or not re.search(
         r"^End\s*$", log, re.MULTILINE
@@ -140,9 +140,9 @@ def residuals(log, steps=T, window=SPEC["last_residual_window"]):
             if not math.isfinite(v) or v < 0:
                 raise ValueError("Invalid residual")
             row[key] = max(v, row.get(key, 0.0))
-        if set(row) != set(RES):
+        if set(row) != set(equations):
             raise ValueError("Incomplete solver residuals")
-        values[str(step)] = [row[key] for key in RES]
+        values[str(step)] = [row[key] for key in equations]
     return values
 
 

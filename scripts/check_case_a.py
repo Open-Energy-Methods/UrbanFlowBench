@@ -1,6 +1,7 @@
 """Optional NumPy/SciPy check using physical face centroids and raw fields."""
 
 import argparse
+import re
 from pathlib import Path
 
 import numpy as np
@@ -31,15 +32,77 @@ def cells(case):
     return np.round(coords / 6, 11)
 
 
-def check(root, arch):
+def check_wall(case, arch, coords):
+    """Select wall faces geometrically, independently of the block indices."""
+    root = case / "constant/polyMesh"
+    pts = read(root / "points", 3)
+    faces = read(root / "faces", 5)[:, 1:].astype(int)
+    owners = read(root / "owner", 1).ravel().astype(int)
+    boundary = (root / "boundary").read_text()
+    expected = np.genfromtxt(
+        arch / (case.name + "_wall.csv"),
+        delimiter=",",
+        names=True,
+        dtype=None,
+        encoding="utf8",
+    )
+    surfaces = (
+        {"ground": ("floor", 0.0)}
+        if case.name.endswith("empty")
+        else {"ground": ("wake", 0.0), "building": ("roof", 0.16)}
+    )
+    total = 0
+    for patch, (key, height) in surfaces.items():
+        count, start = map(
+            int,
+            re.search(
+                patch + r"\s*\{[^}]*nFaces\s+(\d+);\s*startFace\s+(\d+)", boundary
+            ).groups(),
+        )
+        centres = pts[faces[start : start + count]].mean(axis=1)
+        keep = np.isclose(centres[:, 1], 0) & np.isclose(centres[:, 2], height)
+        if key == "wake":
+            keep &= centres[:, 0] > 0.04
+        indices = np.flatnonzero(keep)
+        idx = indices[np.argsort(centres[indices, 0])]
+        cells = owners[start + idx]
+        for step in (800, 1000):
+            folder = case / str(step)
+            u = read(folder / "U", 3)[cells, 0]
+            text = (folder / "nut").read_text()
+            patch_text = text.split("    " + patch + "\n")[1].split("}")[0]
+            nu_t = np.fromstring(patch_text.split("\n(\n")[1].split("\n)")[0], sep=" ")[
+                idx
+            ]
+            d = coords[cells, 2] - height
+            rows = expected[
+                (expected["iteration"] == step) & (expected["surface"] == key)
+            ]
+            for field, values in [
+                ("x_m", centres[idx, 0]),
+                ("distance_m", d),
+                ("nut_wall_m2_s", nu_t),
+                ("Ux_m_s", u),
+            ]:
+                np.testing.assert_allclose(rows[field], values, atol=1e-10, rtol=0)
+            total += len(idx)
+    if total != len(expected):
+        raise ValueError("Wall sample count")
+    return total
+
+
+def check(root, arch, wake=False):
     total = 0
     worst = 0
     files = sorted(arch.glob("*_building.csv")) + sorted(arch.glob("*_empty.csv"))
-    if len(files) != 12:
-        raise ValueError("Expected all twelve sample sets")
+    wall_count = 0
+    if len(files) != (8 if wake else 12):
+        raise ValueError("Missing or extra sample sets")
     for file in files:
         case = root / file.stem
         coords = cells(case)
+        if wake:
+            wall_count += check_wall(case, arch, coords)
         axes = [np.unique(v) for v in coords.T]
         ijk = tuple(np.searchsorted(a, c) for a, c in zip(axes, coords.T))
         data = np.loadtxt(arch / (case.name + ".csv"), skiprows=1, delimiter=",")
@@ -56,14 +119,19 @@ def check(root, arch):
             worst = max(worst, diff)
             total += calculated.size
         print(case.name, diff, flush=True)
-    if total != 18096:
+    if total != (12064 if wake else 18096):
         raise ValueError("Unexpected point count")
-    print(total, worst)
+    if wake and wall_count != 944:
+        raise ValueError("Unexpected wall count")
+    print(total, worst, wall_count)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--archive", type=Path, default=Path("results/building"))
+    parser.add_argument(
+        "--wake", action="store_true", help="Check v0.3.1 archive including wall inputs"
+    )
     args = parser.parse_args()
-    check(args.root, args.archive)
+    check(args.root, args.archive, args.wake)

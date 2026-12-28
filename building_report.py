@@ -34,8 +34,12 @@ def measured(row):
 
 def read(archive, case):
     name = "_".join(case)
+    return read_samples(archive, name, case[2], len(Mesh(case[0], case[2]).cells))
+
+
+def read_samples(archive, name, domain, n):
     meta = json.loads((archive / (name + ".json")).read_text())
-    points = POINTS + (AXIS if case[2] == "empty" else [])
+    points = POINTS + (AXIS if domain == "empty" else [])
     samples = {}
     with (archive / (name + ".csv")).open() as stream:
         r = csv.reader(stream)
@@ -55,21 +59,21 @@ def read(archive, case):
     if (
         set(samples) != set(points)
         or meta["case"] != name
-        or meta["mesh"]["cells"] != len(Mesh(case[0], case[2]).cells)
+        or meta["mesh"]["cells"] != n
     ):
         raise ValueError("Incorrect archive coverage or identity")
     return samples, meta
 
 
-def numerical(samples, meta):
+def numerical(samples, meta, equations=RES):
     window = meta["residuals"]
     if (
         set(window) != {str(i) for i in range(T - PLAN["residual_window"] + 1, T + 1)}
-        or tuple(meta["residual_order"]) != RES
+        or tuple(meta["residual_order"]) != equations
     ):
         raise ValueError("Incomplete residual window")
     if any(
-        len(r) != len(RES) or any(x < 0 or not math.isfinite(x) for x in r)
+        len(r) != len(equations) or any(x < 0 or not math.isfinite(x) for x in r)
         for r in window.values()
     ):
         raise ValueError("Invalid residual")
@@ -78,12 +82,16 @@ def numerical(samples, meta):
         for v in (
             meta["inflow"],
             meta["outflow"],
-            *(meta[str(t)][k] for t in TIMES for k in ("min_k", "min_epsilon")),
+            *(
+                meta[str(t)][k]
+                for t in TIMES
+                for k in ("min_k", "min_" + equations[-1])
+            ),
         )
     ):
         raise ValueError("Invalid flow or turbulence")
     residual = {
-        key: max(row[j] for row in window.values()) for j, key in enumerate(RES)
+        key: max(row[j] for row in window.values()) for j, key in enumerate(equations)
     }
     flux = abs(meta["outflow"] / meta["inflow"] - 1)
     change = {
@@ -179,6 +187,31 @@ def table(file, columns, rows):
             w.writerow([f"{x:.12g}" if isinstance(x, float) else x for x in row])
 
 
+def paired_csv(archive, label, empty, pred):
+    rows = []
+    for r in ROWS:
+        p = r[1:4]
+        values = [int(r[0]), *p]
+        for m, e, b in zip(measured(r), empty[p], pred[p], strict=True):
+            values.extend((m, e, b, b - e, b - m))
+        rows.append(values)
+    table(
+        archive / (label + "_paired.csv"),
+        [
+            "ID",
+            "x",
+            "y",
+            "z",
+            *(
+                f"{k}_{v}"
+                for k in KEYS
+                for v in ("obs", "empty", "building", "response", "error")
+            ),
+        ],
+        rows,
+    )
+
+
 def rebuild(archive):
     runs, fields, pairs, signals = {}, {}, {}, {}
     obs = {p: (mean(r[4] for r in rows),) for p, rows in OBS.items()}
@@ -214,28 +247,7 @@ def rebuild(archive):
             "regions": {k: metrics(pred, v) for k, v in REGIONS.items()},
         }
         signals[label] = {p: (pred[p][0], pred[p][0] - empty[p][0]) for p in POINTS}
-        rows = []
-        for r in ROWS:
-            p = r[1:4]
-            values = [int(r[0]), *p]
-            for m, e, b in zip(measured(r), empty[p], pred[p], strict=True):
-                values.extend((m, e, b, b - e, b - m))
-            rows.append(values)
-        table(
-            archive / (label + "_paired.csv"),
-            [
-                "ID",
-                "x",
-                "y",
-                "z",
-                *(
-                    f"{k}_{v}"
-                    for k in KEYS
-                    for v in ("obs", "empty", "building", "response", "error")
-                ),
-            ],
-            rows,
-        )
+        paired_csv(archive, label, empty, pred)
     table(
         archive / "approach.csv",
         ["grid", "inlet", "z", "U_obs", "k_obs", "U_empty", "k_empty"],

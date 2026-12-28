@@ -2,13 +2,17 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3 · All six building runs predict reverse flow too far downstream.** At the last near-floor centreline station, the tunnel measured +1.39 m/s. The two fine-grid simulations predicted −0.23 and −0.53 m/s. Changing the inlet affected the velocities more on average than refining the medium grid.
+**v0.3.1 · The simulated wake still extends too far downstream.** At 260 mm from the building centre and 10 mm above the floor, the wind tunnel measured +1.39 m/s. All three k–ε models passed the numerical checks but predicted reverse flow between −0.71 and −0.35 m/s on the refined mesh.
 
-![Centreline velocities behind the building and above the roof](results/building/profiles.svg)
+**Seven of eight runs passed the numerical checks.** The k–ω SST building run failed the residual and checkpoint limits. A [map of the two checkpoints](results/wake/sst.svg) shows how a centreline check alone could miss the failure. All four empty domains still show inlet drift. Model selection and transfer to C and D remain on hold.
 
-[Case A results and reversal map](docs/RESULTS_03.md) · [Frozen protocol](docs/PROTOCOL_03.md) · [Reproduce the 12 runs](docs/REPRODUCE_03.md) · [Study plan](docs/PLAN.md)
+[Wake study and model spread](docs/RESULTS_031.md) · [Frozen protocol](docs/PROTOCOL_031.md) · [Reproduce the eight runs](docs/REPRODUCE_031.md) · [Study plan](docs/PLAN.md)
 
-The [pilot](docs/PILOT.md), [3D inlet checks](docs/RESULTS_02.md) and [grid and dissipation study](docs/RESULTS_021.md) explain why this comparison is exploratory. All 12 new calculations passed their numerical checks. The empty domains still fail to reproduce or preserve the intended incident flow within the earlier limits.
+![Estimated wall shear direction at the roof and downstream floor for each model](results/wake/shear.svg)
+
+The RNG model predicts reverse flow near the roof while all four velocities sampled 10 mm above it are positive. The plot shows estimates at the wall. The tunnel probes sampled the air above it.
+
+Earlier work covers the [pilot](docs/PILOT.md), [3D inlet checks](docs/RESULTS_02.md), [grid and dissipation study](docs/RESULTS_021.md) and [12-run building and inlet comparison](docs/RESULTS_03.md).
 
 ## Wind-tunnel evidence
 
@@ -35,13 +39,15 @@ python sensitivity_report.py
 python sensitivity_plot.py
 python building_report.py
 python building_plot.py
+python wake_report.py
+python wake_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.
 
 ## What this does not show
 
-This benchmark compares a single steady turbulence model with Case A measurements. Independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
+This benchmark explores four steady RANS configurations using Case A. The empty-domain checks have yet to qualify an incident flow. Independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
 
 ## Licence and contributions
 

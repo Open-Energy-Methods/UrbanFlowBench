@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.3
+# UrbanFlowBench master plan v0.3.1
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -8,6 +8,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.2 | Compare measured and equilibrium inlet options. Test empty-domain transport on the intended 3D mesh, document rough-wall compatibility, and commit acceptance criteria before production. | [Five runs complete](RESULTS_02.md). Neither baseline passed. |
 | v0.2.1 | Check grid sensitivity and inlet–wall compatibility under a new protocol. Repeat the empty-domain gates before adding the building. | [Fixed matrix complete](RESULTS_021.md). Neither shear inlet passed. |
 | v0.3 | Exploratory Case A with matched empty domains and explicit inflow sensitivity. Document three mesh levels before any model ranking. | [Twelve runs complete](RESULTS_03.md). Predictive use stays blocked. |
+| v0.3.1 | Compare four turbulence treatments with matched empty domains and targeted refinement. Inspect wall shear and model spread. | [Eight runs complete](RESULTS_031.md). SST building checks failed and inlet drift persists. |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
@@ -21,7 +22,9 @@ Each milestone includes a short technical note, exact commands, limitations and 
 
 The [v0.2.1 protocol](PROTOCOL_021.md) stops the present search after six solves or three working days, whichever comes first. The six solves are complete. Further roughness tuning against these observations would compromise interpretation.
 
-The [paired building study](RESULTS_03.md) found persistent excess reverse flow. Before any transfer, resolve the inlet qualification and Reynolds-number discrepancy, then freeze a new Case A protocol to distinguish near-wake resolution from turbulence-model effects. Report matched empty cases for each closure. The occupied minus empty difference measures sensitivity but cannot remove the effect of incoming turbulence on the wake. Keep C and D reserved.
+The [paired building study](RESULTS_03.md) found persistent excess reverse flow. The [four-model comparison](RESULTS_031.md) reproduced the sign error in the three passing pairs and resolved the [Reynolds-number convention](CASE_A.md#reynolds-number-and-probe-height). The occupied minus empty difference measures sensitivity but cannot remove the effect of incoming turbulence on the wake.
+
+Next, investigate the failed SST run with off-centre monitoring under a separate frozen numerical protocol. Keep the failed reference. Establish the upstream development and floor conditions before changing the inflow. These are separate questions. Reducing the residuals alone cannot qualify the inlet. Keep C and D reserved.
 
 ## Before the first production simulation
 
@@ -32,8 +35,8 @@ The [paired building study](RESULTS_03.md) found persistent excess reverse flow.
 
 ## Selection and transfer
 
-- Case A. Compare standard, realizable and RNG k-epsilon with k-omega SST, subject to compatible inlet and ground treatment. Plan three mesh levels for a baseline closure, then a common mesh comparison and refinement check for the selected closure. Report localized changes at the wake, roof and near-ground probes.
-- Proposed ranking. Use location-weighted mean absolute error in signed U divided by measured approach speed at building height. Show wake and side-region errors separately. Also report V, W and k. Freeze the ranking and tie policy before viewing predictions. Selection differs from fitting model coefficients.
+- Case A. Compare standard, realizable and RNG k-epsilon with k-omega SST, subject to compatible inlet and ground treatment. Use the exploratory grid and model comparisons to design a fresh qualification run and refinement check. Report localized changes at the wake, roof and near-ground probes.
+- Proposed ranking. Use location-weighted mean absolute error in signed U divided by measured approach speed at building height. Show wake and side-region errors separately. Also report V, W and k. Case A results are already known. Freeze the ranking and tie policy before new runs and disclose that prior evidence. Selection differs from fitting model coefficients.
 - Freeze the chosen closure, numerical schemes, meshing rules, inlet construction and scoring protocol in a tagged commit before evaluating C. Match each case's measured inflow and geometry. Log any later changes and retain the original scores.
 - Case C. Compare like quantities at pedestrian height. Document scalar speed versus magnitude of the mean velocity vector and state any approximation. Publish the first short comparison report even if the transfer fails.
 - Case D. Extend to multiple wind directions after checking runtime. Keep E optional and leave non-isothermal J for later.

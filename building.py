@@ -66,6 +66,13 @@ def observations():
 def axis(edges, counts, ratios):
     result = []
     for (a, b), n, r in zip(pairwise(edges), counts, ratios, strict=True):
+        if isinstance(r, list):
+            lengths, sizes, grades = zip(*r, strict=True)
+            if sum(sizes) != n or abs(sum(lengths) - (b - a)) > 1e-12:
+                raise ValueError("Grading bands must fill the block")
+            splits = [a + sum(lengths[:i]) for i in range(len(lengths))] + [b]
+            result.extend(axis(splits, sizes, grades)[:-1])
+            continue
         step = r ** (1 / (n - 1))
         widths = [step**i for i in range(n)]
         for i in range(n):
@@ -78,7 +85,7 @@ def foam_tuple(values):
 
 
 class Mesh:
-    def __init__(self, level, domain):
+    def __init__(self, level, domain, *, refinement=None):
         if domain not in PLAN["domains"]:
             raise ValueError(domain)
         self.level = level
@@ -92,6 +99,15 @@ class Mesh:
         )
         counts = ((a, b, c), (a, b, a), (h, t))
         ratios = ((1 / r, 1, s), (1 / r, 1, r), (1, r))
+        if refinement:
+            wake, upper = refinement["downstream"], refinement["above"]
+            counts = (
+                (a, refinement["roof_x_cells"], sum(row[1] for row in wake)),
+                counts[1],
+                (h, sum(row[1] for row in upper)),
+            )
+            ratios = ((1 / r, 1, wake), ratios[1], (1, upper))
+        self.counts = counts
         self.edges = [axis(*args) for args in zip(bounds, counts, ratios, strict=True)]
         self.centres = [[(u + v) / 2 for u, v in pairwise(edge)] for edge in self.edges]
         corners = list(product(range(4), range(4), range(3)))
@@ -117,7 +133,10 @@ class Mesh:
                 for d in VERTS
             ]
             dims = foam_tuple(counts[j][i] for j, i in enumerate(p))
-            grading = foam_tuple(ratios[j][i] for j, i in enumerate(p))
+            grading = foam_tuple(
+                foam_tuple(foam_tuple(band) for band in v) if isinstance(v, list) else v
+                for v in (ratios[j][i] for j, i in enumerate(p))
+            )
             hexes.append(f"hex {foam_tuple(ids)} {dims} simpleGrading {grading}")
             ranges = [
                 range(sum(counts[j][:i]), sum(counts[j][: i + 1]))

@@ -51,20 +51,20 @@ def interpolate(weights, fields):
 
 def wall_stats(mesh, energy):
     """Estimate building wall units from wall-adjacent k and normal distance."""
-    a, b, _, h, _ = PLAN["grids"][mesh.level]
+    (a, bx, _), (ay, by, _), (h, _) = mesh.counts
     yplus = []
-    for i in range(a, a + b):
-        for j in range(a, a + b):
+    for i in range(a, a + bx):
+        for j in range(ay, ay + by):
             yplus.append(
                 (mesh.centres[2][h] - 0.16) * math.sqrt(energy[mesh.index[i, j, h]])
             )
-        for j in (a - 1, a + b):
-            for z in range(h):
-                for axis, cell in ((0, (j, i, z)), (1, (i, j, z))):
-                    yplus.append(
-                        (abs(mesh.centres[axis][j]) - 0.04)
-                        * math.sqrt(energy[mesh.index[cell]])
-                    )
+    for axis, (left, width, _other) in enumerate(mesh.counts[:2]):
+        start, span, _ = mesh.counts[1 - axis]
+        for j in (left - 1, left + width):
+            d = abs(mesh.centres[axis][j]) - 0.04
+            for i, z in product(range(start, start + span), range(h)):
+                cell = (j, i, z) if axis == 0 else (i, j, z)
+                yplus.append(d * math.sqrt(energy[mesh.index[cell]]))
     values = [v * 0.09**0.25 / 1.5e-5 for v in yplus]
     return {
         "faces": len(values),
@@ -74,7 +74,7 @@ def wall_stats(mesh, energy):
     }
 
 
-def drift(mesh, kind, fields):
+def drift(mesh, kind, fields, prescription=inlet, names=FIELDS):
     """Supplementary native-level comparison on the building-aligned empty mesh."""
     x, y, z = mesh.centres
     levels = [i for i, h in enumerate(z) if 0.01 <= h <= 0.30]
@@ -85,18 +85,18 @@ def drift(mesh, kind, fields):
             levels,
         )
     )
-    ref = [inlet(kind, h) for h in z]
+    ref = [prescription(kind, h) for h in z]
     return {
         f: max(100 * abs(col[mesh.index[p]] / ref[p[2]][j] - 1) for p in cells)
-        for j, (f, col) in enumerate(zip(FIELDS, fields, strict=True))
+        for j, (f, col) in enumerate(zip(names, fields, strict=True))
     }
 
 
-def snapshot(folder, mesh, kind, weights):
+def snapshot(folder, mesh, kind, weights, prescription=inlet, names=FIELDS):
     n = len(mesh.cells)
     values = []
-    prescribed = [inlet(kind, h) for h in mesh.centres[2]]
-    for j, key in enumerate(FIELDS):
+    prescribed = [prescription(kind, h) for h in mesh.centres[2]]
+    for j, key in enumerate(names):
         txt = (folder / key).read_text()
         data = numbers(txt.split("internalField", 1)[1], n)
         if j and min(data) <= 0:
@@ -123,11 +123,11 @@ def snapshot(folder, mesh, kind, weights):
             )
     u, k, e = values
     samples = [interpolate(s, (u, v, w, k)) for s in weights]
-    info = {"min_k": min(k), "min_epsilon": min(e)}
+    info = {"min_k": min(k), "min_" + names[2]: min(e)}
     if mesh.domain == "building":
         info["wall_units"] = wall_stats(mesh, k)
     else:
-        info["drift_pct"] = drift(mesh, kind, values)
+        info["drift_pct"] = drift(mesh, kind, values, prescription, names)
     return samples, info
 
 
@@ -137,7 +137,12 @@ def extract(root, archive, case):
     path = root / name
     if (path / "variant").read_text().strip() != name:
         raise ValueError("Case identity mismatch")
-    mesh = Mesh(level, domain)
+    archive_case(path, archive, Mesh(level, domain), kind, name)
+
+
+def archive_case(path, archive, mesh, kind, name, prescription=inlet, names=FIELDS):
+    domain = mesh.domain
+    equations = (*RES[:-1], names[2])
     log = (path / "log.simpleFoam").read_text()
     phi = (path / str(T) / "phi").read_text()
     record = {
@@ -149,14 +154,16 @@ def extract(root, archive, case):
         "bounding_messages": log.count("bounding "),
         "inflow": -sum(field(phi, "inlet", len(mesh.inlet))),
         "outflow": sum(field(phi, "outlet", len(mesh.outlet))),
-        "residual_order": RES,
-        "residuals": residuals(log, T, PLAN["residual_window"]),
+        "residual_order": equations,
+        "residuals": residuals(log, T, PLAN["residual_window"], equations),
     }
     points = sorted(set(POINTS).union(AXIS)) if domain == "empty" else POINTS
     weights = [stencil(mesh, p) for p in points]
     checkpoints = []
     for step in TIMES:
-        vals, record[str(step)] = snapshot(path / str(step), mesh, kind, weights)
+        vals, record[str(step)] = snapshot(
+            path / str(step), mesh, kind, weights, prescription, names
+        )
         checkpoints.append(vals)
     archive.mkdir(exist_ok=True, parents=True)
     (archive / (name + ".json")).write_text(

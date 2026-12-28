@@ -32,3 +32,8 @@ jobs:
           python building_report.py
           python building_plot.py
           git diff --exit-code -- results/building/
+      - name: Recompute closure sensitivity and wall traction
+        run: |
+          python wake_report.py
+          python wake_plot.py
+          git diff --exit-code -- results/wake/
