@@ -1,0 +1,17 @@
+{
+  "angles_deg": [0, 22.5, 45],
+  "layouts": ["district", "empty"],
+  "half_width_m": 3.2,
+  "halo_cells": 10,
+  "halo_expansion": 16,
+  "z_edges_m": [0, 0.025, 0.25, 1.5],
+  "z_cells": [4, 7, 7],
+  "z_grading": [1, 6, 5],
+  "steps": 600,
+  "write_interval": 100,
+  "window": 50,
+  "max_residual": 0.001,
+  "max_flux_error": 0.00001,
+  "max_probe_change": 0.01,
+  "reference_m_s": 3.833
+}

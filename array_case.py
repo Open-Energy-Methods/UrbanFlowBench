@@ -54,9 +54,14 @@ class ArrayMesh(Mesh):
         counts = [SPEC["xy_cells"]] * 2 + [SPEC["z_cells"]]
         r = SPEC["halo_expansion"]
         ratios = [[1 / r, 1, 1, 1, 1, 1, r]] * 2 + [SPEC["z_grading"]]
+        self.build(bounds, counts, ratios, solid)
+
+    def build(self, bounds, counts, ratios, occupied):
+        layout, theta = self.layout, self.theta
         self.edges = [axis(*args) for args in zip(bounds, counts, ratios, strict=True)]
         self.centres = [[(a + b) / 2 for a, b in pairwise(edge)] for edge in self.edges]
         corners = list(product(*(range(len(e)) for e in bounds)))
+        labels_by_corner = {pt: i for i, pt in enumerate(corners)}
         vertices = [foam_tuple(bounds[j][i] for j, i in enumerate(p)) for p in corners]
         patches = {
             "inlet": "patch",
@@ -76,16 +81,18 @@ class ArrayMesh(Mesh):
             "ground",
             "top",
         ]
+        if theta and self.direction(theta)[1] > 0:
+            outer[2:4] = ["inlet", "outlet"]
         faces = {key: [] for key in patches}
         self.cells = []
         self.inlet = []
         self.outlet = []
         blocks = []
-        for p in product(range(7), range(7), range(3)):
-            if solid(p, layout):
+        for p in product(*(range(len(c)) for c in counts)):
+            if occupied(p, layout):
                 continue
             ids = [
-                corners.index(tuple(x + y for x, y in zip(p, d, strict=True)))
+                labels_by_corner[tuple(x + y for x, y in zip(p, d, strict=True))]
                 for d in VERTS
             ]
             dims = foam_tuple(counts[j][i] for j, i in enumerate(p))
@@ -101,9 +108,9 @@ class ArrayMesh(Mesh):
                 q = list(p)
                 j = f // 2
                 q[j] += 1 if f % 2 else -1
-                if q[j] in range(len(counts[j])) and not solid(q, layout):
+                if q[j] in range(len(counts[j])) and not occupied(q, layout):
                     continue
-                patch = "building" if solid(q, layout) else outer[f]
+                patch = "building" if occupied(q, layout) else outer[f]
                 faces[patch].append(foam_tuple(ids[i] for i in local))
                 if patch in ("inlet", "outlet"):
                     edge = spans[j][-1 if f % 2 else 0]
@@ -132,6 +139,14 @@ class ArrayMesh(Mesh):
             ]
         )
 
+    direction = staticmethod(direction)
+    profile = staticmethod(profile)
+    spec = SPEC
+
+    def volume(self):
+        count = 0 if self.layout == "empty" else 8 + int(self.layout[0])
+        return 9 * 9 * 2.4 - count * 0.2**3
+
     def verify(self, path):
         log = (path / "log.checkMesh").read_text()
 
@@ -139,11 +154,10 @@ class ArrayMesh(Mesh):
             return float(re.search(name + r"\s*=\s*([0-9.e+-]+)", log)[1].rstrip("."))
 
         vol = metric("Total volume")
-        count = 0 if self.layout == "empty" else 8 + int(self.layout[0])
         if (
             "Mesh OK." not in log
             or not re.search(rf"cells:\s+{len(self.cells)}\b", log)
-            or abs(vol - (9 * 9 * 2.4 - count * 0.2**3)) > 1e-7
+            or abs(vol - self.volume()) > 1e-7
         ):
             raise ValueError("Mesh failed geometry checks")
         self.verify_addressing(path)
@@ -155,14 +169,14 @@ class ArrayMesh(Mesh):
         }
 
     def setup(self, path):
-        generate(path, steps=SPEC["steps"], volume=(1, 1, 1, "1"))
+        generate(path, steps=self.spec["steps"], volume=(1, 1, 1, "1"))
         mesh = path / "system/blockMeshDict"
         mesh.write_text(mesh.read_text().split("scale 1;")[0] + self.body)
         control = path / "system/controlDict"
         control.write_text(
             re.sub(
                 r"writeInterval \d+;",
-                f"writeInterval {SPEC['write_interval']};",
+                f"writeInterval {self.spec['write_interval']};",
                 control.read_text(),
             )
         )
@@ -173,7 +187,7 @@ class ArrayMesh(Mesh):
             "epsilon": "epsilonWallFunction; value uniform 0.1;",
             "k": "kqRWallFunction; value uniform 0;",
         }
-        dx, dy = direction(self.theta)
+        dx, dy = self.direction(self.theta)
 
         def values(data, key):
             if key != "U":
@@ -185,7 +199,7 @@ class ArrayMesh(Mesh):
                 + "\n);"
             )
 
-        table = [profile(z) for z in self.centres[2]]
+        table = [self.profile(z) for z in self.centres[2]]
         for key, wall in walls.items():
             f = path / "0" / key
             text = f.read_text()
