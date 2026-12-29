@@ -1,0 +1,15 @@
+{
+  "base": "e9ee4db48a6529211aefe3ede301fbbef8bb01de",
+  "gates": "experiments/protocol.json",
+  "coefficients": {"Cmu": 0.09, "C1": 1.44, "C2": 1.92, "sigmaEps": 1.3, "kappa": 0.41},
+  "control": {"factors": [1, 2, 4], "max_normalized_error": 0.001, "wall_relative_tolerance": 1e-10},
+  "runs": {
+    "logBase": ["equilibrium", "symmetry", false, false],
+    "logTop": ["equilibrium", "shear", false, false],
+    "logSource": ["equilibrium", "shear", true, false],
+    "logMatched": ["equilibrium", "shear", true, true],
+    "stressBase": ["stress18", "symmetry", false, false],
+    "stressSource": ["stress18", "symmetry", true, false],
+    "stressMatched": ["stress18", "symmetry", true, true]
+  }
+}
