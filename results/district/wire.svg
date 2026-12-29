@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="730" viewBox="0 0 1060 730" font-family="DejaVu Sans,sans-serif" fill="#122d44">
+<title>Case D · Split-fibre and modelled velocities at 0 degrees</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="28.00" y="38.00" fill="#122d44" font-size="26" font-weight="700" text-anchor="start">Which way does the wind turn?</text>
+<text x="28.00" y="66.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">0° inflow along +x   /   33 split-fibre locations   /   arrows show horizontal velocity at 5 mm</text>
+<text x="270.00" y="111.00" fill="#122d44" font-size="18" font-weight="700" text-anchor="middle">Split-fibre measurement</text>
+<g transform="translate(253 287) scale(1.35)">
+<rect x="-162.50" y="-125.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="-162.50" y="75.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="-162.50" y="-50.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="-162.50" y="-125.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="-50.00" y="75.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="-50.00" y="-125.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="-31.25" y="-31.25" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="125.00" y="75.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="125.00" y="-50.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="125.00" y="-125.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+</g>
+<g transform="translate(67.37 202.62) rotate(7.203)" fill="#007469"><title>ID 1 · U 1.171, V -0.148 m/s</title><circle r="2.3"/><path d="M0 0H7.451m-3.353 -2.179L7.451 0l-3.353 2.179" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(101.12 202.62) rotate(-1.644)" fill="#007469"><title>ID 3 · U 1.289, V 0.037 m/s</title><circle r="2.3"/><path d="M0 0H8.141m-3.663 -2.381L8.141 0l-3.663 2.381" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(134.88 135.12) rotate(-101.229)" fill="#b34218"><title>ID 5 · U -0.408, V 2.055 m/s</title><circle r="2.3"/><path d="M0 0H13.226m-5.000 -3.250L13.226 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(134.88 168.88) rotate(-79.532)" fill="#007469"><title>ID 6 · U 0.366, V 1.981 m/s</title><circle r="2.3"/><path d="M0 0H12.717m-5.000 -3.250L12.717 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(134.88 202.62) rotate(-76.648)" fill="#007469"><title>ID 7 · U 0.244, V 1.028 m/s</title><circle r="2.3"/><path d="M0 0H6.670m-3.001 -1.951L6.670 0l-3.001 1.951" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(134.88 236.38) rotate(-153.578)" fill="#b34218"><title>ID 8 · U -1.769, V 0.879 m/s</title><circle r="2.3"/><path d="M0 0H12.470m-5.000 -3.250L12.470 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(134.88 270.12) rotate(-178.274)" fill="#b34218"><title>ID 9 · U -2.456, V 0.074 m/s</title><circle r="2.3"/><path d="M0 0H15.511m-5.000 -3.250L15.511 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(168.62 135.12) rotate(-105.889)" fill="#b34218"><title>ID 15 · U -0.345, V 1.212 m/s</title><circle r="2.3"/><path d="M0 0H7.955m-3.580 -2.327L7.955 0l-3.580 2.327" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(168.62 168.88) rotate(-116.025)" fill="#b34218"><title>ID 16 · U -0.541, V 1.108 m/s</title><circle r="2.3"/><path d="M0 0H7.784m-3.503 -2.277L7.784 0l-3.503 2.277" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(168.62 202.62) rotate(-105.006)" fill="#b34218"><title>ID 17 · U -0.245, V 0.914 m/s</title><circle r="2.3"/><path d="M0 0H5.974m-2.688 -1.747L5.974 0l-2.688 1.747" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(168.62 236.38) rotate(-107.154)" fill="#b34218"><title>ID 18 · U -0.388, V 1.257 m/s</title><circle r="2.3"/><path d="M0 0H8.305m-3.737 -2.429L8.305 0l-3.737 2.429" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(168.62 270.12) rotate(-154.140)" fill="#b34218"><title>ID 19 · U -0.916, V 0.444 m/s</title><circle r="2.3"/><path d="M0 0H6.426m-2.892 -1.880L6.426 0l-2.892 1.880" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(202.38 202.62) rotate(-25.202)" fill="#007469"><title>ID 25 · U 2.263, V 1.065 m/s</title><circle r="2.3"/><path d="M0 0H15.789m-5.000 -3.250L15.789 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(236.12 202.62) rotate(-10.506)" fill="#007469"><title>ID 31 · U 3.942, V 0.731 m/s</title><circle r="2.3"/><path d="M0 0H25.309m-5.000 -3.250L25.309 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(269.88 202.62) rotate(-6.136)" fill="#007469"><title>ID 35 · U 4.725, V 0.508 m/s</title><circle r="2.3"/><path d="M0 0H30.000m-5.000 -3.250L30.000 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(303.62 202.62) rotate(-2.532)" fill="#007469"><title>ID 39 · U 4.433, V 0.196 m/s</title><circle r="2.3"/><path d="M0 0H28.012m-5.000 -3.250L28.012 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(337.38 135.12) rotate(109.543)" fill="#b34218"><title>ID 45 · U -0.432, V -1.217 m/s</title><circle r="2.3"/><path d="M0 0H8.152m-3.669 -2.385L8.152 0l-3.669 2.385" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(337.38 168.88) rotate(125.128)" fill="#b34218"><title>ID 46 · U -0.318, V -0.452 m/s</title><circle r="2.3"/><path d="M0 0H3.489m-1.570 -1.020L3.489 0l-1.570 1.020" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(337.38 202.62) rotate(-2.574)" fill="#007469"><title>ID 47 · U 3.737, V 0.168 m/s</title><circle r="2.3"/><path d="M0 0H23.615m-5.000 -3.250L23.615 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(337.38 236.38) rotate(20.000)" fill="#007469"><title>ID 48 · U 3.481, V -1.267 m/s</title><circle r="2.3"/><path d="M0 0H23.385m-5.000 -3.250L23.385 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(337.38 270.12) rotate(94.064)" fill="#b34218"><title>ID 49 · U -0.080, V -1.126 m/s</title><circle r="2.3"/><path d="M0 0H7.126m-3.207 -2.084L7.126 0l-3.207 2.084" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(371.12 135.12) rotate(111.324)" fill="#b34218"><title>ID 55 · U -0.591, V -1.514 m/s</title><circle r="2.3"/><path d="M0 0H10.260m-4.617 -3.001L10.260 0l-4.617 3.001" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(371.12 168.88) rotate(121.856)" fill="#b34218"><title>ID 56 · U -0.622, V -1.001 m/s</title><circle r="2.3"/><path d="M0 0H7.440m-3.348 -2.176L7.440 0l-3.348 2.176" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(371.12 202.62) rotate(8.660)" fill="#007469"><title>ID 57 · U 2.193, V -0.334 m/s</title><circle r="2.3"/><path d="M0 0H14.004m-5.000 -3.250L14.004 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(371.12 236.38) rotate(18.896)" fill="#007469"><title>ID 58 · U 3.009, V -1.030 m/s</title><circle r="2.3"/><path d="M0 0H20.077m-5.000 -3.250L20.077 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(371.12 270.12) rotate(57.257)" fill="#007469"><title>ID 59 · U 0.681, V -1.059 m/s</title><circle r="2.3"/><path d="M0 0H7.948m-3.577 -2.325L7.948 0l-3.577 2.325" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(404.88 135.12) rotate(102.746)" fill="#b34218"><title>ID 65 · U -0.435, V -1.923 m/s</title><circle r="2.3"/><path d="M0 0H12.446m-5.000 -3.250L12.446 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(404.88 168.88) rotate(108.780)" fill="#b34218"><title>ID 66 · U -0.642, V -1.888 m/s</title><circle r="2.3"/><path d="M0 0H12.589m-5.000 -3.250L12.589 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(404.88 202.62) rotate(41.707)" fill="#007469"><title>ID 67 · U 1.057, V -0.942 m/s</title><circle r="2.3"/><path d="M0 0H8.938m-4.022 -2.614L8.938 0l-4.022 2.614" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(404.88 236.38) rotate(3.233)" fill="#007469"><title>ID 68 · U 1.558, V -0.088 m/s</title><circle r="2.3"/><path d="M0 0H9.851m-4.433 -2.881L9.851 0l-4.433 2.881" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(404.88 270.12) rotate(43.857)" fill="#007469"><title>ID 69 · U 0.460, V -0.442 m/s</title><circle r="2.3"/><path d="M0 0H4.027m-1.812 -1.178L4.027 0l-1.812 1.178" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(438.62 202.62) rotate(-0.286)" fill="#007469"><title>ID 75 · U 2.005, V 0.010 m/s</title><circle r="2.3"/><path d="M0 0H12.657m-5.000 -3.250L12.657 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(472.38 202.62) rotate(-0.638)" fill="#007469"><title>ID 77 · U 1.258, V 0.014 m/s</title><circle r="2.3"/><path d="M0 0H7.942m-3.574 -2.323L7.942 0l-3.574 2.323" stroke="#007469" stroke-width="2" fill="none"/></g>
+<text x="776.00" y="111.00" fill="#122d44" font-size="18" font-weight="700" text-anchor="middle">Steady RANS</text>
+<g transform="translate(759 287) scale(1.35)">
+<rect x="-162.50" y="-125.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="-162.50" y="75.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="-162.50" y="-50.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="-162.50" y="-125.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="-50.00" y="75.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="-50.00" y="-125.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="-31.25" y="-31.25" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="125.00" y="75.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="125.00" y="-50.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="125.00" y="-125.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+</g>
+<g transform="translate(573.38 202.62) rotate(0.200)" fill="#007469"><title>ID 1 · U 0.438, V -0.002 m/s</title><circle r="2.3"/><path d="M0 0H2.764m-1.244 -0.809L2.764 0l-1.244 0.809" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(607.12 202.62) rotate(-15.153)" fill="#007469"><title>ID 3 · U 0.417, V 0.113 m/s</title><circle r="2.3"/><path d="M0 0H2.726m-1.226 -0.797L2.726 0l-1.226 0.797" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(640.88 135.12) rotate(-112.177)" fill="#b34218"><title>ID 5 · U -0.717, V 1.758 m/s</title><circle r="2.3"/><path d="M0 0H11.983m-5.000 -3.250L11.983 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(640.88 168.88) rotate(-106.030)" fill="#b34218"><title>ID 6 · U -0.505, V 1.758 m/s</title><circle r="2.3"/><path d="M0 0H11.549m-5.000 -3.250L11.549 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(640.88 202.62) rotate(-105.374)" fill="#b34218"><title>ID 7 · U -0.398, V 1.446 m/s</title><circle r="2.3"/><path d="M0 0H9.466m-4.260 -2.769L9.466 0l-4.260 2.769" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(640.88 236.38) rotate(-130.885)" fill="#b34218"><title>ID 8 · U -1.148, V 1.326 m/s</title><circle r="2.3"/><path d="M0 0H11.075m-4.984 -3.240L11.075 0l-4.984 3.240" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(640.88 270.12) rotate(-160.819)" fill="#b34218"><title>ID 9 · U -1.634, V 0.568 m/s</title><circle r="2.3"/><path d="M0 0H10.922m-4.915 -3.195L10.922 0l-4.915 3.195" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(674.62 135.12) rotate(-111.576)" fill="#b34218"><title>ID 15 · U -0.619, V 1.567 m/s</title><circle r="2.3"/><path d="M0 0H10.635m-4.786 -3.111L10.635 0l-4.786 3.111" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(674.62 168.88) rotate(-113.373)" fill="#b34218"><title>ID 16 · U -0.768, V 1.776 m/s</title><circle r="2.3"/><path d="M0 0H12.215m-5.000 -3.250L12.215 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(674.62 202.62) rotate(-105.947)" fill="#b34218"><title>ID 17 · U -0.626, V 2.191 m/s</title><circle r="2.3"/><path d="M0 0H14.384m-5.000 -3.250L14.384 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(674.62 236.38) rotate(-112.546)" fill="#b34218"><title>ID 18 · U -0.977, V 2.353 m/s</title><circle r="2.3"/><path d="M0 0H16.081m-5.000 -3.250L16.081 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(674.62 270.12) rotate(-151.964)" fill="#b34218"><title>ID 19 · U -1.699, V 0.905 m/s</title><circle r="2.3"/><path d="M0 0H12.149m-5.000 -3.250L12.149 0l-5.000 3.250" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(708.38 202.62) rotate(-56.773)" fill="#007469"><title>ID 25 · U 1.474, V 2.250 m/s</title><circle r="2.3"/><path d="M0 0H16.982m-5.000 -3.250L16.982 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(742.12 202.62) rotate(-17.505)" fill="#007469"><title>ID 31 · U 3.783, V 1.193 m/s</title><circle r="2.3"/><path d="M0 0H25.040m-5.000 -3.250L25.040 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(775.88 202.62) rotate(-6.110)" fill="#007469"><title>ID 35 · U 4.251, V 0.455 m/s</title><circle r="2.3"/><path d="M0 0H26.990m-5.000 -3.250L26.990 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(809.62 202.62) rotate(0.799)" fill="#007469"><title>ID 39 · U 4.006, V -0.056 m/s</title><circle r="2.3"/><path d="M0 0H25.290m-5.000 -3.250L25.290 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(843.38 135.12) rotate(131.217)" fill="#b34218"><title>ID 45 · U -0.340, V -0.388 m/s</title><circle r="2.3"/><path d="M0 0H3.259m-1.467 -0.953L3.259 0l-1.467 0.953" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(843.38 168.88) rotate(157.647)" fill="#b34218"><title>ID 46 · U -0.399, V -0.164 m/s</title><circle r="2.3"/><path d="M0 0H2.722m-1.225 -0.796L2.722 0l-1.225 0.796" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(843.38 202.62) rotate(10.066)" fill="#007469"><title>ID 47 · U 3.083, V -0.547 m/s</title><circle r="2.3"/><path d="M0 0H19.765m-5.000 -3.250L19.765 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(843.38 236.38) rotate(24.482)" fill="#007469"><title>ID 48 · U 3.284, V -1.495 m/s</title><circle r="2.3"/><path d="M0 0H22.778m-5.000 -3.250L22.778 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(843.38 270.12) rotate(115.292)" fill="#b34218"><title>ID 49 · U -0.378, V -0.800 m/s</title><circle r="2.3"/><path d="M0 0H5.585m-2.513 -1.634L5.585 0l-2.513 1.634" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(877.12 135.12) rotate(121.045)" fill="#b34218"><title>ID 55 · U -0.875, V -1.454 m/s</title><circle r="2.3"/><path d="M0 0H10.712m-4.820 -3.133L10.712 0l-4.820 3.133" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(877.12 168.88) rotate(125.701)" fill="#b34218"><title>ID 56 · U -0.670, V -0.932 m/s</title><circle r="2.3"/><path d="M0 0H7.244m-3.260 -2.119L7.244 0l-3.260 2.119" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(877.12 202.62) rotate(21.537)" fill="#007469"><title>ID 57 · U 1.441, V -0.569 m/s</title><circle r="2.3"/><path d="M0 0H9.782m-4.402 -2.861L9.782 0l-4.402 2.861" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(877.12 236.38) rotate(30.768)" fill="#007469"><title>ID 58 · U 2.698, V -1.606 m/s</title><circle r="2.3"/><path d="M0 0H19.823m-5.000 -3.250L19.823 0l-5.000 3.250" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(877.12 270.12) rotate(105.802)" fill="#b34218"><title>ID 59 · U -0.326, V -1.152 m/s</title><circle r="2.3"/><path d="M0 0H7.560m-3.402 -2.211L7.560 0l-3.402 2.211" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(910.88 135.12) rotate(108.627)" fill="#b34218"><title>ID 65 · U -0.557, V -1.651 m/s</title><circle r="2.3"/><path d="M0 0H11.002m-4.951 -3.218L11.002 0l-4.951 3.218" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(910.88 168.88) rotate(108.617)" fill="#b34218"><title>ID 66 · U -0.478, V -1.419 m/s</title><circle r="2.3"/><path d="M0 0H9.454m-4.254 -2.765L9.454 0l-4.254 2.765" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(910.88 202.62) rotate(11.617)" fill="#007469"><title>ID 67 · U 0.541, V -0.111 m/s</title><circle r="2.3"/><path d="M0 0H3.486m-1.569 -1.020L3.486 0l-1.569 1.020" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(910.88 236.38) rotate(25.782)" fill="#007469"><title>ID 68 · U 1.073, V -0.518 m/s</title><circle r="2.3"/><path d="M0 0H7.525m-3.386 -2.201L7.525 0l-3.386 2.201" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(910.88 270.12) rotate(105.266)" fill="#b34218"><title>ID 69 · U -0.280, V -1.026 m/s</title><circle r="2.3"/><path d="M0 0H6.714m-3.021 -1.964L6.714 0l-3.021 1.964" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<g transform="translate(944.62 202.62) rotate(-33.561)" fill="#007469"><title>ID 75 · U 0.657, V 0.436 m/s</title><circle r="2.3"/><path d="M0 0H4.979m-2.241 -1.456L4.979 0l-2.241 1.456" stroke="#007469" stroke-width="2" fill="none"/></g>
+<g transform="translate(978.38 202.62) rotate(-90.414)" fill="#b34218"><title>ID 77 · U -0.000, V 0.062 m/s</title><circle r="2.3"/><path d="M0 0H0.394m-0.177 -0.115L0.394 0l-0.177 0.115" stroke="#b34218" stroke-width="2" fill="none"/></g>
+<text x="35.00" y="488.00" fill="#007469" font-size="14" font-weight="700" text-anchor="start">Positive U</text>
+<text x="146.00" y="488.00" fill="#b34218" font-size="14" font-weight="700" text-anchor="start">Negative U</text>
+<path d="M290 483h18.938" stroke="#122d44" stroke-width="3"/>
+<text x="320.94" y="488.00" fill="#122d44" font-size="14" font-weight="400" text-anchor="start">3 m/s</text>
+<text x="1025.00" y="488.00" fill="#465f71" font-size="14" font-weight="400" text-anchor="end">Failed numerical checks · empty control</text>
+<text x="35.00" y="536.00" fill="#122d44" font-size="17" font-weight="700" text-anchor="start">Mean speed at the same 33 points</text>
+<text x="35.00" y="572.00" fill="#122d44" font-size="15" font-weight="400" text-anchor="start">Thermistor · scalar speed</text>
+<rect x="313.00" y="557.00" width="526.00" height="19.00" fill="#122d44"/>
+<text x="851.00" y="572.00" fill="#122d44" font-size="14" font-weight="700" text-anchor="start">2.650 m/s</text>
+<text x="35.00" y="609.00" fill="#122d44" font-size="15" font-weight="400" text-anchor="start">Split fibre · vector magnitude</text>
+<rect x="313.00" y="594.00" width="391.88" height="19.00" fill="#007469"/>
+<text x="716.88" y="609.00" fill="#007469" font-size="14" font-weight="700" text-anchor="start">1.974 m/s</text>
+<text x="35.00" y="646.00" fill="#122d44" font-size="15" font-weight="400" text-anchor="start">CFD · vector magnitude</text>
+<rect x="313.00" y="631.00" width="358.82" height="19.00" fill="#4974ad"/>
+<text x="683.82" y="646.00" fill="#4974ad" font-size="14" font-weight="700" text-anchor="start">1.808 m/s</text>
+<text x="35.00" y="684.00" fill="#465f71" font-size="14" font-weight="400" text-anchor="start">Bars use all three velocity components for vector magnitudes. Only observed split-fibre locations are plotted above.</text>
+<text x="35.00" y="710.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="start">UrbanFlowBench   /   AIJ Case D · Tominaga, Kikumoto and Okaze · CC BY 4.0</text>
+</svg>

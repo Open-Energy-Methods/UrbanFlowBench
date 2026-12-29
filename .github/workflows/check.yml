@@ -72,3 +72,8 @@ jobs:
           python array_report.py
           python array_plot.py
           git diff --exit-code -- results/array/
+      - name: Recompute district geometry, instrument scores, drift and maps
+        run: |
+          python district_report.py
+          python district_plot.py
+          git diff --exit-code -- results/district/

@@ -1,0 +1,157 @@
+{
+  "checks": {
+    "district_0": {
+      "failed": [],
+      "flux_error": 3.1718595308564965e-08,
+      "k_change": 4.233259998083716e-05,
+      "passed": true,
+      "residual": 0.000347502203028,
+      "velocity_change": 4.878509372291165e-05
+    },
+    "district_22.5": {
+      "failed": [],
+      "flux_error": 1.2210660580985709e-08,
+      "k_change": 7.023889916402288e-05,
+      "passed": true,
+      "residual": 3.906164645e-05,
+      "velocity_change": 0.0001709171658073657
+    },
+    "district_45": {
+      "failed": [],
+      "flux_error": 4.3143925179583e-09,
+      "k_change": 2.583946795405365e-05,
+      "passed": true,
+      "residual": 1.79347473656e-05,
+      "velocity_change": 4.957693427635112e-05
+    },
+    "empty_0": {
+      "failed": [
+        "residual"
+      ],
+      "flux_error": 1.3769713607590492e-08,
+      "k_change": 1.4308314403947592e-05,
+      "passed": false,
+      "residual": 0.00224752471462,
+      "velocity_change": 9.58838317162659e-05
+    },
+    "empty_22.5": {
+      "failed": [],
+      "flux_error": 3.942662412664545e-09,
+      "k_change": 4.702549141256276e-07,
+      "passed": true,
+      "residual": 1.12413435332e-05,
+      "velocity_change": 2.1892522932404833e-05
+    },
+    "empty_45": {
+      "failed": [],
+      "flux_error": 1.1973915350751616e-09,
+      "k_change": 1.4265966752144782e-07,
+      "passed": true,
+      "residual": 5.81547641042e-06,
+      "velocity_change": 4.3901711150925285e-06
+    }
+  },
+  "common": {
+    "above_wire_rms": 22,
+    "below_wire_M": 1,
+    "max_wire_k_identity_error": 0.0005823549999997013,
+    "max_wire_speed_identity_error": 0.0004956065069425808,
+    "mean_model_M": 1.807544869786006,
+    "mean_thermistor": 2.6497272727272727,
+    "mean_wire_M": 1.9740850355686599,
+    "n": 33
+  },
+  "empty_max_abs_relative": {
+    "0": {
+      "epsilon": 1.268861617549558,
+      "k": 0.6743377208188976,
+      "speed": 0.18011180348452172
+    },
+    "22.5": {
+      "epsilon": 1.2632316316003687,
+      "k": 0.6732078255275591,
+      "speed": 0.19007865193755435
+    },
+    "45": {
+      "epsilon": 1.209656277129243,
+      "k": 0.6394608643622048,
+      "speed": 0.21215845858467852
+    }
+  },
+  "exact_mirror_pairs_0": 33,
+  "geometry": {
+    "buildings": 83,
+    "duplicate_triangles": 576,
+    "inward_roof_triangles": 166,
+    "solid_volume_m3": 0.0214765625,
+    "triangles": 1572
+  },
+  "thermistor": {
+    "0": {
+      "above": 56,
+      "below": 6,
+      "bias": -0.8421859258302908,
+      "mae": 0.905142660259283,
+      "mae_over_reference": 0.236144706563862,
+      "n": 66,
+      "rmse": 1.1183324289049383,
+      "uniform_mae": 1.366848484848485
+    },
+    "22.5": {
+      "above": 57,
+      "below": 5,
+      "bias": -0.9888921277475177,
+      "mae": 1.037481614526264,
+      "mae_over_reference": 0.27067091430374746,
+      "n": 66,
+      "rmse": 1.200708811907542,
+      "uniform_mae": 1.1688333333333334
+    },
+    "45": {
+      "above": 52,
+      "below": 10,
+      "bias": -0.9039059610465291,
+      "mae": 0.9802963878047116,
+      "mae_over_reference": 0.2557517317518162,
+      "n": 66,
+      "rmse": 1.2043107851795298,
+      "uniform_mae": 1.2181060606060607
+    }
+  },
+  "wire": {
+    "M": {
+      "bias": -0.16654016578265401,
+      "mae": 0.4912168411340321,
+      "mae_over_reference": 0.12815466765823952,
+      "rmse": 0.6185148435117952
+    },
+    "U": {
+      "bias": -0.42215333033712726,
+      "mae": 0.5250768027104606,
+      "mae_over_reference": 0.13698846926962185,
+      "rmse": 0.6211077801702346
+    },
+    "V": {
+      "bias": 0.2125963920976015,
+      "mae": 0.43606454168426817,
+      "mae_over_reference": 0.1137658600793812,
+      "rmse": 0.5399874845671421
+    },
+    "W": {
+      "bias": -0.030237353995563338,
+      "mae": 0.1415209173542276,
+      "mae_over_reference": 0.036921710762908316,
+      "rmse": 0.17363977668670155
+    },
+    "k": {
+      "bias": -0.3653484447355424,
+      "mae": 0.7199347072003303,
+      "rmse": 0.9876105268814087
+    },
+    "sign_U": {
+      "opposite": 5,
+      "same": 28,
+      "ties": 0
+    }
+  }
+}

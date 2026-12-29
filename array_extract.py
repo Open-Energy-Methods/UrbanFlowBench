@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from array_case import AF, CASES, SPEC, ArrayMesh, direction, profile
+from array_case import AF, CASES, SPEC, ArrayMesh, direction
 from building_extract import interpolate, stencil
 from drift import field, numbers
 from experiment import input_hashes
@@ -85,9 +85,9 @@ def snapshot(path, m, weights):
     vel = (path / "U").read_text()
     u, v, w = zip(*vectors(vel, n), strict=True)
     inlet = vectors(vel.split("boundaryField")[1].split("inlet", 1)[1], count)
-    dx, dy = direction(m.theta)
+    dx, dy = m.direction(m.theta)
     vals = [u, v, w]
-    prescribed = [profile(z) for z in m.centres[2]]
+    prescribed = [m.profile(z) for z in m.centres[2]]
     for i, p in zip(m.inlet, inlet, strict=True):
         target = prescribed[m.cells[i][2]][0]
         if math.dist(p, (target * dx, target * dy, 0)) > 1e-8:
@@ -126,18 +126,25 @@ def verify_inputs(m):
 
 
 def extract(root, out):
-    out.mkdir(parents=True, exist_ok=True)
     points, _ = measurements()
+    extract_matrix(root, out, points, CASES, ArrayMesh, positions)
+
+
+def extract_matrix(root, out, points, cases, mesh_class, probe_locations):
+    """Archive runs sharing the Case C and D checkpoint format."""
+    out.mkdir(parents=True, exist_ok=True)
     meta = {}
-    for name, args in CASES.items():
+    for name, args in cases.items():
         path = root / name
-        m = ArrayMesh(*args)
+        m = mesh_class(*args)
+        if m.spec["steps"] != END or m.spec["write_interval"] != TIMES[1] - TIMES[0]:
+            raise ValueError("Unexpected checkpoint times")
         if input_hashes(path) != verify_inputs(m):
             raise ValueError(f"Input mismatch in {name}")
         log = (path / "log.simpleFoam").read_text()
         if "OPENFOAM=1912 patch=200626" not in log:
             raise ValueError("Different solver build")
-        residual = residuals(log, END, SPEC["window"])
+        residual = residuals(log, END, m.spec["window"])
         info = {
             "mesh": m.verify(path),
             "inputs": input_hashes(path),
@@ -146,7 +153,7 @@ def extract(root, out):
                 zip(RES, map(max, zip(*residual.values(), strict=True)), strict=True)
             ),
         }
-        pts = positions(name, points)
+        pts = probe_locations(name, points)
         weights = {i: stencil(m, p) for i, p in pts.items()}
         snapshots = []
         for t in TIMES:

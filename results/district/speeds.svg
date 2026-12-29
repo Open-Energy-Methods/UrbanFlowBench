@@ -1,0 +1,760 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="1030" viewBox="0 0 1190 1030" font-family="DejaVu Sans,sans-serif" fill="#122d44">
+<title>Case D · Pedestrian speeds and differences</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="25.00" y="34.00" fill="#122d44" font-size="27" font-weight="700" text-anchor="start">Wind around the tower</text>
+<text x="25.00" y="60.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">Case D  /  5 mm above ground  /  66 locations per direction</text>
+<text x="650.00" y="22.00" fill="#122d44" font-size="13" font-weight="700" text-anchor="start">Speed (m/s)</text>
+<rect x="650.00" y="31.00" width="8.00" height="12.00" fill="#ddf5f2"/>
+<rect x="658.00" y="31.00" width="8.00" height="12.00" fill="#d4eeec"/>
+<rect x="666.00" y="31.00" width="8.00" height="12.00" fill="#cbe6e5"/>
+<rect x="674.00" y="31.00" width="8.00" height="12.00" fill="#c1dfde"/>
+<rect x="682.00" y="31.00" width="8.00" height="12.00" fill="#b8d7d8"/>
+<rect x="690.00" y="31.00" width="8.00" height="12.00" fill="#afd0d2"/>
+<rect x="698.00" y="31.00" width="8.00" height="12.00" fill="#a6c8cb"/>
+<rect x="706.00" y="31.00" width="8.00" height="12.00" fill="#9dc1c4"/>
+<rect x="714.00" y="31.00" width="8.00" height="12.00" fill="#93babe"/>
+<rect x="722.00" y="31.00" width="8.00" height="12.00" fill="#8ab2b8"/>
+<rect x="730.00" y="31.00" width="8.00" height="12.00" fill="#81abb1"/>
+<rect x="738.00" y="31.00" width="8.00" height="12.00" fill="#78a3aa"/>
+<rect x="746.00" y="31.00" width="8.00" height="12.00" fill="#6e9ca4"/>
+<rect x="754.00" y="31.00" width="8.00" height="12.00" fill="#65959e"/>
+<rect x="762.00" y="31.00" width="8.00" height="12.00" fill="#5c8d97"/>
+<rect x="770.00" y="31.00" width="8.00" height="12.00" fill="#538690"/>
+<rect x="778.00" y="31.00" width="8.00" height="12.00" fill="#4a7e8a"/>
+<rect x="786.00" y="31.00" width="8.00" height="12.00" fill="#407784"/>
+<rect x="794.00" y="31.00" width="8.00" height="12.00" fill="#37707d"/>
+<rect x="802.00" y="31.00" width="8.00" height="12.00" fill="#2e6876"/>
+<rect x="810.00" y="31.00" width="8.00" height="12.00" fill="#256170"/>
+<rect x="818.00" y="31.00" width="8.00" height="12.00" fill="#1c596a"/>
+<rect x="826.00" y="31.00" width="8.00" height="12.00" fill="#125263"/>
+<rect x="834.00" y="31.00" width="8.00" height="12.00" fill="#094a5c"/>
+<rect x="842.00" y="31.00" width="8.00" height="12.00" fill="#004356"/>
+<text x="650.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">0</text>
+<text x="750.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">3.5</text>
+<text x="850.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">7</text>
+<text x="940.00" y="22.00" fill="#122d44" font-size="13" font-weight="700" text-anchor="start">Difference (m/s)</text>
+<rect x="940.00" y="31.00" width="8.00" height="12.00" fill="#1845a6"/>
+<rect x="948.00" y="31.00" width="8.00" height="12.00" fill="#2a53ac"/>
+<rect x="956.00" y="31.00" width="8.00" height="12.00" fill="#3c61b2"/>
+<rect x="964.00" y="31.00" width="8.00" height="12.00" fill="#4e70b7"/>
+<rect x="972.00" y="31.00" width="8.00" height="12.00" fill="#5f7ebd"/>
+<rect x="980.00" y="31.00" width="8.00" height="12.00" fill="#718cc3"/>
+<rect x="988.00" y="31.00" width="8.00" height="12.00" fill="#839ac8"/>
+<rect x="996.00" y="31.00" width="8.00" height="12.00" fill="#95a8ce"/>
+<rect x="1004.00" y="31.00" width="8.00" height="12.00" fill="#a7b6d4"/>
+<rect x="1012.00" y="31.00" width="8.00" height="12.00" fill="#b8c4da"/>
+<rect x="1020.00" y="31.00" width="8.00" height="12.00" fill="#cad3e0"/>
+<rect x="1028.00" y="31.00" width="8.00" height="12.00" fill="#dce1e5"/>
+<rect x="1036.00" y="31.00" width="8.00" height="12.00" fill="#eeefeb"/>
+<rect x="1044.00" y="31.00" width="8.00" height="12.00" fill="#e9e0d9"/>
+<rect x="1052.00" y="31.00" width="8.00" height="12.00" fill="#e4d1c6"/>
+<rect x="1060.00" y="31.00" width="8.00" height="12.00" fill="#dec2b4"/>
+<rect x="1068.00" y="31.00" width="8.00" height="12.00" fill="#d9b2a2"/>
+<rect x="1076.00" y="31.00" width="8.00" height="12.00" fill="#d4a38f"/>
+<rect x="1084.00" y="31.00" width="8.00" height="12.00" fill="#cf947d"/>
+<rect x="1092.00" y="31.00" width="8.00" height="12.00" fill="#ca856b"/>
+<rect x="1100.00" y="31.00" width="8.00" height="12.00" fill="#c57658"/>
+<rect x="1108.00" y="31.00" width="8.00" height="12.00" fill="#c06646"/>
+<rect x="1116.00" y="31.00" width="8.00" height="12.00" fill="#ba5734"/>
+<rect x="1124.00" y="31.00" width="8.00" height="12.00" fill="#b54821"/>
+<rect x="1132.00" y="31.00" width="8.00" height="12.00" fill="#b0390f"/>
+<text x="940.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">-3</text>
+<text x="1040.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">0</text>
+<text x="1140.00" y="60.00" fill="#465f71" font-size="12" font-weight="400" text-anchor="middle">3</text>
+<text x="260.00" y="102.00" fill="#122d44" font-size="17" font-weight="700" text-anchor="middle">Thermistor · scalar speed</text>
+<text x="628.00" y="102.00" fill="#122d44" font-size="17" font-weight="700" text-anchor="middle">CFD · mean vector magnitude</text>
+<text x="996.00" y="102.00" fill="#122d44" font-size="17" font-weight="700" text-anchor="middle">CFD minus thermistor</text>
+<text x="42.00" y="280.00" fill="#122d44" font-size="14" font-weight="700" text-anchor="middle">0°*</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(42 240) rotate(0)" stroke="#007469" stroke-width="2.8" fill="none"/>
+<rect x="85.00" y="123.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="85.00" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="85.00" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="85.00" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="323.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="123.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="216.25" y="216.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="372.50" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="372.50" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="372.50" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="110" cy="185.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 1 · 1.296 m/s</title></circle>
+<circle cx="110" cy="310.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 2 · 1.296 m/s</title></circle>
+<circle cx="135" cy="185.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 3 · 1.307 m/s</title></circle>
+<circle cx="135" cy="310.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 4 · 1.307 m/s</title></circle>
+<circle cx="160" cy="135.5" r="8" fill="#93b9be" stroke="#587182" stroke-width=".55"><title>ID 5 · 2.341 m/s</title></circle>
+<circle cx="160" cy="160.5" r="8" fill="#8fb6bb" stroke="#587182" stroke-width=".55"><title>ID 6 · 2.459 m/s</title></circle>
+<circle cx="160" cy="185.5" r="8" fill="#92b8bd" stroke="#587182" stroke-width=".55"><title>ID 7 · 2.380 m/s</title></circle>
+<circle cx="160" cy="210.5" r="8" fill="#7ea8af" stroke="#587182" stroke-width=".55"><title>ID 8 · 3.022 m/s</title></circle>
+<circle cx="160" cy="235.5" r="8" fill="#7da8af" stroke="#587182" stroke-width=".55"><title>ID 9 · 3.027 m/s</title></circle>
+<circle cx="160" cy="260.5" r="8" fill="#7da8af" stroke="#587182" stroke-width=".55"><title>ID 10 · 3.027 m/s</title></circle>
+<circle cx="160" cy="285.5" r="8" fill="#7ea8af" stroke="#587182" stroke-width=".55"><title>ID 11 · 3.022 m/s</title></circle>
+<circle cx="160" cy="310.5" r="8" fill="#92b8bd" stroke="#587182" stroke-width=".55"><title>ID 12 · 2.380 m/s</title></circle>
+<circle cx="160" cy="335.5" r="8" fill="#8fb6bb" stroke="#587182" stroke-width=".55"><title>ID 13 · 2.459 m/s</title></circle>
+<circle cx="160" cy="360.5" r="8" fill="#93b9be" stroke="#587182" stroke-width=".55"><title>ID 14 · 2.341 m/s</title></circle>
+<circle cx="185" cy="135.5" r="8" fill="#9ec3c6" stroke="#587182" stroke-width=".55"><title>ID 15 · 1.982 m/s</title></circle>
+<circle cx="185" cy="160.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 16 · 2.099 m/s</title></circle>
+<circle cx="185" cy="185.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 17 · 2.271 m/s</title></circle>
+<circle cx="185" cy="210.5" r="8" fill="#9dc2c5" stroke="#587182" stroke-width=".55"><title>ID 18 · 2.025 m/s</title></circle>
+<circle cx="185" cy="235.5" r="8" fill="#aaccce" stroke="#587182" stroke-width=".55"><title>ID 19 · 1.608 m/s</title></circle>
+<circle cx="185" cy="260.5" r="8" fill="#aaccce" stroke="#587182" stroke-width=".55"><title>ID 20 · 1.608 m/s</title></circle>
+<circle cx="185" cy="285.5" r="8" fill="#9dc2c5" stroke="#587182" stroke-width=".55"><title>ID 21 · 2.025 m/s</title></circle>
+<circle cx="185" cy="310.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 22 · 2.271 m/s</title></circle>
+<circle cx="185" cy="335.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 23 · 2.099 m/s</title></circle>
+<circle cx="185" cy="360.5" r="8" fill="#9ec3c6" stroke="#587182" stroke-width=".55"><title>ID 24 · 1.982 m/s</title></circle>
+<circle cx="210" cy="185.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 25 · 3.271 m/s</title></circle>
+<circle cx="210" cy="310.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 30 · 3.271 m/s</title></circle>
+<circle cx="235" cy="185.5" r="8" fill="#528590" stroke="#587182" stroke-width=".55"><title>ID 31 · 4.391 m/s</title></circle>
+<circle cx="235" cy="310.5" r="8" fill="#528590" stroke="#587182" stroke-width=".55"><title>ID 34 · 4.391 m/s</title></circle>
+<circle cx="260" cy="185.5" r="8" fill="#437985" stroke="#587182" stroke-width=".55"><title>ID 35 · 4.890 m/s</title></circle>
+<circle cx="260" cy="310.5" r="8" fill="#437985" stroke="#587182" stroke-width=".55"><title>ID 38 · 4.890 m/s</title></circle>
+<circle cx="285" cy="185.5" r="8" fill="#4c808c" stroke="#587182" stroke-width=".55"><title>ID 39 · 4.585 m/s</title></circle>
+<circle cx="285" cy="310.5" r="8" fill="#4c808c" stroke="#587182" stroke-width=".55"><title>ID 44 · 4.585 m/s</title></circle>
+<circle cx="310" cy="135.5" r="8" fill="#b9d8d9" stroke="#587182" stroke-width=".55"><title>ID 45 · 1.134 m/s</title></circle>
+<circle cx="310" cy="160.5" r="8" fill="#c0dddd" stroke="#587182" stroke-width=".55"><title>ID 46 · 0.928 m/s</title></circle>
+<circle cx="310" cy="185.5" r="8" fill="#598b95" stroke="#587182" stroke-width=".55"><title>ID 47 · 4.169 m/s</title></circle>
+<circle cx="310" cy="210.5" r="8" fill="#5a8b95" stroke="#587182" stroke-width=".55"><title>ID 48 · 4.159 m/s</title></circle>
+<circle cx="310" cy="235.5" r="8" fill="#79a5ac" stroke="#587182" stroke-width=".55"><title>ID 49 · 3.155 m/s</title></circle>
+<circle cx="310" cy="260.5" r="8" fill="#79a5ac" stroke="#587182" stroke-width=".55"><title>ID 50 · 3.155 m/s</title></circle>
+<circle cx="310" cy="285.5" r="8" fill="#5a8b95" stroke="#587182" stroke-width=".55"><title>ID 51 · 4.159 m/s</title></circle>
+<circle cx="310" cy="310.5" r="8" fill="#598b95" stroke="#587182" stroke-width=".55"><title>ID 52 · 4.169 m/s</title></circle>
+<circle cx="310" cy="335.5" r="8" fill="#c0dddd" stroke="#587182" stroke-width=".55"><title>ID 53 · 0.928 m/s</title></circle>
+<circle cx="310" cy="360.5" r="8" fill="#b9d8d9" stroke="#587182" stroke-width=".55"><title>ID 54 · 1.134 m/s</title></circle>
+<circle cx="335" cy="135.5" r="8" fill="#9ec3c6" stroke="#587182" stroke-width=".55"><title>ID 55 · 1.984 m/s</title></circle>
+<circle cx="335" cy="160.5" r="8" fill="#a6c8cb" stroke="#587182" stroke-width=".55"><title>ID 56 · 1.754 m/s</title></circle>
+<circle cx="335" cy="185.5" r="8" fill="#7ca7ae" stroke="#587182" stroke-width=".55"><title>ID 57 · 3.063 m/s</title></circle>
+<circle cx="335" cy="210.5" r="8" fill="#6b99a2" stroke="#587182" stroke-width=".55"><title>ID 58 · 3.608 m/s</title></circle>
+<circle cx="335" cy="235.5" r="8" fill="#88b1b6" stroke="#587182" stroke-width=".55"><title>ID 59 · 2.693 m/s</title></circle>
+<circle cx="335" cy="260.5" r="8" fill="#88b1b6" stroke="#587182" stroke-width=".55"><title>ID 60 · 2.693 m/s</title></circle>
+<circle cx="335" cy="285.5" r="8" fill="#6b99a2" stroke="#587182" stroke-width=".55"><title>ID 61 · 3.608 m/s</title></circle>
+<circle cx="335" cy="310.5" r="8" fill="#7ca7ae" stroke="#587182" stroke-width=".55"><title>ID 62 · 3.063 m/s</title></circle>
+<circle cx="335" cy="335.5" r="8" fill="#a6c8cb" stroke="#587182" stroke-width=".55"><title>ID 63 · 1.754 m/s</title></circle>
+<circle cx="335" cy="360.5" r="8" fill="#9ec3c6" stroke="#587182" stroke-width=".55"><title>ID 64 · 1.984 m/s</title></circle>
+<circle cx="360" cy="135.5" r="8" fill="#93babe" stroke="#587182" stroke-width=".55"><title>ID 65 · 2.339 m/s</title></circle>
+<circle cx="360" cy="160.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 66 · 2.091 m/s</title></circle>
+<circle cx="360" cy="185.5" r="8" fill="#8ab2b7" stroke="#587182" stroke-width=".55"><title>ID 67 · 2.629 m/s</title></circle>
+<circle cx="360" cy="210.5" r="8" fill="#8db5ba" stroke="#587182" stroke-width=".55"><title>ID 68 · 2.525 m/s</title></circle>
+<circle cx="360" cy="235.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 69 · 2.270 m/s</title></circle>
+<circle cx="360" cy="260.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 70 · 2.270 m/s</title></circle>
+<circle cx="360" cy="285.5" r="8" fill="#8db5ba" stroke="#587182" stroke-width=".55"><title>ID 71 · 2.525 m/s</title></circle>
+<circle cx="360" cy="310.5" r="8" fill="#8ab2b7" stroke="#587182" stroke-width=".55"><title>ID 72 · 2.629 m/s</title></circle>
+<circle cx="360" cy="335.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 73 · 2.091 m/s</title></circle>
+<circle cx="360" cy="360.5" r="8" fill="#93babe" stroke="#587182" stroke-width=".55"><title>ID 74 · 2.339 m/s</title></circle>
+<circle cx="385" cy="185.5" r="8" fill="#7fa9af" stroke="#587182" stroke-width=".55"><title>ID 75 · 2.993 m/s</title></circle>
+<circle cx="385" cy="310.5" r="8" fill="#7fa9af" stroke="#587182" stroke-width=".55"><title>ID 76 · 2.993 m/s</title></circle>
+<circle cx="410" cy="185.5" r="8" fill="#7fa9af" stroke="#587182" stroke-width=".55"><title>ID 77 · 2.993 m/s</title></circle>
+<circle cx="410" cy="310.5" r="8" fill="#7fa9af" stroke="#587182" stroke-width=".55"><title>ID 78 · 2.993 m/s</title></circle>
+<rect x="453.00" y="123.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="453.00" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="453.00" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="453.00" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="323.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="123.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="584.25" y="216.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="740.50" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="740.50" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="740.50" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="478" cy="185.5" r="8" fill="#cfeae8" stroke="#587182" stroke-width=".55"><title>ID 1 · 0.439 m/s</title></circle>
+<circle cx="478" cy="310.5" r="8" fill="#cfeae8" stroke="#587182" stroke-width=".55"><title>ID 2 · 0.438 m/s</title></circle>
+<circle cx="503" cy="185.5" r="8" fill="#cfeae8" stroke="#587182" stroke-width=".55"><title>ID 3 · 0.432 m/s</title></circle>
+<circle cx="503" cy="310.5" r="8" fill="#cfeae8" stroke="#587182" stroke-width=".55"><title>ID 4 · 0.432 m/s</title></circle>
+<circle cx="528" cy="135.5" r="8" fill="#a1c4c7" stroke="#587182" stroke-width=".55"><title>ID 5 · 1.913 m/s</title></circle>
+<circle cx="528" cy="160.5" r="8" fill="#a3c6c9" stroke="#587182" stroke-width=".55"><title>ID 6 · 1.842 m/s</title></circle>
+<circle cx="528" cy="185.5" r="8" fill="#adcfd0" stroke="#587182" stroke-width=".55"><title>ID 7 · 1.509 m/s</title></circle>
+<circle cx="528" cy="210.5" r="8" fill="#a5c8cb" stroke="#587182" stroke-width=".55"><title>ID 8 · 1.769 m/s</title></circle>
+<circle cx="528" cy="235.5" r="8" fill="#a6c9cb" stroke="#587182" stroke-width=".55"><title>ID 9 · 1.738 m/s</title></circle>
+<circle cx="528" cy="260.5" r="8" fill="#a6c9cb" stroke="#587182" stroke-width=".55"><title>ID 10 · 1.738 m/s</title></circle>
+<circle cx="528" cy="285.5" r="8" fill="#a5c8cb" stroke="#587182" stroke-width=".55"><title>ID 11 · 1.769 m/s</title></circle>
+<circle cx="528" cy="310.5" r="8" fill="#adcfd0" stroke="#587182" stroke-width=".55"><title>ID 12 · 1.509 m/s</title></circle>
+<circle cx="528" cy="335.5" r="8" fill="#a3c6c9" stroke="#587182" stroke-width=".55"><title>ID 13 · 1.842 m/s</title></circle>
+<circle cx="528" cy="360.5" r="8" fill="#a1c4c7" stroke="#587182" stroke-width=".55"><title>ID 14 · 1.913 m/s</title></circle>
+<circle cx="553" cy="135.5" r="8" fill="#a7cacc" stroke="#587182" stroke-width=".55"><title>ID 15 · 1.707 m/s</title></circle>
+<circle cx="553" cy="160.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 16 · 1.940 m/s</title></circle>
+<circle cx="553" cy="185.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 17 · 2.283 m/s</title></circle>
+<circle cx="553" cy="210.5" r="8" fill="#8bb3b8" stroke="#587182" stroke-width=".55"><title>ID 18 · 2.602 m/s</title></circle>
+<circle cx="553" cy="235.5" r="8" fill="#9cc1c4" stroke="#587182" stroke-width=".55"><title>ID 19 · 2.058 m/s</title></circle>
+<circle cx="553" cy="260.5" r="8" fill="#9cc1c4" stroke="#587182" stroke-width=".55"><title>ID 20 · 2.058 m/s</title></circle>
+<circle cx="553" cy="285.5" r="8" fill="#8bb3b8" stroke="#587182" stroke-width=".55"><title>ID 21 · 2.602 m/s</title></circle>
+<circle cx="553" cy="310.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 22 · 2.283 m/s</title></circle>
+<circle cx="553" cy="335.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 23 · 1.940 m/s</title></circle>
+<circle cx="553" cy="360.5" r="8" fill="#a7cacc" stroke="#587182" stroke-width=".55"><title>ID 24 · 1.707 m/s</title></circle>
+<circle cx="578" cy="185.5" r="8" fill="#88b1b6" stroke="#587182" stroke-width=".55"><title>ID 25 · 2.691 m/s</title></circle>
+<circle cx="578" cy="310.5" r="8" fill="#88b1b6" stroke="#587182" stroke-width=".55"><title>ID 30 · 2.691 m/s</title></circle>
+<circle cx="603" cy="185.5" r="8" fill="#60909a" stroke="#587182" stroke-width=".55"><title>ID 31 · 3.967 m/s</title></circle>
+<circle cx="603" cy="310.5" r="8" fill="#60909a" stroke="#587182" stroke-width=".55"><title>ID 34 · 3.967 m/s</title></circle>
+<circle cx="628" cy="185.5" r="8" fill="#568893" stroke="#587182" stroke-width=".55"><title>ID 35 · 4.276 m/s</title></circle>
+<circle cx="628" cy="310.5" r="8" fill="#568893" stroke="#587182" stroke-width=".55"><title>ID 38 · 4.275 m/s</title></circle>
+<circle cx="653" cy="185.5" r="8" fill="#5f8f99" stroke="#587182" stroke-width=".55"><title>ID 39 · 4.006 m/s</title></circle>
+<circle cx="653" cy="310.5" r="8" fill="#5f8f99" stroke="#587182" stroke-width=".55"><title>ID 44 · 4.006 m/s</title></circle>
+<circle cx="678" cy="135.5" r="8" fill="#cce7e6" stroke="#587182" stroke-width=".55"><title>ID 45 · 0.550 m/s</title></circle>
+<circle cx="678" cy="160.5" r="8" fill="#cfe9e8" stroke="#587182" stroke-width=".55"><title>ID 46 · 0.459 m/s</title></circle>
+<circle cx="678" cy="185.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 47 · 3.132 m/s</title></circle>
+<circle cx="678" cy="210.5" r="8" fill="#6b99a2" stroke="#587182" stroke-width=".55"><title>ID 48 · 3.608 m/s</title></circle>
+<circle cx="678" cy="235.5" r="8" fill="#c0dddd" stroke="#587182" stroke-width=".55"><title>ID 49 · 0.930 m/s</title></circle>
+<circle cx="678" cy="260.5" r="8" fill="#c0dddd" stroke="#587182" stroke-width=".55"><title>ID 50 · 0.930 m/s</title></circle>
+<circle cx="678" cy="285.5" r="8" fill="#6b99a2" stroke="#587182" stroke-width=".55"><title>ID 51 · 3.609 m/s</title></circle>
+<circle cx="678" cy="310.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 52 · 3.132 m/s</title></circle>
+<circle cx="678" cy="335.5" r="8" fill="#cfe9e8" stroke="#587182" stroke-width=".55"><title>ID 53 · 0.459 m/s</title></circle>
+<circle cx="678" cy="360.5" r="8" fill="#cce7e6" stroke="#587182" stroke-width=".55"><title>ID 54 · 0.550 m/s</title></circle>
+<circle cx="703" cy="135.5" r="8" fill="#a7cacc" stroke="#587182" stroke-width=".55"><title>ID 55 · 1.698 m/s</title></circle>
+<circle cx="703" cy="160.5" r="8" fill="#b8d7d8" stroke="#587182" stroke-width=".55"><title>ID 56 · 1.170 m/s</title></circle>
+<circle cx="703" cy="185.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 57 · 1.557 m/s</title></circle>
+<circle cx="703" cy="210.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 58 · 3.146 m/s</title></circle>
+<circle cx="703" cy="235.5" r="8" fill="#b6d5d6" stroke="#587182" stroke-width=".55"><title>ID 59 · 1.248 m/s</title></circle>
+<circle cx="703" cy="260.5" r="8" fill="#b6d5d6" stroke="#587182" stroke-width=".55"><title>ID 60 · 1.247 m/s</title></circle>
+<circle cx="703" cy="285.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 61 · 3.147 m/s</title></circle>
+<circle cx="703" cy="310.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 62 · 1.557 m/s</title></circle>
+<circle cx="703" cy="335.5" r="8" fill="#b8d7d8" stroke="#587182" stroke-width=".55"><title>ID 63 · 1.169 m/s</title></circle>
+<circle cx="703" cy="360.5" r="8" fill="#a7cacc" stroke="#587182" stroke-width=".55"><title>ID 64 · 1.698 m/s</title></circle>
+<circle cx="728" cy="135.5" r="8" fill="#a5c8ca" stroke="#587182" stroke-width=".55"><title>ID 65 · 1.775 m/s</title></circle>
+<circle cx="728" cy="160.5" r="8" fill="#aecfd1" stroke="#587182" stroke-width=".55"><title>ID 66 · 1.499 m/s</title></circle>
+<circle cx="728" cy="185.5" r="8" fill="#cbe6e5" stroke="#587182" stroke-width=".55"><title>ID 67 · 0.578 m/s</title></circle>
+<circle cx="728" cy="210.5" r="8" fill="#b7d7d7" stroke="#587182" stroke-width=".55"><title>ID 68 · 1.192 m/s</title></circle>
+<circle cx="728" cy="235.5" r="8" fill="#bbdada" stroke="#587182" stroke-width=".55"><title>ID 69 · 1.064 m/s</title></circle>
+<circle cx="728" cy="260.5" r="8" fill="#bbdada" stroke="#587182" stroke-width=".55"><title>ID 70 · 1.064 m/s</title></circle>
+<circle cx="728" cy="285.5" r="8" fill="#b7d7d7" stroke="#587182" stroke-width=".55"><title>ID 71 · 1.192 m/s</title></circle>
+<circle cx="728" cy="310.5" r="8" fill="#cbe6e5" stroke="#587182" stroke-width=".55"><title>ID 72 · 0.579 m/s</title></circle>
+<circle cx="728" cy="335.5" r="8" fill="#aecfd1" stroke="#587182" stroke-width=".55"><title>ID 73 · 1.499 m/s</title></circle>
+<circle cx="728" cy="360.5" r="8" fill="#a5c8ca" stroke="#587182" stroke-width=".55"><title>ID 74 · 1.775 m/s</title></circle>
+<circle cx="753" cy="185.5" r="8" fill="#c4e0e0" stroke="#587182" stroke-width=".55"><title>ID 75 · 0.806 m/s</title></circle>
+<circle cx="753" cy="310.5" r="8" fill="#c4e0e0" stroke="#587182" stroke-width=".55"><title>ID 76 · 0.806 m/s</title></circle>
+<circle cx="778" cy="185.5" r="8" fill="#dbf3f1" stroke="#587182" stroke-width=".55"><title>ID 77 · 0.063 m/s</title></circle>
+<circle cx="778" cy="310.5" r="8" fill="#dbf3f1" stroke="#587182" stroke-width=".55"><title>ID 78 · 0.063 m/s</title></circle>
+<rect x="821.00" y="123.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="821.00" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="821.00" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="821.00" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="323.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="123.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="952.25" y="216.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="1108.50" y="323.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="198.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="123.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="846" cy="185.5" r="8" fill="#b1bed7" stroke="#587182" stroke-width=".55"><title>ID 1 · -0.857 m/s</title></circle>
+<circle cx="846" cy="310.5" r="8" fill="#b1bed7" stroke="#587182" stroke-width=".55"><title>ID 2 · -0.858 m/s</title></circle>
+<circle cx="871" cy="185.5" r="8" fill="#b0bdd7" stroke="#587182" stroke-width=".55"><title>ID 3 · -0.875 m/s</title></circle>
+<circle cx="871" cy="310.5" r="8" fill="#b0bdd7" stroke="#587182" stroke-width=".55"><title>ID 4 · -0.875 m/s</title></circle>
+<circle cx="896" cy="135.5" r="8" fill="#d0d7e1" stroke="#587182" stroke-width=".55"><title>ID 5 · -0.428 m/s</title></circle>
+<circle cx="896" cy="160.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 6 · -0.617 m/s</title></circle>
+<circle cx="896" cy="185.5" r="8" fill="#b0bed7" stroke="#587182" stroke-width=".55"><title>ID 7 · -0.871 m/s</title></circle>
+<circle cx="896" cy="210.5" r="8" fill="#95a8ce" stroke="#587182" stroke-width=".55"><title>ID 8 · -1.253 m/s</title></circle>
+<circle cx="896" cy="235.5" r="8" fill="#92a6cd" stroke="#587182" stroke-width=".55"><title>ID 9 · -1.289 m/s</title></circle>
+<circle cx="896" cy="260.5" r="8" fill="#92a6cd" stroke="#587182" stroke-width=".55"><title>ID 10 · -1.289 m/s</title></circle>
+<circle cx="896" cy="285.5" r="8" fill="#95a8ce" stroke="#587182" stroke-width=".55"><title>ID 11 · -1.253 m/s</title></circle>
+<circle cx="896" cy="310.5" r="8" fill="#b0bed7" stroke="#587182" stroke-width=".55"><title>ID 12 · -0.871 m/s</title></circle>
+<circle cx="896" cy="335.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 13 · -0.617 m/s</title></circle>
+<circle cx="896" cy="360.5" r="8" fill="#cfd7e1" stroke="#587182" stroke-width=".55"><title>ID 14 · -0.428 m/s</title></circle>
+<circle cx="921" cy="135.5" r="8" fill="#dadfe5" stroke="#587182" stroke-width=".55"><title>ID 15 · -0.275 m/s</title></circle>
+<circle cx="921" cy="160.5" r="8" fill="#e3e6e7" stroke="#587182" stroke-width=".55"><title>ID 16 · -0.159 m/s</title></circle>
+<circle cx="921" cy="185.5" r="8" fill="#eeeeea" stroke="#587182" stroke-width=".55"><title>ID 17 · 0.012 m/s</title></circle>
+<circle cx="921" cy="210.5" r="8" fill="#e2ccc1" stroke="#587182" stroke-width=".55"><title>ID 18 · 0.577 m/s</title></circle>
+<circle cx="921" cy="235.5" r="8" fill="#e5d4ca" stroke="#587182" stroke-width=".55"><title>ID 19 · 0.450 m/s</title></circle>
+<circle cx="921" cy="260.5" r="8" fill="#e5d4ca" stroke="#587182" stroke-width=".55"><title>ID 20 · 0.450 m/s</title></circle>
+<circle cx="921" cy="285.5" r="8" fill="#e2ccc1" stroke="#587182" stroke-width=".55"><title>ID 21 · 0.577 m/s</title></circle>
+<circle cx="921" cy="310.5" r="8" fill="#eeeeea" stroke="#587182" stroke-width=".55"><title>ID 22 · 0.012 m/s</title></circle>
+<circle cx="921" cy="335.5" r="8" fill="#e3e6e7" stroke="#587182" stroke-width=".55"><title>ID 23 · -0.159 m/s</title></circle>
+<circle cx="921" cy="360.5" r="8" fill="#dadfe5" stroke="#587182" stroke-width=".55"><title>ID 24 · -0.275 m/s</title></circle>
+<circle cx="946" cy="185.5" r="8" fill="#c5cede" stroke="#587182" stroke-width=".55"><title>ID 25 · -0.580 m/s</title></circle>
+<circle cx="946" cy="310.5" r="8" fill="#c5cede" stroke="#587182" stroke-width=".55"><title>ID 30 · -0.580 m/s</title></circle>
+<circle cx="971" cy="185.5" r="8" fill="#d0d7e1" stroke="#587182" stroke-width=".55"><title>ID 31 · -0.424 m/s</title></circle>
+<circle cx="971" cy="310.5" r="8" fill="#d0d7e1" stroke="#587182" stroke-width=".55"><title>ID 34 · -0.424 m/s</title></circle>
+<circle cx="996" cy="185.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 35 · -0.614 m/s</title></circle>
+<circle cx="996" cy="310.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 38 · -0.615 m/s</title></circle>
+<circle cx="1021" cy="185.5" r="8" fill="#c5cede" stroke="#587182" stroke-width=".55"><title>ID 39 · -0.579 m/s</title></circle>
+<circle cx="1021" cy="310.5" r="8" fill="#c5cede" stroke="#587182" stroke-width=".55"><title>ID 44 · -0.579 m/s</title></circle>
+<circle cx="1046" cy="135.5" r="8" fill="#c4cede" stroke="#587182" stroke-width=".55"><title>ID 45 · -0.584 m/s</title></circle>
+<circle cx="1046" cy="160.5" r="8" fill="#cdd4e0" stroke="#587182" stroke-width=".55"><title>ID 46 · -0.469 m/s</title></circle>
+<circle cx="1046" cy="185.5" r="8" fill="#a4b4d3" stroke="#587182" stroke-width=".55"><title>ID 47 · -1.037 m/s</title></circle>
+<circle cx="1046" cy="210.5" r="8" fill="#c7d0de" stroke="#587182" stroke-width=".55"><title>ID 48 · -0.551 m/s</title></circle>
+<circle cx="1046" cy="235.5" r="8" fill="#4f71b8" stroke="#587182" stroke-width=".55"><title>ID 49 · -2.225 m/s</title></circle>
+<circle cx="1046" cy="260.5" r="8" fill="#4f71b8" stroke="#587182" stroke-width=".55"><title>ID 50 · -2.225 m/s</title></circle>
+<circle cx="1046" cy="285.5" r="8" fill="#c7d0de" stroke="#587182" stroke-width=".55"><title>ID 51 · -0.550 m/s</title></circle>
+<circle cx="1046" cy="310.5" r="8" fill="#a4b4d3" stroke="#587182" stroke-width=".55"><title>ID 52 · -1.037 m/s</title></circle>
+<circle cx="1046" cy="335.5" r="8" fill="#cdd4e0" stroke="#587182" stroke-width=".55"><title>ID 53 · -0.469 m/s</title></circle>
+<circle cx="1046" cy="360.5" r="8" fill="#c4cede" stroke="#587182" stroke-width=".55"><title>ID 54 · -0.584 m/s</title></circle>
+<circle cx="1071" cy="135.5" r="8" fill="#dadfe4" stroke="#587182" stroke-width=".55"><title>ID 55 · -0.286 m/s</title></circle>
+<circle cx="1071" cy="160.5" r="8" fill="#c4cede" stroke="#587182" stroke-width=".55"><title>ID 56 · -0.584 m/s</title></circle>
+<circle cx="1071" cy="185.5" r="8" fill="#839ac8" stroke="#587182" stroke-width=".55"><title>ID 57 · -1.506 m/s</title></circle>
+<circle cx="1071" cy="210.5" r="8" fill="#cdd5e0" stroke="#587182" stroke-width=".55"><title>ID 58 · -0.462 m/s</title></circle>
+<circle cx="1071" cy="235.5" r="8" fill="#879dca" stroke="#587182" stroke-width=".55"><title>ID 59 · -1.445 m/s</title></circle>
+<circle cx="1071" cy="260.5" r="8" fill="#879dca" stroke="#587182" stroke-width=".55"><title>ID 60 · -1.446 m/s</title></circle>
+<circle cx="1071" cy="285.5" r="8" fill="#cdd5e0" stroke="#587182" stroke-width=".55"><title>ID 61 · -0.461 m/s</title></circle>
+<circle cx="1071" cy="310.5" r="8" fill="#839ac8" stroke="#587182" stroke-width=".55"><title>ID 62 · -1.506 m/s</title></circle>
+<circle cx="1071" cy="335.5" r="8" fill="#c4cede" stroke="#587182" stroke-width=".55"><title>ID 63 · -0.585 m/s</title></circle>
+<circle cx="1071" cy="360.5" r="8" fill="#dadfe4" stroke="#587182" stroke-width=".55"><title>ID 64 · -0.286 m/s</title></circle>
+<circle cx="1096" cy="135.5" r="8" fill="#c6cfde" stroke="#587182" stroke-width=".55"><title>ID 65 · -0.564 m/s</title></circle>
+<circle cx="1096" cy="160.5" r="8" fill="#c4cddd" stroke="#587182" stroke-width=".55"><title>ID 66 · -0.592 m/s</title></circle>
+<circle cx="1096" cy="185.5" r="8" fill="#5c7bbc" stroke="#587182" stroke-width=".55"><title>ID 67 · -2.051 m/s</title></circle>
+<circle cx="1096" cy="210.5" r="8" fill="#8fa3cc" stroke="#587182" stroke-width=".55"><title>ID 68 · -1.333 m/s</title></circle>
+<circle cx="1096" cy="235.5" r="8" fill="#98abcf" stroke="#587182" stroke-width=".55"><title>ID 69 · -1.206 m/s</title></circle>
+<circle cx="1096" cy="260.5" r="8" fill="#98abcf" stroke="#587182" stroke-width=".55"><title>ID 70 · -1.206 m/s</title></circle>
+<circle cx="1096" cy="285.5" r="8" fill="#8fa3cc" stroke="#587182" stroke-width=".55"><title>ID 71 · -1.333 m/s</title></circle>
+<circle cx="1096" cy="310.5" r="8" fill="#5c7bbc" stroke="#587182" stroke-width=".55"><title>ID 72 · -2.050 m/s</title></circle>
+<circle cx="1096" cy="335.5" r="8" fill="#c4cddd" stroke="#587182" stroke-width=".55"><title>ID 73 · -0.592 m/s</title></circle>
+<circle cx="1096" cy="360.5" r="8" fill="#c6cfde" stroke="#587182" stroke-width=".55"><title>ID 74 · -0.564 m/s</title></circle>
+<circle cx="1121" cy="185.5" r="8" fill="#5273b9" stroke="#587182" stroke-width=".55"><title>ID 75 · -2.187 m/s</title></circle>
+<circle cx="1121" cy="310.5" r="8" fill="#5273b9" stroke="#587182" stroke-width=".55"><title>ID 76 · -2.187 m/s</title></circle>
+<circle cx="1146" cy="185.5" r="8" fill="#1d49a8" stroke="#587182" stroke-width=".55"><title>ID 77 · -2.930 m/s</title></circle>
+<circle cx="1146" cy="310.5" r="8" fill="#1d49a8" stroke="#587182" stroke-width=".55"><title>ID 78 · -2.930 m/s</title></circle>
+<text x="42.00" y="555.00" fill="#122d44" font-size="14" font-weight="700" text-anchor="middle">22.5°</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(42 515) rotate(-22.5)" stroke="#007469" stroke-width="2.8" fill="none"/>
+<rect x="85.00" y="398.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="85.00" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="85.00" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="85.00" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="598.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="398.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="216.25" y="491.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="372.50" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="372.50" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="372.50" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="110" cy="460.5" r="8" fill="#96bcc0" stroke="#587182" stroke-width=".55"><title>ID 1 · 2.250 m/s</title></circle>
+<circle cx="110" cy="585.5" r="8" fill="#98bdc1" stroke="#587182" stroke-width=".55"><title>ID 2 · 2.192 m/s</title></circle>
+<circle cx="135" cy="460.5" r="8" fill="#99bfc2" stroke="#587182" stroke-width=".55"><title>ID 3 · 2.141 m/s</title></circle>
+<circle cx="135" cy="585.5" r="8" fill="#99bec2" stroke="#587182" stroke-width=".55"><title>ID 4 · 2.161 m/s</title></circle>
+<circle cx="160" cy="410.5" r="8" fill="#82acb2" stroke="#587182" stroke-width=".55"><title>ID 5 · 2.878 m/s</title></circle>
+<circle cx="160" cy="435.5" r="8" fill="#89b1b6" stroke="#587182" stroke-width=".55"><title>ID 6 · 2.671 m/s</title></circle>
+<circle cx="160" cy="460.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 7 · 3.267 m/s</title></circle>
+<circle cx="160" cy="485.5" r="8" fill="#558792" stroke="#587182" stroke-width=".55"><title>ID 8 · 4.319 m/s</title></circle>
+<circle cx="160" cy="510.5" r="8" fill="#62929b" stroke="#587182" stroke-width=".55"><title>ID 9 · 3.901 m/s</title></circle>
+<circle cx="160" cy="535.5" r="8" fill="#85aeb4" stroke="#587182" stroke-width=".55"><title>ID 10 · 2.803 m/s</title></circle>
+<circle cx="160" cy="560.5" r="8" fill="#9dc1c4" stroke="#587182" stroke-width=".55"><title>ID 11 · 2.042 m/s</title></circle>
+<circle cx="160" cy="585.5" r="8" fill="#99bfc2" stroke="#587182" stroke-width=".55"><title>ID 12 · 2.139 m/s</title></circle>
+<circle cx="160" cy="610.5" r="8" fill="#aecfd1" stroke="#587182" stroke-width=".55"><title>ID 13 · 1.478 m/s</title></circle>
+<circle cx="160" cy="635.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 14 · 1.564 m/s</title></circle>
+<circle cx="185" cy="410.5" r="8" fill="#74a0a8" stroke="#587182" stroke-width=".55"><title>ID 15 · 3.327 m/s</title></circle>
+<circle cx="185" cy="435.5" r="8" fill="#6a99a1" stroke="#587182" stroke-width=".55"><title>ID 16 · 3.635 m/s</title></circle>
+<circle cx="185" cy="460.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 17 · 3.275 m/s</title></circle>
+<circle cx="185" cy="485.5" r="8" fill="#7ea9af" stroke="#587182" stroke-width=".55"><title>ID 18 · 3.001 m/s</title></circle>
+<circle cx="185" cy="510.5" r="8" fill="#97bdc1" stroke="#587182" stroke-width=".55"><title>ID 19 · 2.220 m/s</title></circle>
+<circle cx="185" cy="535.5" r="8" fill="#aaccce" stroke="#587182" stroke-width=".55"><title>ID 20 · 1.603 m/s</title></circle>
+<circle cx="185" cy="560.5" r="8" fill="#a9cbcd" stroke="#587182" stroke-width=".55"><title>ID 21 · 1.649 m/s</title></circle>
+<circle cx="185" cy="585.5" r="8" fill="#a1c5c8" stroke="#587182" stroke-width=".55"><title>ID 22 · 1.899 m/s</title></circle>
+<circle cx="185" cy="610.5" r="8" fill="#a9cbcd" stroke="#587182" stroke-width=".55"><title>ID 23 · 1.640 m/s</title></circle>
+<circle cx="185" cy="635.5" r="8" fill="#9fc3c6" stroke="#587182" stroke-width=".55"><title>ID 24 · 1.967 m/s</title></circle>
+<circle cx="210" cy="460.5" r="8" fill="#719ea6" stroke="#587182" stroke-width=".55"><title>ID 25 · 3.420 m/s</title></circle>
+<circle cx="210" cy="585.5" r="8" fill="#86afb5" stroke="#587182" stroke-width=".55"><title>ID 30 · 2.745 m/s</title></circle>
+<circle cx="235" cy="460.5" r="8" fill="#2d6776" stroke="#587182" stroke-width=".55"><title>ID 31 · 5.575 m/s</title></circle>
+<circle cx="235" cy="585.5" r="8" fill="#6997a0" stroke="#587182" stroke-width=".55"><title>ID 34 · 3.683 m/s</title></circle>
+<circle cx="260" cy="460.5" r="8" fill="#1b5969" stroke="#587182" stroke-width=".55"><title>ID 35 · 6.143 m/s</title></circle>
+<circle cx="260" cy="585.5" r="8" fill="#598b95" stroke="#587182" stroke-width=".55"><title>ID 38 · 4.187 m/s</title></circle>
+<circle cx="285" cy="460.5" r="8" fill="#195767" stroke="#587182" stroke-width=".55"><title>ID 39 · 6.219 m/s</title></circle>
+<circle cx="285" cy="585.5" r="8" fill="#487d89" stroke="#587182" stroke-width=".55"><title>ID 44 · 4.728 m/s</title></circle>
+<circle cx="310" cy="410.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 45 · 1.557 m/s</title></circle>
+<circle cx="310" cy="435.5" r="8" fill="#aaccce" stroke="#587182" stroke-width=".55"><title>ID 46 · 1.623 m/s</title></circle>
+<circle cx="310" cy="460.5" r="8" fill="#2f6977" stroke="#587182" stroke-width=".55"><title>ID 47 · 5.502 m/s</title></circle>
+<circle cx="310" cy="485.5" r="8" fill="#6998a0" stroke="#587182" stroke-width=".55"><title>ID 48 · 3.672 m/s</title></circle>
+<circle cx="310" cy="510.5" r="8" fill="#81abb1" stroke="#587182" stroke-width=".55"><title>ID 49 · 2.923 m/s</title></circle>
+<circle cx="310" cy="535.5" r="8" fill="#568893" stroke="#587182" stroke-width=".55"><title>ID 50 · 4.280 m/s</title></circle>
+<circle cx="310" cy="560.5" r="8" fill="#568893" stroke="#587182" stroke-width=".55"><title>ID 51 · 4.280 m/s</title></circle>
+<circle cx="310" cy="585.5" r="8" fill="#6f9da4" stroke="#587182" stroke-width=".55"><title>ID 52 · 3.478 m/s</title></circle>
+<circle cx="310" cy="610.5" r="8" fill="#a5c8cb" stroke="#587182" stroke-width=".55"><title>ID 53 · 1.765 m/s</title></circle>
+<circle cx="310" cy="635.5" r="8" fill="#84adb3" stroke="#587182" stroke-width=".55"><title>ID 54 · 2.826 m/s</title></circle>
+<circle cx="335" cy="410.5" r="8" fill="#94babf" stroke="#587182" stroke-width=".55"><title>ID 55 · 2.307 m/s</title></circle>
+<circle cx="335" cy="435.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 56 · 1.925 m/s</title></circle>
+<circle cx="335" cy="460.5" r="8" fill="#60909a" stroke="#587182" stroke-width=".55"><title>ID 57 · 3.963 m/s</title></circle>
+<circle cx="335" cy="485.5" r="8" fill="#7da8af" stroke="#587182" stroke-width=".55"><title>ID 58 · 3.028 m/s</title></circle>
+<circle cx="335" cy="510.5" r="8" fill="#548792" stroke="#587182" stroke-width=".55"><title>ID 59 · 4.327 m/s</title></circle>
+<circle cx="335" cy="535.5" r="8" fill="#407783" stroke="#587182" stroke-width=".55"><title>ID 60 · 4.961 m/s</title></circle>
+<circle cx="335" cy="560.5" r="8" fill="#538691" stroke="#587182" stroke-width=".55"><title>ID 61 · 4.356 m/s</title></circle>
+<circle cx="335" cy="585.5" r="8" fill="#92b8bd" stroke="#587182" stroke-width=".55"><title>ID 62 · 2.390 m/s</title></circle>
+<circle cx="335" cy="610.5" r="8" fill="#85aeb4" stroke="#587182" stroke-width=".55"><title>ID 63 · 2.791 m/s</title></circle>
+<circle cx="335" cy="635.5" r="8" fill="#8ab2b7" stroke="#587182" stroke-width=".55"><title>ID 64 · 2.627 m/s</title></circle>
+<circle cx="360" cy="410.5" r="8" fill="#89b2b7" stroke="#587182" stroke-width=".55"><title>ID 65 · 2.647 m/s</title></circle>
+<circle cx="360" cy="435.5" r="8" fill="#80aab0" stroke="#587182" stroke-width=".55"><title>ID 66 · 2.961 m/s</title></circle>
+<circle cx="360" cy="460.5" r="8" fill="#5a8b95" stroke="#587182" stroke-width=".55"><title>ID 67 · 4.164 m/s</title></circle>
+<circle cx="360" cy="485.5" r="8" fill="#6b99a2" stroke="#587182" stroke-width=".55"><title>ID 68 · 3.603 m/s</title></circle>
+<circle cx="360" cy="510.5" r="8" fill="#5a8b95" stroke="#587182" stroke-width=".55"><title>ID 69 · 4.151 m/s</title></circle>
+<circle cx="360" cy="535.5" r="8" fill="#64949d" stroke="#587182" stroke-width=".55"><title>ID 70 · 3.818 m/s</title></circle>
+<circle cx="360" cy="560.5" r="8" fill="#79a4ab" stroke="#587182" stroke-width=".55"><title>ID 71 · 3.169 m/s</title></circle>
+<circle cx="360" cy="585.5" r="8" fill="#6d9ba3" stroke="#587182" stroke-width=".55"><title>ID 72 · 3.551 m/s</title></circle>
+<circle cx="360" cy="610.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 73 · 3.262 m/s</title></circle>
+<circle cx="360" cy="635.5" r="8" fill="#91b8bd" stroke="#587182" stroke-width=".55"><title>ID 74 · 2.392 m/s</title></circle>
+<circle cx="385" cy="460.5" r="8" fill="#91b8bd" stroke="#587182" stroke-width=".55"><title>ID 75 · 2.392 m/s</title></circle>
+<circle cx="385" cy="585.5" r="8" fill="#9abfc3" stroke="#587182" stroke-width=".55"><title>ID 76 · 2.118 m/s</title></circle>
+<circle cx="410" cy="460.5" r="8" fill="#a9cbcd" stroke="#587182" stroke-width=".55"><title>ID 77 · 1.658 m/s</title></circle>
+<circle cx="410" cy="585.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 78 · 2.102 m/s</title></circle>
+<rect x="453.00" y="398.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="453.00" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="453.00" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="453.00" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="598.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="398.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="584.25" y="491.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="740.50" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="740.50" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="740.50" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="478" cy="460.5" r="8" fill="#c6e2e2" stroke="#587182" stroke-width=".55"><title>ID 1 · 0.730 m/s</title></circle>
+<circle cx="478" cy="585.5" r="8" fill="#cee9e7" stroke="#587182" stroke-width=".55"><title>ID 2 · 0.476 m/s</title></circle>
+<circle cx="503" cy="460.5" r="8" fill="#c6e2e2" stroke="#587182" stroke-width=".55"><title>ID 3 · 0.740 m/s</title></circle>
+<circle cx="503" cy="585.5" r="8" fill="#cee9e8" stroke="#587182" stroke-width=".55"><title>ID 4 · 0.466 m/s</title></circle>
+<circle cx="528" cy="410.5" r="8" fill="#8bb3b8" stroke="#587182" stroke-width=".55"><title>ID 5 · 2.610 m/s</title></circle>
+<circle cx="528" cy="435.5" r="8" fill="#8fb6bb" stroke="#587182" stroke-width=".55"><title>ID 6 · 2.467 m/s</title></circle>
+<circle cx="528" cy="460.5" r="8" fill="#9cc1c4" stroke="#587182" stroke-width=".55"><title>ID 7 · 2.047 m/s</title></circle>
+<circle cx="528" cy="485.5" r="8" fill="#97bdc1" stroke="#587182" stroke-width=".55"><title>ID 8 · 2.219 m/s</title></circle>
+<circle cx="528" cy="510.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 9 · 1.935 m/s</title></circle>
+<circle cx="528" cy="535.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 10 · 1.560 m/s</title></circle>
+<circle cx="528" cy="560.5" r="8" fill="#b2d3d4" stroke="#587182" stroke-width=".55"><title>ID 11 · 1.348 m/s</title></circle>
+<circle cx="528" cy="585.5" r="8" fill="#bbd9da" stroke="#587182" stroke-width=".55"><title>ID 12 · 1.090 m/s</title></circle>
+<circle cx="528" cy="610.5" r="8" fill="#b2d2d4" stroke="#587182" stroke-width=".55"><title>ID 13 · 1.362 m/s</title></circle>
+<circle cx="528" cy="635.5" r="8" fill="#b5d5d6" stroke="#587182" stroke-width=".55"><title>ID 14 · 1.271 m/s</title></circle>
+<circle cx="553" cy="410.5" r="8" fill="#85aeb4" stroke="#587182" stroke-width=".55"><title>ID 15 · 2.797 m/s</title></circle>
+<circle cx="553" cy="435.5" r="8" fill="#75a1a9" stroke="#587182" stroke-width=".55"><title>ID 16 · 3.286 m/s</title></circle>
+<circle cx="553" cy="460.5" r="8" fill="#77a3aa" stroke="#587182" stroke-width=".55"><title>ID 17 · 3.220 m/s</title></circle>
+<circle cx="553" cy="485.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 18 · 3.269 m/s</title></circle>
+<circle cx="553" cy="510.5" r="8" fill="#8eb5ba" stroke="#587182" stroke-width=".55"><title>ID 19 · 2.503 m/s</title></circle>
+<circle cx="553" cy="535.5" r="8" fill="#a4c7ca" stroke="#587182" stroke-width=".55"><title>ID 20 · 1.803 m/s</title></circle>
+<circle cx="553" cy="560.5" r="8" fill="#a2c5c8" stroke="#587182" stroke-width=".55"><title>ID 21 · 1.869 m/s</title></circle>
+<circle cx="553" cy="585.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 22 · 1.284 m/s</title></circle>
+<circle cx="553" cy="610.5" r="8" fill="#bddcdc" stroke="#587182" stroke-width=".55"><title>ID 23 · 1.001 m/s</title></circle>
+<circle cx="553" cy="635.5" r="8" fill="#b5d5d6" stroke="#587182" stroke-width=".55"><title>ID 24 · 1.253 m/s</title></circle>
+<circle cx="578" cy="460.5" r="8" fill="#7ea8af" stroke="#587182" stroke-width=".55"><title>ID 25 · 3.019 m/s</title></circle>
+<circle cx="578" cy="585.5" r="8" fill="#9fc3c6" stroke="#587182" stroke-width=".55"><title>ID 30 · 1.963 m/s</title></circle>
+<circle cx="603" cy="460.5" r="8" fill="#407783" stroke="#587182" stroke-width=".55"><title>ID 31 · 4.965 m/s</title></circle>
+<circle cx="603" cy="585.5" r="8" fill="#7fa9b0" stroke="#587182" stroke-width=".55"><title>ID 34 · 2.980 m/s</title></circle>
+<circle cx="628" cy="460.5" r="8" fill="#316a78" stroke="#587182" stroke-width=".55"><title>ID 35 · 5.462 m/s</title></circle>
+<circle cx="628" cy="585.5" r="8" fill="#6e9ba4" stroke="#587182" stroke-width=".55"><title>ID 38 · 3.522 m/s</title></circle>
+<circle cx="653" cy="460.5" r="8" fill="#3c7380" stroke="#587182" stroke-width=".55"><title>ID 39 · 5.112 m/s</title></circle>
+<circle cx="653" cy="585.5" r="8" fill="#6897a0" stroke="#587182" stroke-width=".55"><title>ID 44 · 3.700 m/s</title></circle>
+<circle cx="678" cy="410.5" r="8" fill="#b6d6d7" stroke="#587182" stroke-width=".55"><title>ID 45 · 1.229 m/s</title></circle>
+<circle cx="678" cy="435.5" r="8" fill="#c2dfdf" stroke="#587182" stroke-width=".55"><title>ID 46 · 0.847 m/s</title></circle>
+<circle cx="678" cy="460.5" r="8" fill="#5e8f99" stroke="#587182" stroke-width=".55"><title>ID 47 · 4.015 m/s</title></circle>
+<circle cx="678" cy="485.5" r="8" fill="#8eb5ba" stroke="#587182" stroke-width=".55"><title>ID 48 · 2.502 m/s</title></circle>
+<circle cx="678" cy="510.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 49 · 1.301 m/s</title></circle>
+<circle cx="678" cy="535.5" r="8" fill="#88b1b6" stroke="#587182" stroke-width=".55"><title>ID 50 · 2.683 m/s</title></circle>
+<circle cx="678" cy="560.5" r="8" fill="#427885" stroke="#587182" stroke-width=".55"><title>ID 51 · 4.912 m/s</title></circle>
+<circle cx="678" cy="585.5" r="8" fill="#7ea9af" stroke="#587182" stroke-width=".55"><title>ID 52 · 3.002 m/s</title></circle>
+<circle cx="678" cy="610.5" r="8" fill="#d2ecea" stroke="#587182" stroke-width=".55"><title>ID 53 · 0.353 m/s</title></circle>
+<circle cx="678" cy="635.5" r="8" fill="#c7e4e3" stroke="#587182" stroke-width=".55"><title>ID 54 · 0.683 m/s</title></circle>
+<circle cx="703" cy="410.5" r="8" fill="#a6c9cb" stroke="#587182" stroke-width=".55"><title>ID 55 · 1.737 m/s</title></circle>
+<circle cx="703" cy="435.5" r="8" fill="#c9e4e4" stroke="#587182" stroke-width=".55"><title>ID 56 · 0.649 m/s</title></circle>
+<circle cx="703" cy="460.5" r="8" fill="#96bcc0" stroke="#587182" stroke-width=".55"><title>ID 57 · 2.234 m/s</title></circle>
+<circle cx="703" cy="485.5" r="8" fill="#cee9e7" stroke="#587182" stroke-width=".55"><title>ID 58 · 0.477 m/s</title></circle>
+<circle cx="703" cy="510.5" r="8" fill="#92b8bd" stroke="#587182" stroke-width=".55"><title>ID 59 · 2.387 m/s</title></circle>
+<circle cx="703" cy="535.5" r="8" fill="#5b8c96" stroke="#587182" stroke-width=".55"><title>ID 60 · 4.113 m/s</title></circle>
+<circle cx="703" cy="560.5" r="8" fill="#60909a" stroke="#587182" stroke-width=".55"><title>ID 61 · 3.963 m/s</title></circle>
+<circle cx="703" cy="585.5" r="8" fill="#b1d2d3" stroke="#587182" stroke-width=".55"><title>ID 62 · 1.395 m/s</title></circle>
+<circle cx="703" cy="610.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 63 · 1.294 m/s</title></circle>
+<circle cx="703" cy="635.5" r="8" fill="#a7cacc" stroke="#587182" stroke-width=".55"><title>ID 64 · 1.699 m/s</title></circle>
+<circle cx="728" cy="410.5" r="8" fill="#afd0d2" stroke="#587182" stroke-width=".55"><title>ID 65 · 1.449 m/s</title></circle>
+<circle cx="728" cy="435.5" r="8" fill="#9cc1c4" stroke="#587182" stroke-width=".55"><title>ID 66 · 2.045 m/s</title></circle>
+<circle cx="728" cy="460.5" r="8" fill="#99bec2" stroke="#587182" stroke-width=".55"><title>ID 67 · 2.144 m/s</title></circle>
+<circle cx="728" cy="485.5" r="8" fill="#95bbc0" stroke="#587182" stroke-width=".55"><title>ID 68 · 2.265 m/s</title></circle>
+<circle cx="728" cy="510.5" r="8" fill="#78a3aa" stroke="#587182" stroke-width=".55"><title>ID 69 · 3.210 m/s</title></circle>
+<circle cx="728" cy="535.5" r="8" fill="#87b0b5" stroke="#587182" stroke-width=".55"><title>ID 70 · 2.729 m/s</title></circle>
+<circle cx="728" cy="560.5" r="8" fill="#b5d5d6" stroke="#587182" stroke-width=".55"><title>ID 71 · 1.260 m/s</title></circle>
+<circle cx="728" cy="585.5" r="8" fill="#b6d6d6" stroke="#587182" stroke-width=".55"><title>ID 72 · 1.234 m/s</title></circle>
+<circle cx="728" cy="610.5" r="8" fill="#99bfc2" stroke="#587182" stroke-width=".55"><title>ID 73 · 2.139 m/s</title></circle>
+<circle cx="728" cy="635.5" r="8" fill="#a7c9cc" stroke="#587182" stroke-width=".55"><title>ID 74 · 1.717 m/s</title></circle>
+<circle cx="753" cy="460.5" r="8" fill="#c3e0e0" stroke="#587182" stroke-width=".55"><title>ID 75 · 0.816 m/s</title></circle>
+<circle cx="753" cy="585.5" r="8" fill="#b0d1d2" stroke="#587182" stroke-width=".55"><title>ID 76 · 1.422 m/s</title></circle>
+<circle cx="778" cy="460.5" r="8" fill="#d7f0ee" stroke="#587182" stroke-width=".55"><title>ID 77 · 0.181 m/s</title></circle>
+<circle cx="778" cy="585.5" r="8" fill="#cae6e5" stroke="#587182" stroke-width=".55"><title>ID 78 · 0.605 m/s</title></circle>
+<rect x="821.00" y="398.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="821.00" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="821.00" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="821.00" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="598.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="398.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="952.25" y="491.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="1108.50" y="598.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="473.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="398.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="846" cy="460.5" r="8" fill="#8299c8" stroke="#587182" stroke-width=".55"><title>ID 1 · -1.520 m/s</title></circle>
+<circle cx="846" cy="585.5" r="8" fill="#748ec4" stroke="#587182" stroke-width=".55"><title>ID 2 · -1.716 m/s</title></circle>
+<circle cx="871" cy="460.5" r="8" fill="#8aa0cb" stroke="#587182" stroke-width=".55"><title>ID 3 · -1.401 m/s</title></circle>
+<circle cx="871" cy="585.5" r="8" fill="#758fc4" stroke="#587182" stroke-width=".55"><title>ID 4 · -1.695 m/s</title></circle>
+<circle cx="896" cy="410.5" r="8" fill="#dbe0e5" stroke="#587182" stroke-width=".55"><title>ID 5 · -0.268 m/s</title></circle>
+<circle cx="896" cy="435.5" r="8" fill="#dfe3e6" stroke="#587182" stroke-width=".55"><title>ID 6 · -0.204 m/s</title></circle>
+<circle cx="896" cy="460.5" r="8" fill="#97aacf" stroke="#587182" stroke-width=".55"><title>ID 7 · -1.220 m/s</title></circle>
+<circle cx="896" cy="485.5" r="8" fill="#5878bb" stroke="#587182" stroke-width=".55"><title>ID 8 · -2.100 m/s</title></circle>
+<circle cx="896" cy="510.5" r="8" fill="#6280be" stroke="#587182" stroke-width=".55"><title>ID 9 · -1.966 m/s</title></circle>
+<circle cx="896" cy="535.5" r="8" fill="#95a9ce" stroke="#587182" stroke-width=".55"><title>ID 10 · -1.243 m/s</title></circle>
+<circle cx="896" cy="560.5" r="8" fill="#bdc8db" stroke="#587182" stroke-width=".55"><title>ID 11 · -0.694 m/s</title></circle>
+<circle cx="896" cy="585.5" r="8" fill="#a3b4d3" stroke="#587182" stroke-width=".55"><title>ID 12 · -1.049 m/s</title></circle>
+<circle cx="896" cy="610.5" r="8" fill="#e6e8e8" stroke="#587182" stroke-width=".55"><title>ID 13 · -0.116 m/s</title></circle>
+<circle cx="896" cy="635.5" r="8" fill="#d9dee4" stroke="#587182" stroke-width=".55"><title>ID 14 · -0.293 m/s</title></circle>
+<circle cx="921" cy="410.5" r="8" fill="#c8d1df" stroke="#587182" stroke-width=".55"><title>ID 15 · -0.530 m/s</title></circle>
+<circle cx="921" cy="435.5" r="8" fill="#d5dbe3" stroke="#587182" stroke-width=".55"><title>ID 16 · -0.349 m/s</title></circle>
+<circle cx="921" cy="460.5" r="8" fill="#eaecea" stroke="#587182" stroke-width=".55"><title>ID 17 · -0.055 m/s</title></circle>
+<circle cx="921" cy="485.5" r="8" fill="#e8dfd7" stroke="#587182" stroke-width=".55"><title>ID 18 · 0.268 m/s</title></circle>
+<circle cx="921" cy="510.5" r="8" fill="#e8ded6" stroke="#587182" stroke-width=".55"><title>ID 19 · 0.283 m/s</title></circle>
+<circle cx="921" cy="535.5" r="8" fill="#eae3dc" stroke="#587182" stroke-width=".55"><title>ID 20 · 0.200 m/s</title></circle>
+<circle cx="921" cy="560.5" r="8" fill="#e9e2db" stroke="#587182" stroke-width=".55"><title>ID 21 · 0.220 m/s</title></circle>
+<circle cx="921" cy="585.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 22 · -0.615 m/s</title></circle>
+<circle cx="921" cy="610.5" r="8" fill="#c0cbdc" stroke="#587182" stroke-width=".55"><title>ID 23 · -0.639 m/s</title></circle>
+<circle cx="921" cy="635.5" r="8" fill="#bbc7db" stroke="#587182" stroke-width=".55"><title>ID 24 · -0.714 m/s</title></circle>
+<circle cx="946" cy="460.5" r="8" fill="#d1d8e2" stroke="#587182" stroke-width=".55"><title>ID 25 · -0.401 m/s</title></circle>
+<circle cx="946" cy="585.5" r="8" fill="#b6c3d9" stroke="#587182" stroke-width=".55"><title>ID 30 · -0.782 m/s</title></circle>
+<circle cx="971" cy="460.5" r="8" fill="#c2ccdd" stroke="#587182" stroke-width=".55"><title>ID 31 · -0.610 m/s</title></circle>
+<circle cx="971" cy="585.5" r="8" fill="#bcc7db" stroke="#587182" stroke-width=".55"><title>ID 34 · -0.703 m/s</title></circle>
+<circle cx="996" cy="460.5" r="8" fill="#bdc8db" stroke="#587182" stroke-width=".55"><title>ID 35 · -0.681 m/s</title></circle>
+<circle cx="996" cy="585.5" r="8" fill="#bfc9dc" stroke="#587182" stroke-width=".55"><title>ID 38 · -0.665 m/s</title></circle>
+<circle cx="1021" cy="460.5" r="8" fill="#9fb0d2" stroke="#587182" stroke-width=".55"><title>ID 39 · -1.107 m/s</title></circle>
+<circle cx="1021" cy="585.5" r="8" fill="#a5b5d3" stroke="#587182" stroke-width=".55"><title>ID 44 · -1.028 m/s</title></circle>
+<circle cx="1046" cy="410.5" r="8" fill="#d7dce3" stroke="#587182" stroke-width=".55"><title>ID 45 · -0.328 m/s</title></circle>
+<circle cx="1046" cy="435.5" r="8" fill="#b7c3d9" stroke="#587182" stroke-width=".55"><title>ID 46 · -0.776 m/s</title></circle>
+<circle cx="1046" cy="460.5" r="8" fill="#849bc9" stroke="#587182" stroke-width=".55"><title>ID 47 · -1.487 m/s</title></circle>
+<circle cx="1046" cy="485.5" r="8" fill="#9badd0" stroke="#587182" stroke-width=".55"><title>ID 48 · -1.170 m/s</title></circle>
+<circle cx="1046" cy="510.5" r="8" fill="#7a93c6" stroke="#587182" stroke-width=".55"><title>ID 49 · -1.622 m/s</title></circle>
+<circle cx="1046" cy="535.5" r="8" fill="#7c95c6" stroke="#587182" stroke-width=".55"><title>ID 50 · -1.597 m/s</title></circle>
+<circle cx="1046" cy="560.5" r="8" fill="#e1c9bd" stroke="#587182" stroke-width=".55"><title>ID 51 · 0.632 m/s</title></circle>
+<circle cx="1046" cy="585.5" r="8" fill="#ccd4e0" stroke="#587182" stroke-width=".55"><title>ID 52 · -0.476 m/s</title></circle>
+<circle cx="1046" cy="610.5" r="8" fill="#899fcb" stroke="#587182" stroke-width=".55"><title>ID 53 · -1.412 m/s</title></circle>
+<circle cx="1046" cy="635.5" r="8" fill="#5576ba" stroke="#587182" stroke-width=".55"><title>ID 54 · -2.143 m/s</title></circle>
+<circle cx="1071" cy="410.5" r="8" fill="#c5cfde" stroke="#587182" stroke-width=".55"><title>ID 55 · -0.570 m/s</title></circle>
+<circle cx="1071" cy="435.5" r="8" fill="#93a7ce" stroke="#587182" stroke-width=".55"><title>ID 56 · -1.276 m/s</title></circle>
+<circle cx="1071" cy="460.5" r="8" fill="#738dc3" stroke="#587182" stroke-width=".55"><title>ID 57 · -1.729 m/s</title></circle>
+<circle cx="1071" cy="485.5" r="8" fill="#385eb0" stroke="#587182" stroke-width=".55"><title>ID 58 · -2.551 m/s</title></circle>
+<circle cx="1071" cy="510.5" r="8" fill="#6481be" stroke="#587182" stroke-width=".55"><title>ID 59 · -1.940 m/s</title></circle>
+<circle cx="1071" cy="535.5" r="8" fill="#b2bfd8" stroke="#587182" stroke-width=".55"><title>ID 60 · -0.848 m/s</title></circle>
+<circle cx="1071" cy="560.5" r="8" fill="#d2d9e2" stroke="#587182" stroke-width=".55"><title>ID 61 · -0.393 m/s</title></circle>
+<circle cx="1071" cy="585.5" r="8" fill="#a7b7d4" stroke="#587182" stroke-width=".55"><title>ID 62 · -0.995 m/s</title></circle>
+<circle cx="1071" cy="610.5" r="8" fill="#839ac9" stroke="#587182" stroke-width=".55"><title>ID 63 · -1.497 m/s</title></circle>
+<circle cx="1071" cy="635.5" r="8" fill="#acbad6" stroke="#587182" stroke-width=".55"><title>ID 64 · -0.928 m/s</title></circle>
+<circle cx="1096" cy="410.5" r="8" fill="#99abcf" stroke="#587182" stroke-width=".55"><title>ID 65 · -1.198 m/s</title></circle>
+<circle cx="1096" cy="435.5" r="8" fill="#adbbd6" stroke="#587182" stroke-width=".55"><title>ID 66 · -0.916 m/s</title></circle>
+<circle cx="1096" cy="460.5" r="8" fill="#5e7dbd" stroke="#587182" stroke-width=".55"><title>ID 67 · -2.020 m/s</title></circle>
+<circle cx="1096" cy="485.5" r="8" fill="#8fa3cc" stroke="#587182" stroke-width=".55"><title>ID 68 · -1.338 m/s</title></circle>
+<circle cx="1096" cy="510.5" r="8" fill="#abbad5" stroke="#587182" stroke-width=".55"><title>ID 69 · -0.941 m/s</title></circle>
+<circle cx="1096" cy="535.5" r="8" fill="#a0b1d2" stroke="#587182" stroke-width=".55"><title>ID 70 · -1.089 m/s</title></circle>
+<circle cx="1096" cy="560.5" r="8" fill="#6683bf" stroke="#587182" stroke-width=".55"><title>ID 71 · -1.909 m/s</title></circle>
+<circle cx="1096" cy="585.5" r="8" fill="#496cb6" stroke="#587182" stroke-width=".55"><title>ID 72 · -2.317 m/s</title></circle>
+<circle cx="1096" cy="610.5" r="8" fill="#9eafd1" stroke="#587182" stroke-width=".55"><title>ID 73 · -1.123 m/s</title></circle>
+<circle cx="1096" cy="635.5" r="8" fill="#bec9db" stroke="#587182" stroke-width=".55"><title>ID 74 · -0.675 m/s</title></circle>
+<circle cx="1121" cy="460.5" r="8" fill="#7e96c7" stroke="#587182" stroke-width=".55"><title>ID 75 · -1.576 m/s</title></circle>
+<circle cx="1121" cy="585.5" r="8" fill="#bcc8db" stroke="#587182" stroke-width=".55"><title>ID 76 · -0.696 m/s</title></circle>
+<circle cx="1146" cy="460.5" r="8" fill="#859bc9" stroke="#587182" stroke-width=".55"><title>ID 77 · -1.477 m/s</title></circle>
+<circle cx="1146" cy="585.5" r="8" fill="#839ac9" stroke="#587182" stroke-width=".55"><title>ID 78 · -1.497 m/s</title></circle>
+<text x="42.00" y="830.00" fill="#122d44" font-size="14" font-weight="700" text-anchor="middle">45°</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(42 790) rotate(-45)" stroke="#007469" stroke-width="2.8" fill="none"/>
+<rect x="85.00" y="673.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="85.00" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="85.00" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="85.00" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="873.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="197.50" y="673.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="216.25" y="766.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="372.50" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="372.50" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="372.50" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="110" cy="735.5" r="8" fill="#8bb3b8" stroke="#587182" stroke-width=".55"><title>ID 1 · 2.613 m/s</title></circle>
+<circle cx="110" cy="860.5" r="8" fill="#adced0" stroke="#587182" stroke-width=".55"><title>ID 2 · 1.536 m/s</title></circle>
+<circle cx="135" cy="735.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 3 · 2.273 m/s</title></circle>
+<circle cx="135" cy="860.5" r="8" fill="#b3d3d4" stroke="#587182" stroke-width=".55"><title>ID 4 · 1.342 m/s</title></circle>
+<circle cx="160" cy="685.5" r="8" fill="#7fa9b0" stroke="#587182" stroke-width=".55"><title>ID 5 · 2.982 m/s</title></circle>
+<circle cx="160" cy="710.5" r="8" fill="#7ea9af" stroke="#587182" stroke-width=".55"><title>ID 6 · 3.002 m/s</title></circle>
+<circle cx="160" cy="735.5" r="8" fill="#65959e" stroke="#587182" stroke-width=".55"><title>ID 7 · 3.790 m/s</title></circle>
+<circle cx="160" cy="760.5" r="8" fill="#568893" stroke="#587182" stroke-width=".55"><title>ID 8 · 4.268 m/s</title></circle>
+<circle cx="160" cy="785.5" r="8" fill="#6d9ba3" stroke="#587182" stroke-width=".55"><title>ID 9 · 3.551 m/s</title></circle>
+<circle cx="160" cy="810.5" r="8" fill="#83adb3" stroke="#587182" stroke-width=".55"><title>ID 10 · 2.842 m/s</title></circle>
+<circle cx="160" cy="835.5" r="8" fill="#9ec2c5" stroke="#587182" stroke-width=".55"><title>ID 11 · 2.003 m/s</title></circle>
+<circle cx="160" cy="860.5" r="8" fill="#adced0" stroke="#587182" stroke-width=".55"><title>ID 12 · 1.533 m/s</title></circle>
+<circle cx="160" cy="885.5" r="8" fill="#accdcf" stroke="#587182" stroke-width=".55"><title>ID 13 · 1.557 m/s</title></circle>
+<circle cx="160" cy="910.5" r="8" fill="#adced0" stroke="#587182" stroke-width=".55"><title>ID 14 · 1.521 m/s</title></circle>
+<circle cx="185" cy="685.5" r="8" fill="#50838e" stroke="#587182" stroke-width=".55"><title>ID 15 · 4.477 m/s</title></circle>
+<circle cx="185" cy="710.5" r="8" fill="#4a7e8a" stroke="#587182" stroke-width=".55"><title>ID 16 · 4.668 m/s</title></circle>
+<circle cx="185" cy="735.5" r="8" fill="#64939c" stroke="#587182" stroke-width=".55"><title>ID 17 · 3.848 m/s</title></circle>
+<circle cx="185" cy="760.5" r="8" fill="#6998a0" stroke="#587182" stroke-width=".55"><title>ID 18 · 3.673 m/s</title></circle>
+<circle cx="185" cy="785.5" r="8" fill="#79a4ab" stroke="#587182" stroke-width=".55"><title>ID 19 · 3.177 m/s</title></circle>
+<circle cx="185" cy="810.5" r="8" fill="#97bcc0" stroke="#587182" stroke-width=".55"><title>ID 20 · 2.230 m/s</title></circle>
+<circle cx="185" cy="835.5" r="8" fill="#a7c9cc" stroke="#587182" stroke-width=".55"><title>ID 21 · 1.726 m/s</title></circle>
+<circle cx="185" cy="860.5" r="8" fill="#b0d1d2" stroke="#587182" stroke-width=".55"><title>ID 22 · 1.414 m/s</title></circle>
+<circle cx="185" cy="885.5" r="8" fill="#b0d0d2" stroke="#587182" stroke-width=".55"><title>ID 23 · 1.436 m/s</title></circle>
+<circle cx="185" cy="910.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 24 · 1.291 m/s</title></circle>
+<circle cx="210" cy="735.5" r="8" fill="#6e9ca4" stroke="#587182" stroke-width=".55"><title>ID 25 · 3.501 m/s</title></circle>
+<circle cx="210" cy="860.5" r="8" fill="#a6c8cb" stroke="#587182" stroke-width=".55"><title>ID 30 · 1.750 m/s</title></circle>
+<circle cx="235" cy="735.5" r="8" fill="#225f6e" stroke="#587182" stroke-width=".55"><title>ID 31 · 5.910 m/s</title></circle>
+<circle cx="235" cy="860.5" r="8" fill="#92b8bd" stroke="#587182" stroke-width=".55"><title>ID 34 · 2.381 m/s</title></circle>
+<circle cx="260" cy="735.5" r="8" fill="#145364" stroke="#587182" stroke-width=".55"><title>ID 35 · 6.366 m/s</title></circle>
+<circle cx="260" cy="860.5" r="8" fill="#76a2aa" stroke="#587182" stroke-width=".55"><title>ID 38 · 3.247 m/s</title></circle>
+<circle cx="285" cy="735.5" r="8" fill="#145364" stroke="#587182" stroke-width=".55"><title>ID 39 · 6.353 m/s</title></circle>
+<circle cx="285" cy="860.5" r="8" fill="#63939c" stroke="#587182" stroke-width=".55"><title>ID 44 · 3.867 m/s</title></circle>
+<circle cx="310" cy="685.5" r="8" fill="#99bfc2" stroke="#587182" stroke-width=".55"><title>ID 45 · 2.139 m/s</title></circle>
+<circle cx="310" cy="710.5" r="8" fill="#9fc3c6" stroke="#587182" stroke-width=".55"><title>ID 46 · 1.959 m/s</title></circle>
+<circle cx="310" cy="735.5" r="8" fill="#276372" stroke="#587182" stroke-width=".55"><title>ID 47 · 5.752 m/s</title></circle>
+<circle cx="310" cy="760.5" r="8" fill="#82abb1" stroke="#587182" stroke-width=".55"><title>ID 48 · 2.895 m/s</title></circle>
+<circle cx="310" cy="785.5" r="8" fill="#95bbbf" stroke="#587182" stroke-width=".55"><title>ID 49 · 2.270 m/s</title></circle>
+<circle cx="310" cy="810.5" r="8" fill="#66959e" stroke="#587182" stroke-width=".55"><title>ID 50 · 3.778 m/s</title></circle>
+<circle cx="310" cy="835.5" r="8" fill="#3b7380" stroke="#587182" stroke-width=".55"><title>ID 51 · 5.120 m/s</title></circle>
+<circle cx="310" cy="860.5" r="8" fill="#61919b" stroke="#587182" stroke-width=".55"><title>ID 52 · 3.920 m/s</title></circle>
+<circle cx="310" cy="885.5" r="8" fill="#9bc0c3" stroke="#587182" stroke-width=".55"><title>ID 53 · 2.093 m/s</title></circle>
+<circle cx="310" cy="910.5" r="8" fill="#83acb2" stroke="#587182" stroke-width=".55"><title>ID 54 · 2.856 m/s</title></circle>
+<circle cx="335" cy="685.5" r="8" fill="#8fb6bb" stroke="#587182" stroke-width=".55"><title>ID 55 · 2.471 m/s</title></circle>
+<circle cx="335" cy="710.5" r="8" fill="#8cb4b9" stroke="#587182" stroke-width=".55"><title>ID 56 · 2.557 m/s</title></circle>
+<circle cx="335" cy="735.5" r="8" fill="#4d818c" stroke="#587182" stroke-width=".55"><title>ID 57 · 4.566 m/s</title></circle>
+<circle cx="335" cy="760.5" r="8" fill="#598b95" stroke="#587182" stroke-width=".55"><title>ID 58 · 4.169 m/s</title></circle>
+<circle cx="335" cy="785.5" r="8" fill="#326b79" stroke="#587182" stroke-width=".55"><title>ID 59 · 5.432 m/s</title></circle>
+<circle cx="335" cy="810.5" r="8" fill="#2c6675" stroke="#587182" stroke-width=".55"><title>ID 60 · 5.610 m/s</title></circle>
+<circle cx="335" cy="835.5" r="8" fill="#548691" stroke="#587182" stroke-width=".55"><title>ID 61 · 4.346 m/s</title></circle>
+<circle cx="335" cy="860.5" r="8" fill="#578993" stroke="#587182" stroke-width=".55"><title>ID 62 · 4.245 m/s</title></circle>
+<circle cx="335" cy="885.5" r="8" fill="#91b8bc" stroke="#587182" stroke-width=".55"><title>ID 63 · 2.407 m/s</title></circle>
+<circle cx="335" cy="910.5" r="8" fill="#91b8bd" stroke="#587182" stroke-width=".55"><title>ID 64 · 2.392 m/s</title></circle>
+<circle cx="360" cy="685.5" r="8" fill="#63939c" stroke="#587182" stroke-width=".55"><title>ID 65 · 3.860 m/s</title></circle>
+<circle cx="360" cy="710.5" r="8" fill="#437985" stroke="#587182" stroke-width=".55"><title>ID 66 · 4.879 m/s</title></circle>
+<circle cx="360" cy="735.5" r="8" fill="#3b727f" stroke="#587182" stroke-width=".55"><title>ID 67 · 5.139 m/s</title></circle>
+<circle cx="360" cy="760.5" r="8" fill="#3a727f" stroke="#587182" stroke-width=".55"><title>ID 68 · 5.159 m/s</title></circle>
+<circle cx="360" cy="785.5" r="8" fill="#3e7582" stroke="#587182" stroke-width=".55"><title>ID 69 · 5.037 m/s</title></circle>
+<circle cx="360" cy="810.5" r="8" fill="#528590" stroke="#587182" stroke-width=".55"><title>ID 70 · 4.389 m/s</title></circle>
+<circle cx="360" cy="835.5" r="8" fill="#5c8d97" stroke="#587182" stroke-width=".55"><title>ID 71 · 4.076 m/s</title></circle>
+<circle cx="360" cy="860.5" r="8" fill="#719ea6" stroke="#587182" stroke-width=".55"><title>ID 72 · 3.432 m/s</title></circle>
+<circle cx="360" cy="885.5" r="8" fill="#729fa6" stroke="#587182" stroke-width=".55"><title>ID 73 · 3.396 m/s</title></circle>
+<circle cx="360" cy="910.5" r="8" fill="#89b1b7" stroke="#587182" stroke-width=".55"><title>ID 74 · 2.662 m/s</title></circle>
+<circle cx="385" cy="735.5" r="8" fill="#8bb3b8" stroke="#587182" stroke-width=".55"><title>ID 75 · 2.587 m/s</title></circle>
+<circle cx="385" cy="860.5" r="8" fill="#9dc2c5" stroke="#587182" stroke-width=".55"><title>ID 76 · 2.023 m/s</title></circle>
+<circle cx="410" cy="735.5" r="8" fill="#97bcc0" stroke="#587182" stroke-width=".55"><title>ID 77 · 2.225 m/s</title></circle>
+<circle cx="410" cy="860.5" r="8" fill="#6d9ba3" stroke="#587182" stroke-width=".55"><title>ID 78 · 3.542 m/s</title></circle>
+<rect x="453.00" y="673.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="453.00" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="453.00" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="453.00" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="873.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="565.50" y="673.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="584.25" y="766.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="740.50" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="740.50" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="740.50" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="478" cy="735.5" r="8" fill="#c7e3e2" stroke="#587182" stroke-width=".55"><title>ID 1 · 0.712 m/s</title></circle>
+<circle cx="478" cy="860.5" r="8" fill="#bfdddd" stroke="#587182" stroke-width=".55"><title>ID 2 · 0.945 m/s</title></circle>
+<circle cx="503" cy="735.5" r="8" fill="#c8e4e3" stroke="#587182" stroke-width=".55"><title>ID 3 · 0.669 m/s</title></circle>
+<circle cx="503" cy="860.5" r="8" fill="#bddbdb" stroke="#587182" stroke-width=".55"><title>ID 4 · 1.012 m/s</title></circle>
+<circle cx="528" cy="685.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 5 · 3.151 m/s</title></circle>
+<circle cx="528" cy="710.5" r="8" fill="#79a5ac" stroke="#587182" stroke-width=".55"><title>ID 6 · 3.163 m/s</title></circle>
+<circle cx="528" cy="735.5" r="8" fill="#85aeb4" stroke="#587182" stroke-width=".55"><title>ID 7 · 2.779 m/s</title></circle>
+<circle cx="528" cy="760.5" r="8" fill="#86afb5" stroke="#587182" stroke-width=".55"><title>ID 8 · 2.749 m/s</title></circle>
+<circle cx="528" cy="785.5" r="8" fill="#92b9bd" stroke="#587182" stroke-width=".55"><title>ID 9 · 2.361 m/s</title></circle>
+<circle cx="528" cy="810.5" r="8" fill="#a7c9cc" stroke="#587182" stroke-width=".55"><title>ID 10 · 1.721 m/s</title></circle>
+<circle cx="528" cy="835.5" r="8" fill="#bad9d9" stroke="#587182" stroke-width=".55"><title>ID 11 · 1.110 m/s</title></circle>
+<circle cx="528" cy="860.5" r="8" fill="#b8d7d8" stroke="#587182" stroke-width=".55"><title>ID 12 · 1.171 m/s</title></circle>
+<circle cx="528" cy="885.5" r="8" fill="#bedcdc" stroke="#587182" stroke-width=".55"><title>ID 13 · 0.986 m/s</title></circle>
+<circle cx="528" cy="910.5" r="8" fill="#c4e1e0" stroke="#587182" stroke-width=".55"><title>ID 14 · 0.801 m/s</title></circle>
+<circle cx="553" cy="685.5" r="8" fill="#66959e" stroke="#587182" stroke-width=".55"><title>ID 15 · 3.774 m/s</title></circle>
+<circle cx="553" cy="710.5" r="8" fill="#578994" stroke="#587182" stroke-width=".55"><title>ID 16 · 4.230 m/s</title></circle>
+<circle cx="553" cy="735.5" r="8" fill="#60919a" stroke="#587182" stroke-width=".55"><title>ID 17 · 3.951 m/s</title></circle>
+<circle cx="553" cy="760.5" r="8" fill="#61919a" stroke="#587182" stroke-width=".55"><title>ID 18 · 3.942 m/s</title></circle>
+<circle cx="553" cy="785.5" r="8" fill="#76a2a9" stroke="#587182" stroke-width=".55"><title>ID 19 · 3.268 m/s</title></circle>
+<circle cx="553" cy="810.5" r="8" fill="#96bcc0" stroke="#587182" stroke-width=".55"><title>ID 20 · 2.241 m/s</title></circle>
+<circle cx="553" cy="835.5" r="8" fill="#b7d6d7" stroke="#587182" stroke-width=".55"><title>ID 21 · 1.203 m/s</title></circle>
+<circle cx="553" cy="860.5" r="8" fill="#c0dddd" stroke="#587182" stroke-width=".55"><title>ID 22 · 0.931 m/s</title></circle>
+<circle cx="553" cy="885.5" r="8" fill="#bddbdb" stroke="#587182" stroke-width=".55"><title>ID 23 · 1.010 m/s</title></circle>
+<circle cx="553" cy="910.5" r="8" fill="#c3e0e0" stroke="#587182" stroke-width=".55"><title>ID 24 · 0.813 m/s</title></circle>
+<circle cx="578" cy="735.5" r="8" fill="#77a3aa" stroke="#587182" stroke-width=".55"><title>ID 25 · 3.229 m/s</title></circle>
+<circle cx="578" cy="860.5" r="8" fill="#c1dede" stroke="#587182" stroke-width=".55"><title>ID 30 · 0.887 m/s</title></circle>
+<circle cx="603" cy="735.5" r="8" fill="#3a717f" stroke="#587182" stroke-width=".55"><title>ID 31 · 5.173 m/s</title></circle>
+<circle cx="603" cy="860.5" r="8" fill="#a1c5c8" stroke="#587182" stroke-width=".55"><title>ID 34 · 1.907 m/s</title></circle>
+<circle cx="628" cy="735.5" r="8" fill="#2d6776" stroke="#587182" stroke-width=".55"><title>ID 35 · 5.584 m/s</title></circle>
+<circle cx="628" cy="860.5" r="8" fill="#7da7ae" stroke="#587182" stroke-width=".55"><title>ID 38 · 3.054 m/s</title></circle>
+<circle cx="653" cy="735.5" r="8" fill="#3f7682" stroke="#587182" stroke-width=".55"><title>ID 39 · 5.009 m/s</title></circle>
+<circle cx="653" cy="860.5" r="8" fill="#64949d" stroke="#587182" stroke-width=".55"><title>ID 44 · 3.825 m/s</title></circle>
+<circle cx="678" cy="685.5" r="8" fill="#b3d4d5" stroke="#587182" stroke-width=".55"><title>ID 45 · 1.317 m/s</title></circle>
+<circle cx="678" cy="710.5" r="8" fill="#c5e2e1" stroke="#587182" stroke-width=".55"><title>ID 46 · 0.762 m/s</title></circle>
+<circle cx="678" cy="735.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 47 · 3.130 m/s</title></circle>
+<circle cx="678" cy="760.5" r="8" fill="#bfdddd" stroke="#587182" stroke-width=".55"><title>ID 48 · 0.960 m/s</title></circle>
+<circle cx="678" cy="785.5" r="8" fill="#85afb4" stroke="#587182" stroke-width=".55"><title>ID 49 · 2.772 m/s</title></circle>
+<circle cx="678" cy="810.5" r="8" fill="#538691" stroke="#587182" stroke-width=".55"><title>ID 50 · 4.364 m/s</title></circle>
+<circle cx="678" cy="835.5" r="8" fill="#2d6776" stroke="#587182" stroke-width=".55"><title>ID 51 · 5.584 m/s</title></circle>
+<circle cx="678" cy="860.5" r="8" fill="#73a0a8" stroke="#587182" stroke-width=".55"><title>ID 52 · 3.342 m/s</title></circle>
+<circle cx="678" cy="885.5" r="8" fill="#cee9e8" stroke="#587182" stroke-width=".55"><title>ID 53 · 0.471 m/s</title></circle>
+<circle cx="678" cy="910.5" r="8" fill="#c3e0df" stroke="#587182" stroke-width=".55"><title>ID 54 · 0.835 m/s</title></circle>
+<circle cx="703" cy="685.5" r="8" fill="#c4e1e1" stroke="#587182" stroke-width=".55"><title>ID 55 · 0.781 m/s</title></circle>
+<circle cx="703" cy="710.5" r="8" fill="#aecfd1" stroke="#587182" stroke-width=".55"><title>ID 56 · 1.489 m/s</title></circle>
+<circle cx="703" cy="735.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 57 · 1.934 m/s</title></circle>
+<circle cx="703" cy="760.5" r="8" fill="#709ea5" stroke="#587182" stroke-width=".55"><title>ID 58 · 3.437 m/s</title></circle>
+<circle cx="703" cy="785.5" r="8" fill="#477c88" stroke="#587182" stroke-width=".55"><title>ID 59 · 4.739 m/s</title></circle>
+<circle cx="703" cy="810.5" r="8" fill="#3a727f" stroke="#587182" stroke-width=".55"><title>ID 60 · 5.163 m/s</title></circle>
+<circle cx="703" cy="835.5" r="8" fill="#4f828d" stroke="#587182" stroke-width=".55"><title>ID 61 · 4.511 m/s</title></circle>
+<circle cx="703" cy="860.5" r="8" fill="#a9cbcd" stroke="#587182" stroke-width=".55"><title>ID 62 · 1.640 m/s</title></circle>
+<circle cx="703" cy="885.5" r="8" fill="#b4d4d5" stroke="#587182" stroke-width=".55"><title>ID 63 · 1.287 m/s</title></circle>
+<circle cx="703" cy="910.5" r="8" fill="#b1d2d3" stroke="#587182" stroke-width=".55"><title>ID 64 · 1.388 m/s</title></circle>
+<circle cx="728" cy="685.5" r="8" fill="#7ea8af" stroke="#587182" stroke-width=".55"><title>ID 65 · 3.018 m/s</title></circle>
+<circle cx="728" cy="710.5" r="8" fill="#6d9ba3" stroke="#587182" stroke-width=".55"><title>ID 66 · 3.532 m/s</title></circle>
+<circle cx="728" cy="735.5" r="8" fill="#61919b" stroke="#587182" stroke-width=".55"><title>ID 67 · 3.924 m/s</title></circle>
+<circle cx="728" cy="760.5" r="8" fill="#538691" stroke="#587182" stroke-width=".55"><title>ID 68 · 4.374 m/s</title></circle>
+<circle cx="728" cy="785.5" r="8" fill="#598b95" stroke="#587182" stroke-width=".55"><title>ID 69 · 4.172 m/s</title></circle>
+<circle cx="728" cy="810.5" r="8" fill="#7aa5ac" stroke="#587182" stroke-width=".55"><title>ID 70 · 3.139 m/s</title></circle>
+<circle cx="728" cy="835.5" r="8" fill="#adced0" stroke="#587182" stroke-width=".55"><title>ID 71 · 1.532 m/s</title></circle>
+<circle cx="728" cy="860.5" r="8" fill="#aaccce" stroke="#587182" stroke-width=".55"><title>ID 72 · 1.609 m/s</title></circle>
+<circle cx="728" cy="885.5" r="8" fill="#a3c7c9" stroke="#587182" stroke-width=".55"><title>ID 73 · 1.828 m/s</title></circle>
+<circle cx="728" cy="910.5" r="8" fill="#bfdddd" stroke="#587182" stroke-width=".55"><title>ID 74 · 0.958 m/s</title></circle>
+<circle cx="753" cy="735.5" r="8" fill="#d2ecea" stroke="#587182" stroke-width=".55"><title>ID 75 · 0.343 m/s</title></circle>
+<circle cx="753" cy="860.5" r="8" fill="#a0c4c7" stroke="#587182" stroke-width=".55"><title>ID 76 · 1.940 m/s</title></circle>
+<circle cx="778" cy="735.5" r="8" fill="#c3e0e0" stroke="#587182" stroke-width=".55"><title>ID 77 · 0.823 m/s</title></circle>
+<circle cx="778" cy="860.5" r="8" fill="#b1d2d3" stroke="#587182" stroke-width=".55"><title>ID 78 · 1.393 m/s</title></circle>
+<rect x="821.00" y="673.00" width="350.00" height="250.00" fill="#f3f6f7"/>
+<rect x="821.00" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="821.00" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="821.00" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="873.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="933.50" y="673.00" width="100.00" height="50.00" fill="#c6d0d6"/>
+<rect x="952.25" y="766.75" width="62.50" height="62.50" fill="#7890a0"/>
+<rect x="1108.50" y="873.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="748.00" width="62.50" height="100.00" fill="#c6d0d6"/>
+<rect x="1108.50" y="673.00" width="62.50" height="50.00" fill="#c6d0d6"/>
+<circle cx="846" cy="735.5" r="8" fill="#6683bf" stroke="#587182" stroke-width=".55"><title>ID 1 · -1.901 m/s</title></circle>
+<circle cx="846" cy="860.5" r="8" fill="#c4cedd" stroke="#587182" stroke-width=".55"><title>ID 2 · -0.591 m/s</title></circle>
+<circle cx="871" cy="735.5" r="8" fill="#7c94c6" stroke="#587182" stroke-width=".55"><title>ID 3 · -1.604 m/s</title></circle>
+<circle cx="871" cy="860.5" r="8" fill="#d6dce3" stroke="#587182" stroke-width=".55"><title>ID 4 · -0.330 m/s</title></circle>
+<circle cx="896" cy="685.5" r="8" fill="#ebe5df" stroke="#587182" stroke-width=".55"><title>ID 5 · 0.169 m/s</title></circle>
+<circle cx="896" cy="710.5" r="8" fill="#ebe5df" stroke="#587182" stroke-width=".55"><title>ID 6 · 0.161 m/s</title></circle>
+<circle cx="896" cy="735.5" r="8" fill="#a6b6d4" stroke="#587182" stroke-width=".55"><title>ID 7 · -1.011 m/s</title></circle>
+<circle cx="896" cy="760.5" r="8" fill="#8299c8" stroke="#587182" stroke-width=".55"><title>ID 8 · -1.519 m/s</title></circle>
+<circle cx="896" cy="785.5" r="8" fill="#99acd0" stroke="#587182" stroke-width=".55"><title>ID 9 · -1.190 m/s</title></circle>
+<circle cx="896" cy="810.5" r="8" fill="#9eafd1" stroke="#587182" stroke-width=".55"><title>ID 10 · -1.121 m/s</title></circle>
+<circle cx="896" cy="835.5" r="8" fill="#aebcd6" stroke="#587182" stroke-width=".55"><title>ID 11 · -0.893 m/s</title></circle>
+<circle cx="896" cy="860.5" r="8" fill="#d4dbe3" stroke="#587182" stroke-width=".55"><title>ID 12 · -0.362 m/s</title></circle>
+<circle cx="896" cy="885.5" r="8" fill="#c5cfde" stroke="#587182" stroke-width=".55"><title>ID 13 · -0.571 m/s</title></circle>
+<circle cx="896" cy="910.5" r="8" fill="#bbc6da" stroke="#587182" stroke-width=".55"><title>ID 14 · -0.720 m/s</title></circle>
+<circle cx="921" cy="685.5" r="8" fill="#bcc7db" stroke="#587182" stroke-width=".55"><title>ID 15 · -0.703 m/s</title></circle>
+<circle cx="921" cy="710.5" r="8" fill="#cfd6e1" stroke="#587182" stroke-width=".55"><title>ID 16 · -0.438 m/s</title></circle>
+<circle cx="921" cy="735.5" r="8" fill="#ece9e3" stroke="#587182" stroke-width=".55"><title>ID 17 · 0.103 m/s</title></circle>
+<circle cx="921" cy="760.5" r="8" fill="#e8dfd7" stroke="#587182" stroke-width=".55"><title>ID 18 · 0.269 m/s</title></circle>
+<circle cx="921" cy="785.5" r="8" fill="#ece9e4" stroke="#587182" stroke-width=".55"><title>ID 19 · 0.091 m/s</title></circle>
+<circle cx="921" cy="810.5" r="8" fill="#eeeeea" stroke="#587182" stroke-width=".55"><title>ID 20 · 0.011 m/s</title></circle>
+<circle cx="921" cy="835.5" r="8" fill="#c9d1df" stroke="#587182" stroke-width=".55"><title>ID 21 · -0.523 m/s</title></circle>
+<circle cx="921" cy="860.5" r="8" fill="#ccd4e0" stroke="#587182" stroke-width=".55"><title>ID 22 · -0.483 m/s</title></circle>
+<circle cx="921" cy="885.5" r="8" fill="#d0d7e1" stroke="#587182" stroke-width=".55"><title>ID 23 · -0.426 m/s</title></circle>
+<circle cx="921" cy="910.5" r="8" fill="#ccd4e0" stroke="#587182" stroke-width=".55"><title>ID 24 · -0.478 m/s</title></circle>
+<circle cx="946" cy="735.5" r="8" fill="#dbe0e5" stroke="#587182" stroke-width=".55"><title>ID 25 · -0.272 m/s</title></circle>
+<circle cx="946" cy="860.5" r="8" fill="#b0bed7" stroke="#587182" stroke-width=".55"><title>ID 30 · -0.863 m/s</title></circle>
+<circle cx="971" cy="735.5" r="8" fill="#b9c5da" stroke="#587182" stroke-width=".55"><title>ID 31 · -0.737 m/s</title></circle>
+<circle cx="971" cy="860.5" r="8" fill="#ccd4e0" stroke="#587182" stroke-width=".55"><title>ID 34 · -0.474 m/s</title></circle>
+<circle cx="996" cy="735.5" r="8" fill="#b6c3d9" stroke="#587182" stroke-width=".55"><title>ID 35 · -0.782 m/s</title></circle>
+<circle cx="996" cy="860.5" r="8" fill="#e0e4e7" stroke="#587182" stroke-width=".55"><title>ID 38 · -0.193 m/s</title></circle>
+<circle cx="1021" cy="735.5" r="8" fill="#8ea3cc" stroke="#587182" stroke-width=".55"><title>ID 39 · -1.344 m/s</title></circle>
+<circle cx="1021" cy="860.5" r="8" fill="#ebedea" stroke="#587182" stroke-width=".55"><title>ID 44 · -0.042 m/s</title></circle>
+<circle cx="1046" cy="685.5" r="8" fill="#b3c0d8" stroke="#587182" stroke-width=".55"><title>ID 45 · -0.822 m/s</title></circle>
+<circle cx="1046" cy="710.5" r="8" fill="#99abcf" stroke="#587182" stroke-width=".55"><title>ID 46 · -1.197 m/s</title></circle>
+<circle cx="1046" cy="735.5" r="8" fill="#335aaf" stroke="#587182" stroke-width=".55"><title>ID 47 · -2.622 m/s</title></circle>
+<circle cx="1046" cy="760.5" r="8" fill="#6481bf" stroke="#587182" stroke-width=".55"><title>ID 48 · -1.935 m/s</title></circle>
+<circle cx="1046" cy="785.5" r="8" fill="#e4d1c6" stroke="#587182" stroke-width=".55"><title>ID 49 · 0.502 m/s</title></circle>
+<circle cx="1046" cy="810.5" r="8" fill="#e2cbc0" stroke="#587182" stroke-width=".55"><title>ID 50 · 0.586 m/s</title></circle>
+<circle cx="1046" cy="835.5" r="8" fill="#e4d3c9" stroke="#587182" stroke-width=".55"><title>ID 51 · 0.464 m/s</title></circle>
+<circle cx="1046" cy="860.5" r="8" fill="#c5cede" stroke="#587182" stroke-width=".55"><title>ID 52 · -0.578 m/s</title></circle>
+<circle cx="1046" cy="885.5" r="8" fill="#7a93c6" stroke="#587182" stroke-width=".55"><title>ID 53 · -1.622 m/s</title></circle>
+<circle cx="1046" cy="910.5" r="8" fill="#5e7cbd" stroke="#587182" stroke-width=".55"><title>ID 54 · -2.021 m/s</title></circle>
+<circle cx="1071" cy="685.5" r="8" fill="#758fc4" stroke="#587182" stroke-width=".55"><title>ID 55 · -1.690 m/s</title></circle>
+<circle cx="1071" cy="710.5" r="8" fill="#a2b2d2" stroke="#587182" stroke-width=".55"><title>ID 56 · -1.068 m/s</title></circle>
+<circle cx="1071" cy="735.5" r="8" fill="#325aae" stroke="#587182" stroke-width=".55"><title>ID 57 · -2.632 m/s</title></circle>
+<circle cx="1071" cy="760.5" r="8" fill="#bac6da" stroke="#587182" stroke-width=".55"><title>ID 58 · -0.732 m/s</title></circle>
+<circle cx="1071" cy="785.5" r="8" fill="#bdc8db" stroke="#587182" stroke-width=".55"><title>ID 59 · -0.693 m/s</title></circle>
+<circle cx="1071" cy="810.5" r="8" fill="#ced6e1" stroke="#587182" stroke-width=".55"><title>ID 60 · -0.447 m/s</title></circle>
+<circle cx="1071" cy="835.5" r="8" fill="#ebe5df" stroke="#587182" stroke-width=".55"><title>ID 61 · 0.165 m/s</title></circle>
+<circle cx="1071" cy="860.5" r="8" fill="#345baf" stroke="#587182" stroke-width=".55"><title>ID 62 · -2.605 m/s</title></circle>
+<circle cx="1071" cy="885.5" r="8" fill="#9eb0d1" stroke="#587182" stroke-width=".55"><title>ID 63 · -1.120 m/s</title></circle>
+<circle cx="1071" cy="910.5" r="8" fill="#a6b6d4" stroke="#587182" stroke-width=".55"><title>ID 64 · -1.004 m/s</title></circle>
+<circle cx="1096" cy="685.5" r="8" fill="#b2bfd8" stroke="#587182" stroke-width=".55"><title>ID 65 · -0.842 m/s</title></circle>
+<circle cx="1096" cy="710.5" r="8" fill="#8ea3cc" stroke="#587182" stroke-width=".55"><title>ID 66 · -1.347 m/s</title></circle>
+<circle cx="1096" cy="735.5" r="8" fill="#97aacf" stroke="#587182" stroke-width=".55"><title>ID 67 · -1.215 m/s</title></circle>
+<circle cx="1096" cy="760.5" r="8" fill="#b6c3d9" stroke="#587182" stroke-width=".55"><title>ID 68 · -0.785 m/s</title></circle>
+<circle cx="1096" cy="785.5" r="8" fill="#b0bed7" stroke="#587182" stroke-width=".55"><title>ID 69 · -0.865 m/s</title></circle>
+<circle cx="1096" cy="810.5" r="8" fill="#95a8ce" stroke="#587182" stroke-width=".55"><title>ID 70 · -1.250 m/s</title></circle>
+<circle cx="1096" cy="835.5" r="8" fill="#395fb0" stroke="#587182" stroke-width=".55"><title>ID 71 · -2.544 m/s</title></circle>
+<circle cx="1096" cy="860.5" r="8" fill="#6c88c1" stroke="#587182" stroke-width=".55"><title>ID 72 · -1.823 m/s</title></circle>
+<circle cx="1096" cy="885.5" r="8" fill="#7e96c7" stroke="#587182" stroke-width=".55"><title>ID 73 · -1.568 m/s</title></circle>
+<circle cx="1096" cy="910.5" r="8" fill="#748ec4" stroke="#587182" stroke-width=".55"><title>ID 74 · -1.704 m/s</title></circle>
+<circle cx="1121" cy="735.5" r="8" fill="#4e70b7" stroke="#587182" stroke-width=".55"><title>ID 75 · -2.244 m/s</title></circle>
+<circle cx="1121" cy="860.5" r="8" fill="#e8eae9" stroke="#587182" stroke-width=".55"><title>ID 76 · -0.083 m/s</title></circle>
+<circle cx="1146" cy="735.5" r="8" fill="#8aa0cb" stroke="#587182" stroke-width=".55"><title>ID 77 · -1.402 m/s</title></circle>
+<circle cx="1146" cy="860.5" r="8" fill="#5575ba" stroke="#587182" stroke-width=".55"><title>ID 78 · -2.149 m/s</title></circle>
+<text x="25.00" y="953.00" fill="#122d44" font-size="15" font-weight="400" text-anchor="start">The dark square marks the tower. Blue means the model gave a lower speed than the thermistor, orange a higher speed.</text>
+<text x="25.00" y="979.00" fill="#465f71" font-size="14" font-weight="400" text-anchor="start">Arrows show flow direction. An asterisk marks a failed district or empty control check. Each panel spans 350 × 250 mm.</text>
+<text x="25.00" y="1008.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="start">UrbanFlowBench   /   AIJ Case D · Tominaga, Kikumoto and Okaze · CC BY 4.0</text>
+</svg>

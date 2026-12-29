@@ -43,7 +43,8 @@ def read_probes(file, pts):
     return result
 
 
-def numerical(info, probes):
+def numerical(info, probes, spec=SPEC):
+    ref = spec["reference_m_s"]
     residuals = info["residual_max"]
     if set(residuals) != set(RES) or any(
         not math.isfinite(v) or v < 0 for v in residuals.values()
@@ -61,14 +62,14 @@ def numerical(info, probes):
     metrics = {
         "residual": max(residuals.values()),
         "flux_error": max(flux),
-        "velocity_change": max(math.dist(a[:3], b[:3]) for a, b in samples) / REF,
-        "k_change": max(abs(a[3] - b[3]) for a, b in samples) / REF**2,
+        "velocity_change": max(math.dist(a[:3], b[:3]) for a, b in samples) / ref,
+        "k_change": max(abs(a[3] - b[3]) for a, b in samples) / ref**2,
     }
     limits = {
-        "residual": SPEC["max_residual"],
-        "flux_error": SPEC["max_flux_error"],
-        "velocity_change": SPEC["max_probe_change"],
-        "k_change": SPEC["max_probe_change"],
+        "residual": spec["max_residual"],
+        "flux_error": spec["max_flux_error"],
+        "velocity_change": spec["max_probe_change"],
+        "k_change": spec["max_probe_change"],
     }
     failed = [key for key, v in metrics.items() if v > limits[key]]
     if not positive:
@@ -85,14 +86,14 @@ def interval(state):
     return m, math.sqrt(m * m + 2 * state[3])
 
 
-def score(samples):
+def score(samples, ref=REF):
     errors = [m - v for v, m, _ in samples]
     mae = mean(map(abs, errors))
     return {
         "n": len(errors),
         "bias": mean(errors),
         "mae": mae,
-        "mae_over_reference": mae / REF,
+        "mae_over_reference": mae / ref,
         "rmse": math.sqrt(mean(e * e for e in errors)),
         "below": sum(v < m for v, m, _ in samples),
         "above": sum(v > upper for v, _, upper in samples),

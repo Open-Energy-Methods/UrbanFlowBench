@@ -1,0 +1,17 @@
+{
+  "district_0": {
+    "points": 78,
+    "max_velocity_difference_m_s": 4.094853730786443e-06,
+    "max_k_difference_m2_s2": 2.403239999893003e-06
+  },
+  "district_22.5": {
+    "points": 78,
+    "max_velocity_difference_m_s": 4.392912449786094e-06,
+    "max_k_difference_m2_s2": 2.1553400000318135e-06
+  },
+  "district_45": {
+    "points": 78,
+    "max_velocity_difference_m_s": 3.7284460509513143e-06,
+    "max_k_difference_m2_s2": 2.808296666767518e-06
+  }
+}
