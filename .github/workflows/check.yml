@@ -62,3 +62,8 @@ jobs:
           python development_report.py
           python development_plot.py
           git diff --exit-code -- results/development/
+      - name: Recompute neutral log-law, wall and source comparisons
+        run: |
+          python neutral_report.py
+          python neutral_plot.py
+          git diff --exit-code -- results/neutral/

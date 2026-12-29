@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.3.6
+# UrbanFlowBench master plan v0.3.7
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -14,6 +14,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.4 | Test the parallel-flow assumptions and reconstruct k and ε transport from archived cells and faces. | [Audit complete](RESULTS_034.md). Horizontal transport persists across all six cases. |
 | v0.3.5 | Match the three incident-profile stations and separate spatial development from averaging effects. | [Comparison complete](RESULTS_035.md). Averaging leaves the turbulence deficit unresolved. |
 | v0.3.6 | Cross three inlet distances with two upper boundaries and compare profiles at equal distance from the inlet. | [Six solves complete](RESULTS_036.md). None passed all checks. |
+| v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
 | v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
 | v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
@@ -36,6 +37,8 @@ The [incident stress study](RESULTS_033.md) found that changing dissipation and 
 The [transport audit](RESULTS_034.md) rules out exact parallel preservation of the observed stress under the assumed boundaries. The [three-station study](RESULTS_035.md) shows that the simulated mean can closely match the centre while the flow develops substantially. Keep the existing gates. Seek separate experimental profiles and the turbulence averaging procedure before assessing measured spatial development.
 
 The [distance and ceiling study](RESULTS_036.md) showed that matching the distance from the inlet nearly eliminated the difference between the simulated profiles for the same top condition. Moving the inlet traded errors at different heights. Close this matrix and keep transfer on hold.
+
+The [neutral-layer comparison](RESULTS_037.md) found that a strictly constant k profile cannot meet the measured range under the existing threshold. Retain the analytical control and the failed screens. Further work needs a defensible height-varying profile and separate evidence on upstream development.
 
 ## Before the first production simulation
 

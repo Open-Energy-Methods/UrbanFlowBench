@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="600" viewBox="0 0 1170 600" role="img">
+<title>Centre-plane turbulent kinetic energy against the tunnel data and maximum errors for all seven neutral-layer tests</title>
+<rect width="1170" height="600" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="42" text-anchor="start" font-size="26" font-weight="700" fill="#132e43">Can a steady log layer reproduce the tunnel turbulence?</text>
+<text x="32" y="74" text-anchor="start" font-size="16" font-weight="400" fill="#52657a">Case A   /   Empty domain   /   1,600 iterations   /   Unchanged acceptance limits</text>
+<line x1="32" y1="93" x2="1138" y2="93" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="126" text-anchor="start" font-size="20" font-weight="700" fill="#132e43">Turbulent kinetic energy at x = 0</text>
+<text x="32" y="154" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Height (mm)</text>
+<text x="73" y="459.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">0</text>
+<line x1="84" y1="454.0" x2="474" y2="454.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.1</text>
+<text x="73" y="413.5" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">50</text>
+<line x1="84" y1="408.5" x2="474" y2="408.5" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="149.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.2</text>
+<text x="73" y="368.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">100</text>
+<line x1="84" y1="363.0" x2="474" y2="363.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="214.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.3</text>
+<text x="73" y="322.5" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">150</text>
+<line x1="84" y1="317.5" x2="474" y2="317.5" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="279.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.4</text>
+<text x="73" y="277.0" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">200</text>
+<line x1="84" y1="272.0" x2="474" y2="272.0" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="344.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.5</text>
+<text x="73" y="231.5" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">250</text>
+<line x1="84" y1="226.5" x2="474" y2="226.5" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="409.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.6</text>
+<text x="73" y="185.99999999999994" text-anchor="end" font-size="14" font-weight="400" fill="#52657a">300</text>
+<line x1="84" y1="180.99999999999994" x2="474" y2="180.99999999999994" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="474.0" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">0.7</text>
+<text x="279" y="500" text-anchor="middle" font-size="15" font-weight="400" fill="#52657a">k (m²/s²)</text>
+<polyline points="150.957,444.900 150.735,435.800 151.617,417.600 152.514,399.400 153.139,381.200 153.508,363.000 153.708,344.800 153.812,326.600 153.865,308.400 153.874,303.850 153.881,299.300 153.892,290.200 153.900,281.100 153.911,262.900 153.917,244.700 153.920,226.500 153.925,181.000" fill="none" stroke="#132e43" stroke-width="2.5" stroke-dasharray="none"/>
+<line x1="32" y1="530" x2="55" y2="530" stroke="#132e43" stroke-width="3" stroke-dasharray="none"/>
+<text x="62" y="535" text-anchor="start" font-size="14" font-weight="700" fill="#132e43">logMatched</text>
+<polyline points="197.155,444.900 207.026,435.800 230.389,417.600 254.085,399.400 276.737,381.200 297.432,363.000 315.580,344.800 330.820,326.600 343.035,308.400 345.645,303.850 348.049,299.300 352.327,290.200 355.809,281.100 360.650,262.900 362.696,244.700 362.037,226.500 349.427,181.000" fill="none" stroke="#00756c" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="179" y1="530" x2="202" y2="530" stroke="#00756c" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="209" y="535" text-anchor="start" font-size="14" font-weight="700" fill="#00756c">stressMatched</text>
+<polyline points="279.000,444.900 303.050,435.800 338.800,417.600 368.700,399.400 392.100,381.200 399.250,363.000 426.550,344.800 431.750,326.600 442.800,308.400 436.950,303.850 446.050,299.300 441.500,290.200 447.350,281.100 448.650,262.900 442.150,244.700 425.900,226.500 404.450,181.000" fill="none" stroke="#ad401a" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="279.0" cy="444.9" r="3.5" fill="#ad401a"/>
+<circle cx="303.04999999999995" cy="435.8" r="3.5" fill="#ad401a"/>
+<circle cx="338.8" cy="417.6" r="3.5" fill="#ad401a"/>
+<circle cx="368.70000000000005" cy="399.4" r="3.5" fill="#ad401a"/>
+<circle cx="392.09999999999997" cy="381.2" r="3.5" fill="#ad401a"/>
+<circle cx="399.25" cy="363.0" r="3.5" fill="#ad401a"/>
+<circle cx="426.55" cy="344.8" r="3.5" fill="#ad401a"/>
+<circle cx="431.75" cy="326.6" r="3.5" fill="#ad401a"/>
+<circle cx="442.8" cy="308.4" r="3.5" fill="#ad401a"/>
+<circle cx="436.95000000000005" cy="303.85" r="3.5" fill="#ad401a"/>
+<circle cx="446.05" cy="299.29999999999995" r="3.5" fill="#ad401a"/>
+<circle cx="441.50000000000006" cy="290.20000000000005" r="3.5" fill="#ad401a"/>
+<circle cx="447.35" cy="281.1" r="3.5" fill="#ad401a"/>
+<circle cx="448.65000000000003" cy="262.9" r="3.5" fill="#ad401a"/>
+<circle cx="442.15000000000003" cy="244.7" r="3.5" fill="#ad401a"/>
+<circle cx="425.90000000000003" cy="226.5" r="3.5" fill="#ad401a"/>
+<circle cx="404.45" cy="181.0" r="3.5" fill="#ad401a"/>
+<line x1="357" y1="530" x2="380" y2="530" stroke="#ad401a" stroke-width="3" stroke-dasharray="none"/>
+<text x="387" y="535" text-anchor="start" font-size="14" font-weight="700" fill="#ad401a">Tunnel</text>
+<line x1="506" y1="115" x2="506" y2="542" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="533" y="126" text-anchor="start" font-size="20" font-weight="700" fill="#132e43">Maximum absolute error (%)</text>
+<text x="533" y="153" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Drift uses the inlet target. Tunnel errors use the measured profile.</text>
+<text x="533" y="193" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Case</text>
+<text x="533" y="258" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">logBase</text>
+<text x="533" y="294" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">logTop</text>
+<text x="665" y="294" text-anchor="start" font-size="16" font-weight="700" fill="#ad401a">*</text>
+<text x="533" y="330" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">logSource</text>
+<text x="665" y="330" text-anchor="start" font-size="16" font-weight="700" fill="#ad401a">*</text>
+<text x="533" y="366" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">logMatched</text>
+<text x="665" y="366" text-anchor="start" font-size="16" font-weight="700" fill="#ad401a">*</text>
+<text x="533" y="414" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">stressBase</text>
+<text x="533" y="450" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">stressSource</text>
+<text x="533" y="486" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">stressMatched</text>
+<line x1="533" y1="386" x2="1138" y2="386" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="721" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#132e43">U drift</text>
+<text x="721" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">≤ 5%</text>
+<text x="721" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">1.67</text>
+<text x="721" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">0.74</text>
+<text x="721" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">0.58</text>
+<text x="721" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">0.69</text>
+<text x="721" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">9.23</text>
+<text x="721" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">9.06</text>
+<text x="721" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">8.73</text>
+<text x="813" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#132e43">k drift</text>
+<text x="813" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">≤ 10%</text>
+<text x="813" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">1.17</text>
+<text x="813" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">1.20</text>
+<text x="813" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">4.29</text>
+<text x="813" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">2.43</text>
+<text x="813" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">34.71</text>
+<text x="813" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">37.21</text>
+<text x="813" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">36.63</text>
+<text x="905" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#132e43">ε drift</text>
+<text x="905" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">≤ 15%</text>
+<text x="905" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">8.25</text>
+<text x="905" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">6.33</text>
+<text x="905" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">4.27</text>
+<text x="905" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">6.16</text>
+<text x="905" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">77.36</text>
+<text x="905" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">77.77</text>
+<text x="905" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">76.92</text>
+<text x="997" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#132e43">U tunnel</text>
+<text x="997" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">≤ 10%</text>
+<text x="997" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">10.45</text>
+<text x="997" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">10.57</text>
+<text x="997" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">10.57</text>
+<text x="997" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">10.56</text>
+<text x="997" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">5.76</text>
+<text x="997" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">6.02</text>
+<text x="997" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#00756c">7.00</text>
+<text x="1089" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#132e43">k tunnel</text>
+<text x="1089" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#52657a">≤ 20%</text>
+<text x="1089" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">68.55</text>
+<text x="1089" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">68.55</text>
+<text x="1089" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">68.60</text>
+<text x="1089" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">68.60</text>
+<text x="1089" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">32.86</text>
+<text x="1089" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">35.21</text>
+<text x="1089" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#ad401a">33.90</text>
+<line x1="533" y1="227" x2="1138" y2="227" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="533" y="535" text-anchor="start" font-size="15" font-weight="700" fill="#00756c">Within limit</text>
+<text x="675" y="535" text-anchor="start" font-size="15" font-weight="700" fill="#ad401a">Above limit</text>
+<text x="820" y="535" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">* Residual check failed</text>
+<line x1="32" y1="553" x2="1138" y2="553" stroke="#dce4ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="582" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Matched cases use the adjusted ε equation and wall treatment. Only the log-law series imposes shear at the top after its baseline.</text>
+</g>
+</svg>

@@ -2,11 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.6 · Moving the inlet changed where the flow was sampled. None of six cases preserved the approach profile.** With a symmetry top, increasing the inlet distance from 0.52 to 1.16 m reduced the turbulent kinetic energy deficit at 20 mm from 36.39% to 31.70%. At roof height the deficit grew from 16.81% to 26.76%. Comparing the flows after the same distance from each inlet nearly eliminated the differences between simulations.
+**v0.3.7 · The wall correction worked locally. None of seven runs reproduced the approach flow within all limits.** For the measured inlet, the maximum turbulent kinetic energy error rose from 32.86% to 33.90% after both corrections. The tunnel measurements also rule out any strictly constant k profile at the 20% limit. Even the best constant would miss by 24.60% at the extremes.
 
-[Upstream distance and ceiling tests](docs/RESULTS_036.md) · [Frozen protocol](docs/PROTOCOL_036.md) · [Reproduce the six runs](docs/REPRODUCE_036.md) · [Study plan](docs/PLAN.md)
+[Neutral-layer results](docs/RESULTS_037.md) · [Frozen protocol](docs/PROTOCOL_037.md) · [Reproduce the controls and runs](docs/REPRODUCE_037.md) · [Study plan](docs/PLAN.md)
 
-![Profile checks and the effect of matching the distance travelled from each inlet](results/development/comparison.svg)
+![Predicted kinetic energy against the tunnel data and the seven numerical comparisons](results/neutral/comparison.svg)
+
+The [inlet distance and ceiling tests](docs/RESULTS_036.md) showed that much of the difference between simulated profiles disappeared when compared at the same distance from the inlet.
 
 The [inlet study](docs/RESULTS_033.md) found persistent turbulence errors. The [transport audit](docs/RESULTS_034.md) showed why the approach flow changes downstream. The [three-station comparison](docs/RESULTS_035.md) showed how averaging can hide that development.
 
@@ -51,6 +53,8 @@ python stations_report.py
 python stations_plot.py
 python development_report.py
 python development_plot.py
+python neutral_report.py
+python neutral_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.
