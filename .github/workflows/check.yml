@@ -57,3 +57,8 @@ jobs:
           python stations_report.py
           python stations_plot.py
           git diff --exit-code -- results/stations/
+      - name: Recompute inlet distance and ceiling sensitivity
+        run: |
+          python development_report.py
+          python development_plot.py
+          git diff --exit-code -- results/development/

@@ -2,13 +2,13 @@
 
 Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.5 · Does sampling at three stations explain the turbulence deficit?** At 20 mm above the floor, simulated turbulent kinetic energy in the main case was 32.86% below the tunnel reference at the centre and 33.65% below it using the three-station average. At roof height the average differed from the centre by only 0.98%, even though the end-to-end change reached 12.90% of the centre value.
+**v0.3.6 · Moving the inlet changed where the flow was sampled. None of six cases preserved the approach profile.** With a symmetry top, increasing the inlet distance from 0.52 to 1.16 m reduced the turbulent kinetic energy deficit at 20 mm from 36.39% to 31.70%. At roof height the deficit grew from 16.81% to 26.76%. Comparing the flows after the same distance from each inlet nearly eliminated the differences between simulations.
 
-[Three-station results](docs/RESULTS_035.md) · [Frozen scope](docs/PROTOCOL_035.md) · [Reproduce the analysis](docs/REPRODUCE_035.md) · [Study plan](docs/PLAN.md)
+[Upstream distance and ceiling tests](docs/RESULTS_036.md) · [Frozen protocol](docs/PROTOCOL_036.md) · [Reproduce the six runs](docs/REPRODUCE_036.md) · [Study plan](docs/PLAN.md)
 
-![Three simulated station values compared with the tunnel average at two heights](results/stations/comparison.svg)
+![Profile checks and the effect of matching the distance travelled from each inlet](results/development/comparison.svg)
 
-This analysis reuses [six empty-domain solutions](docs/RESULTS_033.md). None preserved the prescribed profiles within the agreed limits. The [transport audit](docs/RESULTS_034.md) explains why spatial development matters. Only the tunnel average is available, so measured station-to-station changes remain unknown.
+The [inlet study](docs/RESULTS_033.md) found persistent turbulence errors. The [transport audit](docs/RESULTS_034.md) showed why the approach flow changes downstream. The [three-station comparison](docs/RESULTS_035.md) showed how averaging can hide that development.
 
 The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. Model selection and independent evaluation on C and D remain on hold.
 
@@ -49,6 +49,8 @@ python balance_report.py
 python balance_plot.py
 python stations_report.py
 python stations_plot.py
+python development_report.py
+python development_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

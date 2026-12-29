@@ -84,12 +84,12 @@ def setup(case, name):
     write_case(case, name, NX, NY, BANDS, rough, [inlet(name, z) for z in Z])
 
 
-def write_case(case, name, nx, ny, bands, rough, values):
+def write_case(case, name, nx, ny, bands, rough, values, *, inlet_x=None):
     nz = sum(row[1] for row in bands)
     if len(values) != nz:
         raise ValueError("Inlet size mismatch")
     grading = "(" + " ".join(f"({a} {b} {c})" for a, b, c in bands) + ")"
-    generate(case, steps=SPEC["iterations"], volume=(nx, ny, nz, grading))
+    generate(case, steps=SPEC["iterations"], volume=(nx, ny, nz, grading), inlet_x=inlet_x)
     p = case / "system/controlDict"
     p.write_text(
         re.sub(

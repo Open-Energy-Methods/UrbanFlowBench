@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img">
+<title>Five approach flow checks across three inlet distances and two ceiling conditions, with an equal distance comparison for k</title>
+<rect width="1160" height="700" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="42" text-anchor="start" font-size="27" font-weight="700" fill="#132e43">Does moving the inlet preserve the approach flow?</text>
+<text x="32" y="72" text-anchor="start" font-size="16" font-weight="400" fill="#52657a">Case A   /   Empty domain   /   Maximum absolute departures (%)   /   Each bar uses the scale of its column</text>
+<line x1="32" y1="94" x2="1128" y2="94" stroke="#dce4ec" stroke-width="1"/>
+<text x="32" y="133" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Ceiling</text>
+<text x="162" y="133" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Inlet</text>
+<text x="32" y="177" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Symmetry</text>
+<text x="162" y="177" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">0.52 m</text>
+<text x="32" y="214" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Symmetry</text>
+<text x="162" y="214" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">0.84 m</text>
+<text x="32" y="251" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Symmetry</text>
+<text x="162" y="251" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">1.16 m</text>
+<text x="32" y="288" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Smooth wall</text>
+<text x="162" y="288" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">0.52 m</text>
+<text x="32" y="325" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Smooth wall</text>
+<text x="162" y="325" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">0.84 m</text>
+<text x="32" y="362" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Smooth wall</text>
+<text x="162" y="362" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">1.16 m</text>
+<line x1="32" y1="265" x2="1128" y2="265" stroke="#dce4ec" stroke-width="1"/>
+<text x="258" y="122" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Drift in U</text>
+<text x="258" y="143" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">Limit 5%</text>
+<line x1="258" y1="172" x2="324.53347545625286" y2="172" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="177" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">8.32</text>
+<line x1="258" y1="209" x2="331.85974151089664" y2="209" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">9.23</text>
+<line x1="258" y1="246" x2="338.7685484926672" y2="246" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">10.10</text>
+<line x1="258" y1="283" x2="332.1016410952423" y2="283" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="288" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">9.26</text>
+<line x1="258" y1="320" x2="340.8006570340134" y2="320" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="325" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">10.35</text>
+<line x1="258" y1="357" x2="349.0" y2="357" stroke="#ad401a" stroke-width="11"/>
+<text x="411" y="362" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">11.38</text>
+<line x1="297.99462547300936" y1="158" x2="297.99462547300936" y2="370" stroke="#132e43" stroke-width="2"/>
+<text x="435" y="122" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Drift in k</text>
+<text x="435" y="143" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">Limit 10%</text>
+<line x1="435" y1="172" x2="526.0" y2="172" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="177" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">36.67</text>
+<line x1="435" y1="209" x2="521.1332340350109" y2="209" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">34.71</text>
+<line x1="435" y1="246" x2="523.1463497222724" y2="246" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">35.52</text>
+<line x1="435" y1="283" x2="525.9768197013093" y2="283" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="288" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">36.66</text>
+<line x1="435" y1="320" x2="520.9549040722025" y2="320" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="325" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">34.64</text>
+<line x1="435" y1="357" x2="522.9854466366417" y2="357" stroke="#ad401a" stroke-width="11"/>
+<text x="588" y="362" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">35.45</text>
+<line x1="459.816501940066" y1="158" x2="459.816501940066" y2="370" stroke="#132e43" stroke-width="2"/>
+<text x="612" y="122" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Drift in ε</text>
+<text x="612" y="143" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">Limit 15%</text>
+<line x1="612" y1="172" x2="703.0" y2="172" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="177" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">78.40</text>
+<line x1="612" y1="209" x2="701.7934777944581" y2="209" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">77.36</text>
+<line x1="612" y1="246" x2="700.9992382607298" y2="246" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">76.67</text>
+<line x1="612" y1="283" x2="702.9850300090127" y2="283" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="288" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">78.39</text>
+<line x1="612" y1="320" x2="701.7188478354257" y2="320" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="325" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">77.29</text>
+<line x1="612" y1="357" x2="700.8362479118604" y2="357" stroke="#ad401a" stroke-width="11"/>
+<text x="765" y="362" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">76.53</text>
+<line x1="629.4110381702791" y1="158" x2="629.4110381702791" y2="370" stroke="#132e43" stroke-width="2"/>
+<text x="789" y="122" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Tunnel error in U</text>
+<text x="789" y="143" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">Limit 10%</text>
+<line x1="789" y1="172" x2="848.6503885924362" y2="172" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="177" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">6.55</text>
+<line x1="789" y1="209" x2="841.4575304575299" y2="209" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">5.76</text>
+<line x1="789" y1="246" x2="836.223558382588" y2="246" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">5.19</text>
+<line x1="789" y1="283" x2="847.4777639535605" y2="283" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="288" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">6.43</text>
+<line x1="789" y1="320" x2="838.9010673939692" y2="320" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="325" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">5.48</text>
+<line x1="789" y1="357" x2="839.6055807727853" y2="357" stroke="#00756c" stroke-width="11"/>
+<text x="942" y="362" text-anchor="end" font-size="15" font-weight="700" fill="#00756c">5.56</text>
+<line x1="880.0" y1="158" x2="880.0" y2="370" stroke="#132e43" stroke-width="2"/>
+<text x="966" y="122" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">Tunnel error in k</text>
+<text x="966" y="143" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">Limit 20%</text>
+<line x1="966" y1="172" x2="1057.0" y2="172" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="177" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">36.39</text>
+<line x1="966" y1="209" x2="1048.1731164975859" y2="209" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">32.86</text>
+<line x1="966" y1="246" x2="1046.7095553526249" y2="246" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">32.28</text>
+<line x1="966" y1="283" x2="1056.9734629881596" y2="283" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="288" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">36.38</text>
+<line x1="966" y1="320" x2="1048.0899136252497" y2="320" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="325" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">32.83</text>
+<line x1="966" y1="357" x2="1046.584589310421" y2="357" stroke="#ad401a" stroke-width="11"/>
+<text x="1119" y="362" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">32.23</text>
+<line x1="1016.0135391715777" y1="158" x2="1016.0135391715777" y2="370" stroke="#132e43" stroke-width="2"/>
+<line x1="32" y1="399" x2="58" y2="399" stroke="#00756c" stroke-width="11"/>
+<text x="68" y="404" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Within limit</text>
+<line x1="205" y1="399" x2="231" y2="399" stroke="#ad401a" stroke-width="11"/>
+<text x="241" y="404" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Above limit</text>
+<line x1="392" y1="389" x2="392" y2="409" stroke="#132e43" stroke-width="2"/>
+<text x="404" y="404" text-anchor="start" font-size="15" font-weight="400" fill="#52657a">Limit for each column</text>
+<text x="1128" y="404" text-anchor="end" font-size="15" font-weight="700" fill="#ad401a">All smooth-wall runs failed the Uy residual check.</text>
+<line x1="32" y1="427" x2="1128" y2="427" stroke="#dce4ec" stroke-width="1"/>
+<text x="32" y="461" text-anchor="start" font-size="21" font-weight="700" fill="#132e43">What changes when the flow travels the same distance?</text>
+<text x="32" y="490" text-anchor="start" font-size="16" font-weight="400" fill="#52657a">Largest difference in k from the 0.84 m reference with the same ceiling, across 17 heights</text>
+<text x="257" y="521" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">At the building location</text>
+<text x="32" y="553" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Symmetry   0.52 m</text>
+<line x1="257" y1="548" x2="572.0" y2="548" stroke="#132e43" stroke-width="10"/>
+<text x="662" y="553" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">8.27%</text>
+<text x="32" y="586" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Symmetry   1.16 m</text>
+<line x1="257" y1="581" x2="448.32041365142845" y2="581" stroke="#132e43" stroke-width="10"/>
+<text x="662" y="586" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">5.02%</text>
+<text x="32" y="619" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Smooth wall   0.52 m</text>
+<line x1="257" y1="614" x2="570.5127642884819" y2="614" stroke="#132e43" stroke-width="10"/>
+<text x="662" y="619" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">8.23%</text>
+<text x="32" y="652" text-anchor="start" font-size="15" font-weight="400" fill="#132e43">Smooth wall   1.16 m</text>
+<line x1="257" y1="647" x2="447.24973074053867" y2="647" stroke="#132e43" stroke-width="10"/>
+<text x="662" y="652" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">4.99%</text>
+<text x="709" y="521" text-anchor="start" font-size="15" font-weight="700" fill="#132e43">After 0.84 m of travel</text>
+<line x1="709" y1="548" x2="709.0009357602958" y2="548" stroke="#00756c" stroke-width="10"/>
+<text x="1114" y="553" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">0.000025%</text>
+<line x1="709" y1="581" x2="709.0004544694278" y2="581" stroke="#00756c" stroke-width="10"/>
+<text x="1114" y="586" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">0.000012%</text>
+<line x1="709" y1="614" x2="709.0037766417312" y2="614" stroke="#00756c" stroke-width="10"/>
+<text x="1114" y="619" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">0.000099%</text>
+<line x1="709" y1="647" x2="709.0020088504675" y2="647" stroke="#00756c" stroke-width="10"/>
+<text x="1114" y="652" text-anchor="end" font-size="15" font-weight="700" fill="#132e43">0.000053%</text>
+<text x="32" y="681" text-anchor="start" font-size="14" font-weight="400" fill="#52657a">The lower panels share a scale. Very small differences can be narrower than a pixel.</text>
+</g>
+</svg>

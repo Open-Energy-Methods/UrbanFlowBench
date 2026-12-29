@@ -61,7 +61,7 @@ def reference():
     return dict(r[:2] for r in af)[HEIGHT]
 
 
-def generate(case, steps=STEPS, refined=False, *, volume=None):
+def generate(case, steps=STEPS, refined=False, *, volume=None, inlet_x=None):
     nz = 245 if refined else NZ
     grading = "((0.020 9 1) (0.020 6 1.6) (0.920 230 1))" if refined else "1"
 
@@ -76,6 +76,8 @@ def generate(case, steps=STEPS, refined=False, *, volume=None):
 
     bounds = Block().bounds()
     a, b = bounds["x"]
+    if inlet_x is not None:
+        a = inlet_x
     h = bounds["z"][1]
     nx, ny, y0, y1, sides = NX, 1, 0, .01, "empty"
     if volume is not None:

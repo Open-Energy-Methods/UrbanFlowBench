@@ -22,10 +22,10 @@ MEASURED = [row for row in DATA if LOW <= row[0] <= HIGH]
 class Grid:
     """Sampling layout shared by the v0.2 reference and v0.2.1 grid checks."""
 
-    def __init__(self, nx, ny, z):
+    def __init__(self, nx, ny, z, *, inlet_x=-0.84, length=2.48):
         self.nx, self.ny, self.z = nx, ny, z
         self.n = nx * ny * len(z)
-        self.x = [round(-0.84 + 2.48 * (i + 0.5) / nx, 14) for i in range(nx)]
+        self.x = [round(inlet_x + length * (i + 0.5) / nx, 14) for i in range(nx)]
         left = max(j for j, x in enumerate(self.x) if x < 0)
         self.xs = (0, left, nx - 1)
         self.ys = (0, ny // 2, ny - 1)
