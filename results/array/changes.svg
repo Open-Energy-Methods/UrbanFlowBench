@@ -1,0 +1,1145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="860" viewBox="0 0 980 860" font-family="DejaVu Sans,sans-serif" fill="#162e46">
+<title>AIJ Case C · Effect of adding the centre building</title>
+<rect width="980" height="860" fill="white"/>
+<text x="22" y="34" text-anchor="start" font-size="24" font-weight="700">Effect of adding the centre building</text>
+<text x="22" y="58" text-anchor="start" font-size="14" font-weight="400">Change from the open centre at the same probe and wind direction</text>
+<rect x="713" y="14" width="16" height="14" fill="#1251ac"/>
+<rect x="729" y="14" width="16" height="14" fill="#356bb7"/>
+<rect x="745" y="14" width="16" height="14" fill="#5984c2"/>
+<rect x="761" y="14" width="16" height="14" fill="#7c9ece"/>
+<rect x="777" y="14" width="16" height="14" fill="#9fb8d9"/>
+<rect x="793" y="14" width="16" height="14" fill="#c3d1e4"/>
+<rect x="809" y="14" width="16" height="14" fill="#e6ebef"/>
+<rect x="825" y="14" width="16" height="14" fill="#dfccca"/>
+<rect x="841" y="14" width="16" height="14" fill="#d8aea5"/>
+<rect x="857" y="14" width="16" height="14" fill="#d09080"/>
+<rect x="873" y="14" width="16" height="14" fill="#c9715a"/>
+<rect x="889" y="14" width="16" height="14" fill="#c25235"/>
+<rect x="905" y="14" width="16" height="14" fill="#bb3410"/>
+<text x="713" y="45" text-anchor="middle" font-size="12" font-weight="400">-2.5</text>
+<text x="817" y="45" text-anchor="middle" font-size="12" font-weight="400">0</text>
+<text x="921" y="45" text-anchor="middle" font-size="12" font-weight="400">2.5 m/s</text>
+<text x="302" y="91" text-anchor="middle" font-size="17" font-weight="700">1D minus 0D</text>
+<text x="192.0" y="114" text-anchor="middle" font-size="14" font-weight="400">Tunnel · Vs</text>
+<text x="412.0" y="114" text-anchor="middle" font-size="14" font-weight="400">CFD · |U|</text>
+<text x="40" y="221" text-anchor="middle" font-size="16" font-weight="700">0°</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(40 245) rotate(0.0)" fill="none" stroke="#146767" stroke-width="2.5"/>
+<g transform="translate(192.0 231.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01M-20 0h.01M25 -30h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01M10 25h.01" stroke="#e1d7d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M-15 30h.01" stroke="#e3ddde" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#c8d5e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M15 30h.01" stroke="#e1e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-20 30h.01M20 0h.01M25 0h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M-30 25h.01M15 25h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#c7d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#e1d7d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M15 0h.01M20 -15h.01" stroke="#e4e4e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01M-15 15h.01" stroke="#c0cfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01" stroke="#cedae7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M15 -5h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-25 -30h.01M20 -20h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-25 0h.01" stroke="#e3dcdd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M-5 15h.01M30 -20h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01" stroke="#e2dada" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M25 10h.01" stroke="#c7d5e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M25 -15h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01M-25 30h.01" stroke="#e5e7eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01M-15 20h.01M-25 20h.01M20 -10h.01M20 30h.01M5 -15h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01M-5 -15h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01M25 15h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01" stroke="#becee2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#c6d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M20 -30h.01" stroke="#e5e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M-5 20h.01M20 25h.01M10 -15h.01M15 -25h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01M15 5h.01M20 20h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01M20 10h.01M25 5h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#e0d0ce" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#dfcdca" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01M-15 25h.01" stroke="#e2d9da" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01M-10 -25h.01" stroke="#e2d8d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01M5 -25h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M-10 -20h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M15 -10h.01M15 20h.01M20 15h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01M25 30h.01M0 -20h.01" stroke="#e5e6e9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01M-5 -20h.01M5 -20h.01M25 -25h.01" stroke="#e5e7ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01M25 25h.01M20 -25h.01M15 -30h.01" stroke="#e6eaed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#c2d1e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01M25 20h.01M25 -20h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#b1c5de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 20h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#d8e1ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#adc2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01M10 -25h.01" stroke="#e4e1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -20h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#dfccc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#e0d1d0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -25h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(412.0 231.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01M30 25h.01" stroke="#bccce2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#e3ddde" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#4777bd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-25 -5h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01" stroke="#cb7761" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#dcc2bd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#e4e4e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M-30 20h.01M15 -30h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01" stroke="#dfcbc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01" stroke="#6c92c8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M25 15h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01" stroke="#d19283" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M20 -30h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M20 15h.01" stroke="#dec9c6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01M5 -20h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M15 10h.01" stroke="#e1d5d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#87a6d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M5 20h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01" stroke="#d7a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M15 25h.01M25 -20h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01" stroke="#94afd5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01M20 20h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01" stroke="#dab6ae" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#7397cb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#5884c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01" stroke="#5a85c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#527fc0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#4878bd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01" stroke="#3a6eb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#5b86c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#7599cb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#bacbe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#adc2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#b2c6df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01" stroke="#c2d1e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01M20 -15h.01M30 -25h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01" stroke="#cb7a65" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#c25133" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#c04a2b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#be4322" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#bf4626" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01" stroke="#c66248" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01" stroke="#cd7f6b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01" stroke="#d29788" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#dfcfcd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01M20 0h.01M-5 -20h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#b3c6df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01" stroke="#e5e8ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#dab7af" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#e0d4d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#dfcecc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01" stroke="#d6e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01M15 30h.01" stroke="#e3dcdd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01M25 0h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01M20 10h.01" stroke="#e2dbdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01M10 -20h.01M25 -30h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01" stroke="#e0d3d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01" stroke="#c4d3e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#c8d5e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01" stroke="#d9e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01" stroke="#ddc5c1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#c7d5e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 20h.01" stroke="#b9cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01" stroke="#3369b7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -15h.01" stroke="#3b6fb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#5783c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#7398cb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#92aed5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#b5c8e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -15h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#aec2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -20h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -20h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -20h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -20h.01" stroke="#c8d5e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -25h.01" stroke="#ca7660" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#ce8573" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#d08d7d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -25h.01" stroke="#d7aaa0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -25h.01" stroke="#dec8c5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#e5e7ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -25h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -25h.01" stroke="#ced9e7" stroke-width="4.3" stroke-linecap="round"/>
+<text x="34" y="-31" text-anchor="middle" font-size="9" font-weight="700">*</text>
+</g>
+<text x="40" y="441" text-anchor="middle" font-size="16" font-weight="700">22.5°</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(40 465) rotate(22.5)" fill="none" stroke="#146767" stroke-width="2.5"/>
+<g transform="translate(192.0 451.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#dbbeb8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#d7a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#dbbbb5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#b1c4de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#c2d1e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-20 -15h.01M20 -25h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-25 -20h.01M-20 15h.01M20 -5h.01M15 -20h.01M30 -20h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M25 -20h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01M0 20h.01M20 5h.01M-5 -15h.01" stroke="#e5e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M-20 25h.01M20 20h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M10 -25h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01M15 0h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M20 15h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-30 -25h.01M30 -25h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-25 0h.01M-25 -5h.01M-25 -25h.01M25 10h.01M25 15h.01M20 -20h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M20 -15h.01" stroke="#e2dada" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01M0 -25h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01M-25 15h.01M30 -15h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M25 -25h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01M25 -15h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01M-20 20h.01" stroke="#c7d5e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M-25 25h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#d08d7c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01M25 0h.01M0 -20h.01" stroke="#dec8c4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01M-15 25h.01M20 -30h.01" stroke="#e6eaed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M-30 20h.01" stroke="#c8d5e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#e1d6d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#d8b1a9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01M15 20h.01M-10 -15h.01" stroke="#bdcde2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01M20 10h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#e0d1cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#ddc4c0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#e0d1d0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#e5e7ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01" stroke="#dfcfcd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#ddc3be" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M15 15h.01" stroke="#c5d3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01" stroke="#b7c9e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#c0cfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#d5a195" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#bbcce1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01M20 0h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01M25 -30h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01" stroke="#b3c6df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01" stroke="#d5a296" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M20 30h.01" stroke="#becee2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#ddc6c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01" stroke="#dcbeb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01M-10 -25h.01" stroke="#e2d9da" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01M-10 -20h.01M15 -30h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M30 20h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#d9b4ac" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#d5a498" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#d6a79c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#ddc3bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -20h.01" stroke="#ddc5c1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01" stroke="#e2d8d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#e4e4e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#e0d0ce" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -25h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(412.0 451.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#d29688" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#c66248" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#cb7a65" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M5 -25h.01" stroke="#e0e6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#aabfdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#c2d1e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M30 20h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01" stroke="#e1e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#b5c8e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M25 25h.01" stroke="#e4e5e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M25 10h.01" stroke="#e0d0ce" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01M-20 -15h.01M-25 0h.01M-5 25h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M5 20h.01" stroke="#dde5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-25 -20h.01M-30 -15h.01M25 -20h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01" stroke="#e4e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#b8c9e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01M-30 -20h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M-25 -30h.01M-30 -25h.01M30 -25h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01M30 -20h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#b2c5df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#bccce2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M20 -25h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#d39b8d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#d8afa6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01M20 10h.01" stroke="#e1d4d3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#d9b6ae" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#dec9c6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M-5 -20h.01" stroke="#ddc5c1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#d49d90" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#d19384" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01M20 -10h.01" stroke="#e4e1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01" stroke="#87a6d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01" stroke="#a9bedc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01M-30 25h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#a5bcda" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#6890c7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01" stroke="#8eabd3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01" stroke="#bacbe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#c4d3e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01" stroke="#e2dbdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#b0c3de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01" stroke="#9fb7d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#decac7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01M15 15h.01M20 -20h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01" stroke="#becee2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01M-10 -15h.01" stroke="#adc2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01" stroke="#a0b8d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01" stroke="#99b3d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01" stroke="#e1d6d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#e4e4e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01" stroke="#dfcdcb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M10 -25h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01" stroke="#a8bedb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#e0d1cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01M0 -20h.01" stroke="#dcc0bb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#d9b5ad" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01" stroke="#dbbab4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 15h.01" stroke="#e2dbdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#e1d8d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01" stroke="#ced9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#c0cfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -15h.01" stroke="#e6e9ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#cf8775" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#d19283" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#dcc2be" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#b9cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -15h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -15h.01" stroke="#e4e3e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01M15 -30h.01M25 -30h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01M20 -30h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#a3bada" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -20h.01" stroke="#afc3de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -25h.01" stroke="#e6e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#d8e1ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#c5d3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -25h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<text x="40" y="661" text-anchor="middle" font-size="16" font-weight="700">45°</text>
+<path d="M-19 0H19M11 -6L19 0L11 6" transform="translate(40 685) rotate(45.0)" fill="none" stroke="#146767" stroke-width="2.5"/>
+<g transform="translate(192.0 671.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01M-10 20h.01" stroke="#d09080" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#ca755f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#d19384" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M-25 10h.01M20 -5h.01" stroke="#e5e6e9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#9db6d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#b5c7df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M-20 -25h.01M-25 -25h.01M30 -25h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01M-20 15h.01M20 -15h.01" stroke="#dfccc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#decac7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M-15 20h.01" stroke="#decbc8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M-5 -20h.01" stroke="#dec7c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01M-30 20h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M20 10h.01" stroke="#e1e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-20 20h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01M0 -25h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01M-25 -15h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01M10 -25h.01" stroke="#e5e7eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M5 20h.01M-10 -25h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M25 25h.01" stroke="#e6eaed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#c1d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#b8cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M25 -30h.01" stroke="#afc3de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#c66349" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#d5a195" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#e1d4d3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#dbbeb8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M30 20h.01" stroke="#e4e4e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01" stroke="#cedae7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01" stroke="#dab8b1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01M15 -15h.01" stroke="#d7aba1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#dbbcb6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#e0d0ce" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#e2dada" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01M20 -25h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01" stroke="#9cb5d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01M-10 -15h.01" stroke="#a0b8d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#e5e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M5 -25h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#e4e1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#cf8a78" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#a6bcdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01" stroke="#bbcce1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01" stroke="#c8d5e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01M20 15h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01" stroke="#c5d3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01M20 30h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01" stroke="#d08f7f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01M25 -15h.01M0 -20h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#c7d5e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M25 15h.01" stroke="#d8e1ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#ddc5c1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01" stroke="#d9b2a9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#d6a89d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01" stroke="#dbbdb7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M15 -20h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01M30 25h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -15h.01" stroke="#e0d3d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#ce8471" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#cd7f6b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#cf8977" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#e1d7d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -20h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -20h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -20h.01" stroke="#c3d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#e3ddde" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -25h.01" stroke="#a3bada" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -30h.01" stroke="#dbbbb5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -30h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(412.0 671.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01M10 -15h.01" stroke="#d5a195" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01M5 -15h.01" stroke="#cd7f6b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01M0 -15h.01" stroke="#c14f31" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M-5 -15h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01M-10 -15h.01" stroke="#a5bcda" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#b8cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-20 -15h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-25 -15h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M-30 -15h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01M10 -20h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01M5 -20h.01" stroke="#a2b9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M5 15h.01M15 5h.01M0 -20h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M-5 -20h.01" stroke="#d9b2aa" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01M-10 -20h.01" stroke="#dee6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M-20 30h.01M30 -20h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-25 -20h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-30 -20h.01" stroke="#e5ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M10 -25h.01" stroke="#e2dbdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01M15 30h.01M30 15h.01M5 -25h.01" stroke="#d9e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01M0 -25h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01M-25 -25h.01M-5 -25h.01" stroke="#e5e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M-10 -25h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M-30 -25h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01M15 0h.01" stroke="#dfcfcd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M15 -5h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01M15 -10h.01" stroke="#d19384" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01M15 -15h.01" stroke="#d7a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01M15 -20h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01M15 -25h.01" stroke="#ddc3be" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01M15 -30h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M20 5h.01" stroke="#adc1dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M20 0h.01" stroke="#bacbe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01M20 -5h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01M20 -10h.01" stroke="#d6a99e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01M20 -15h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01M20 -20h.01" stroke="#90acd4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01M20 -25h.01" stroke="#bbcce1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01M20 -30h.01" stroke="#d6e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01M25 5h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01M25 0h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01M25 -5h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01M25 -10h.01" stroke="#aec2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01M25 -15h.01" stroke="#89a8d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01M25 -20h.01" stroke="#a0b8d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01M25 -25h.01" stroke="#b5c7e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01M25 -30h.01" stroke="#c6d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01M30 -15h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01M30 -25h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M15 10h.01" stroke="#9ab4d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M20 10h.01" stroke="#a3bbda" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01M25 10h.01" stroke="#c5d3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01" stroke="#82a2cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01M20 15h.01" stroke="#81a2cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01M25 15h.01" stroke="#adc2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#5d87c4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01" stroke="#99b3d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01M30 20h.01" stroke="#c7d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#98b3d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01" stroke="#96b1d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M30 25h.01" stroke="#bccde2" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<text x="742" y="91" text-anchor="middle" font-size="17" font-weight="700">2D minus 0D</text>
+<text x="632.0" y="114" text-anchor="middle" font-size="14" font-weight="400">Tunnel · Vs</text>
+<text x="852.0" y="114" text-anchor="middle" font-size="14" font-weight="400">CFD · |U|</text>
+<g transform="translate(632.0 231.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#d19080" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01M-15 -5h.01" stroke="#cf8776" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#d5a599" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#d19283" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M0 20h.01M25 20h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M25 -5h.01" stroke="#e5e7ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01" stroke="#dbbbb4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#d29788" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#c86a52" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01" stroke="#d08e7e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01" stroke="#d08c7b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01" stroke="#d5a498" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01M25 -25h.01M15 -30h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01" stroke="#cedae7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-10 15h.01" stroke="#e1d7d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01" stroke="#d29485" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01" stroke="#d8b0a8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#c86b53" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01M-25 30h.01" stroke="#d08d7c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01" stroke="#cc7a66" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01" stroke="#dfccc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#b0c4de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01" stroke="#becee2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01M-20 25h.01M0 -15h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01" stroke="#d39a8d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01" stroke="#97b2d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01" stroke="#aabfdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01M15 20h.01M5 -25h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01M15 5h.01" stroke="#e3dcdd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01" stroke="#e5e9ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#aec2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#98b2d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M5 25h.01M-25 25h.01" stroke="#e6eaed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01M-10 25h.01M20 -25h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#c5d3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01M20 25h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01" stroke="#b4c7df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01" stroke="#a6bcdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01M-5 -15h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01M25 30h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01M10 20h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01M25 25h.01M0 -20h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01M15 0h.01" stroke="#dec9c5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01" stroke="#d39b8e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01M30 -25h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01M15 10h.01" stroke="#dcbeb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#e2d9da" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01M15 -15h.01" stroke="#e0d3d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01M25 15h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01M20 10h.01" stroke="#e0d2d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01" stroke="#e2d8d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#dfcecc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01" stroke="#e4e1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01M-5 -25h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01M30 25h.01" stroke="#d8e1ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01M30 20h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#e1d4d3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01M5 -20h.01M15 -20h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#bbcce1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01M5 -15h.01" stroke="#e1d6d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -15h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -15h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#a7bddb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#c2d1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -20h.01M25 -20h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -20h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -20h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -25h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -25h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -30h.01" stroke="#e5e7eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -30h.01" stroke="#e0d4d2" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(852.0 231.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01M-15 -10h.01" stroke="#c35639" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01M-15 -5h.01" stroke="#d4a093" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#decac7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01M-15 15h.01" stroke="#e3dddd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-15 20h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-15 25h.01" stroke="#d4a094" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M-15 30h.01" stroke="#dfcecc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01M-20 -10h.01" stroke="#c04829" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01M-20 -5h.01" stroke="#cf8876" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01" stroke="#d6a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01M-20 15h.01" stroke="#e5e6e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M-20 20h.01" stroke="#9eb7d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-20 25h.01M15 15h.01M15 -15h.01" stroke="#e0d2d0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-20 30h.01" stroke="#d29586" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M-25 -10h.01" stroke="#c45c40" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01M-25 -5h.01" stroke="#ce8471" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01" stroke="#d3998b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#c2d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M-25 20h.01" stroke="#4b7abe" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01M-25 25h.01" stroke="#d9b5ad" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M-25 30h.01" stroke="#cc7c68" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01M-30 15h.01" stroke="#4c7bbe" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01M-30 20h.01" stroke="#7297ca" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01M-30 25h.01" stroke="#d8b0a7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01M5 -15h.01" stroke="#c0d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01M0 -15h.01" stroke="#a1b9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M-5 -15h.01" stroke="#90acd4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01M-10 -15h.01" stroke="#c5d3e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#c1d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M5 -20h.01" stroke="#b6c8e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M-5 20h.01M-5 -20h.01" stroke="#b7c9e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01M-10 -20h.01" stroke="#c6d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01M5 -25h.01" stroke="#e6e9ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01M0 -25h.01" stroke="#dec9c6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01M-5 -25h.01" stroke="#dcbfba" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01M-10 -25h.01" stroke="#d6a79d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M10 -15h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M10 -20h.01" stroke="#afc3dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01M10 -25h.01" stroke="#bdcee2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01M15 10h.01" stroke="#d7a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01M15 5h.01" stroke="#dde5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01" stroke="#dbbbb5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01M15 -20h.01" stroke="#9fb7d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01M15 -25h.01" stroke="#bccde2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01M15 -30h.01" stroke="#e0d3d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01M20 10h.01" stroke="#ddc3bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01M20 5h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#e0d1cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01M20 -15h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01M20 -20h.01" stroke="#adc2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M20 -25h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01M20 -30h.01" stroke="#e1d4d3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01M25 10h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01M25 5h.01" stroke="#bacbe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 15h.01M25 -15h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01M25 -20h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01M25 -25h.01" stroke="#ced9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M25 -30h.01" stroke="#e0d3d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01M30 -15h.01" stroke="#b3c6df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 20h.01M30 -20h.01" stroke="#82a2cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01M30 -25h.01" stroke="#aac0dc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -20h.01" stroke="#b8c9e0" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(632.0 451.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01M20 -10h.01" stroke="#ce8572" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#d08c7b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#d7ada3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M20 -30h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#8eabd3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#b8cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-15 -25h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#d4a093" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01M15 25h.01" stroke="#d8b1a9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M-25 -5h.01M-20 20h.01" stroke="#ddc6c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M-15 30h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01" stroke="#a4bbda" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M-20 -25h.01M15 30h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M10 25h.01" stroke="#d5a498" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#dab9b2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01" stroke="#ddc4c0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M-25 25h.01" stroke="#a0b8d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01M30 -15h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M-30 15h.01M15 -25h.01M25 -25h.01M15 -30h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01" stroke="#e5e7eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01M25 -30h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01M-30 -25h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#ce8370" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#cb7762" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01" stroke="#c3573b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#bc3815" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#ca745e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01" stroke="#d49e91" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01M25 20h.01" stroke="#dfcdca" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01" stroke="#c86c54" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01" stroke="#c55f45" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#cb7964" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#cd806d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#d5a195" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01" stroke="#c2d1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01" stroke="#8aa8d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01M10 20h.01" stroke="#ce8573" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#cf8b7a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#d3988a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#d8aea4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#dcbeb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01" stroke="#96b1d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01M30 20h.01" stroke="#e1d6d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#d19283" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#ce8471" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#c7664d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#dfe6ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01M20 -20h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01M-5 -20h.01" stroke="#dbbdb7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01" stroke="#d6a59a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01M20 -5h.01" stroke="#d4a094" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01" stroke="#d49d90" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#dec7c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01" stroke="#dfccc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 10h.01M15 -20h.01" stroke="#e0d4d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01M25 -15h.01" stroke="#e0d3d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01M-5 -25h.01" stroke="#dab8b1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M0 -15h.01" stroke="#d9b6ae" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#d9b4ac" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01" stroke="#d19080" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#d39b8e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01" stroke="#dec9c5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 15h.01" stroke="#e5e6e9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01" stroke="#dbbbb5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01" stroke="#dcc0ba" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#dfccca" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01" stroke="#a8bedb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -15h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#d29889" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#d08d7c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#d5a296" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -15h.01" stroke="#dabab3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#c6d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -20h.01" stroke="#d9b3aa" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01" stroke="#ddc3be" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#ddc3bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -20h.01" stroke="#e3ddde" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -20h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -25h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#e1d4d3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -25h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -25h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -25h.01" stroke="#e1e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -25h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(852.0 451.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#ca7660" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#c97059" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#d29687" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01" stroke="#b7c9e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#95b0d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#abc0dc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M25 -25h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-20 -10h.01" stroke="#ccd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01" stroke="#cbd8e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#d6a69b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#dbbeb8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01" stroke="#d8b1a8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01" stroke="#e4e2e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01M-25 -25h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M-25 -10h.01" stroke="#d9e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M-5 -20h.01" stroke="#dab6af" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01" stroke="#cad7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01" stroke="#e5e8ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01M25 5h.01" stroke="#e4e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01M15 0h.01M-10 -25h.01" stroke="#e5e6e9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M-20 30h.01" stroke="#e5e7ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -15h.01" stroke="#dee5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -20h.01" stroke="#e1e8ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 -25h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#d6a89e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#d08f7f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01" stroke="#c86a52" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#c3583c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#c35538" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01" stroke="#c45a3f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#c7664e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01" stroke="#d19282" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01" stroke="#c96e57" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01" stroke="#c3573a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#c14e30" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01" stroke="#c0492a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#c3573b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01M5 25h.01M15 25h.01" stroke="#d49e91" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01" stroke="#4c7bbe" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#d8b0a8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01M-10 25h.01" stroke="#dfcdca" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#e1d5d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01" stroke="#a8bedb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01" stroke="#3a6eb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01" stroke="#6d93c9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#e1d6d5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#ddc7c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01" stroke="#d7aba1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01" stroke="#cf8b7a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#d39b8d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#d29485" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#dec7c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01" stroke="#ddc4bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01" stroke="#dec9c5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01" stroke="#d7a99f" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01" stroke="#d5a195" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01" stroke="#d5deea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01" stroke="#dbbab4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01" stroke="#d6a99e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#ddc4c0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01" stroke="#d6dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 10h.01" stroke="#afc3de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01" stroke="#decbc8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01M25 -5h.01M0 -20h.01" stroke="#d7aaa0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01" stroke="#d49f93" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01M25 15h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#dec9c6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#d7ada3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#92aed5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#d8b1a9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 25h.01" stroke="#d3988a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M30 20h.01" stroke="#dcbfb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01" stroke="#e4e4e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#d39a8d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01" stroke="#9cb6d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -15h.01" stroke="#e5e6e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#cc7e6a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#cd826e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#d6a69a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -15h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -15h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -15h.01" stroke="#e6e9ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -15h.01" stroke="#cfdae8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#cbd7e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -20h.01" stroke="#cdd9e7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -20h.01" stroke="#c6d4e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -20h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -20h.01M30 -20h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 -25h.01" stroke="#e2dbdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#b4c7df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -25h.01" stroke="#a9bfdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -25h.01" stroke="#aabfdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -25h.01" stroke="#b3c6df" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -25h.01" stroke="#c1d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -25h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -30h.01" stroke="#d8e1eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -30h.01" stroke="#cfdbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -30h.01" stroke="#b6c8e0" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(632.0 671.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01" stroke="#cf8977" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01" stroke="#cb7762" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01" stroke="#d5a498" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01" stroke="#d4dee9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01" stroke="#82a2cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#a0b8d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-30 -15h.01M-30 -25h.01" stroke="#d1dce8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M20 -25h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01" stroke="#dab9b2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01" stroke="#d6a89e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01" stroke="#d6a79c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M15 -20h.01" stroke="#dcc1bc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01" stroke="#a8bedb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -15h.01" stroke="#c3d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01M-25 20h.01" stroke="#d5dfea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01" stroke="#dde4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-30 -20h.01" stroke="#dce4ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M-5 -25h.01" stroke="#e1d7d6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01" stroke="#e3ddde" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01" stroke="#e3dfe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01M25 20h.01" stroke="#e2d8d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01" stroke="#d7e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -15h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -20h.01" stroke="#e1e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01" stroke="#dee5ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01" stroke="#e0e7ed" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01" stroke="#e5e5e8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01" stroke="#e5eaef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01" stroke="#dfcfcd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01" stroke="#bd3c1a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01" stroke="#d19282" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01M-30 15h.01M25 25h.01M25 -15h.01" stroke="#dec8c4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01" stroke="#e2dbdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01" stroke="#cd816e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01" stroke="#c6644b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01" stroke="#c96f57" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01M15 -15h.01" stroke="#d08d7c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01" stroke="#dcc0ba" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 20h.01M30 -15h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01" stroke="#cedae7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01" stroke="#c6644a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01" stroke="#c76950" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01" stroke="#d39b8e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01" stroke="#decbc8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01M15 25h.01" stroke="#e0d1d0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01" stroke="#d8e1ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01" stroke="#a1b9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01" stroke="#88a7d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01" stroke="#e5e7eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01" stroke="#bfcfe3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01" stroke="#e1d5d4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M15 -25h.01" stroke="#dfccc9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M20 30h.01" stroke="#dbbbb4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01" stroke="#d5a599" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -10h.01" stroke="#c25235" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 -5h.01" stroke="#e0d2d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 0h.01M25 -20h.01" stroke="#e2e8ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 5h.01M15 15h.01" stroke="#e4e2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 10h.01" stroke="#dec7c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 30h.01" stroke="#e2d9da" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -10h.01" stroke="#cf8a79" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -5h.01" stroke="#c4593d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 0h.01" stroke="#c66248" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 5h.01" stroke="#cd7f6c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 10h.01" stroke="#d6a69b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 15h.01M-5 -15h.01" stroke="#e4e1e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#d2dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -10h.01" stroke="#dcc2bd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -5h.01" stroke="#d19283" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 0h.01" stroke="#c7654c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 5h.01" stroke="#c96e56" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 10h.01" stroke="#d49d90" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 15h.01" stroke="#ddc4c0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M-5 -20h.01" stroke="#d8b1a9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 15h.01M20 -20h.01" stroke="#dfcecc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 20h.01M15 -30h.01" stroke="#dab8b1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 25h.01" stroke="#d8aea5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -15h.01" stroke="#8aa8d2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -15h.01" stroke="#cf8a78" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -15h.01" stroke="#cb7964" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -15h.01" stroke="#ca745e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -15h.01" stroke="#d8aea4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -20h.01" stroke="#bccce2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -20h.01" stroke="#d8b0a8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -20h.01M10 -20h.01" stroke="#dab6af" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -20h.01" stroke="#bacbe1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 -25h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 -25h.01" stroke="#e3e0e2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 -25h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 -25h.01" stroke="#dfcecb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -25h.01" stroke="#9bb4d7" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 -25h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 -30h.01" stroke="#d3dde9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -30h.01" stroke="#85a5d0" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(852.0 671.0) scale(2.6)"><rect x="-40" y="-40" width="80" height="80" fill="#f7f9fa"/>
+<rect x="-40" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-40" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="-40" y="30" width="10" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-40" width="20" height="10" fill="#9ca9b3"/>
+<rect x="-10" y="-10" width="20" height="20" fill="#9ca9b3"/>
+<rect x="-10" y="30" width="20" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-40" width="10" height="10" fill="#9ca9b3"/>
+<rect x="30" y="-10" width="10" height="20" fill="#9ca9b3"/>
+<rect x="30" y="30" width="10" height="10" fill="#9ca9b3"/>
+<path d="M-15 10h.01M10 -15h.01" stroke="#cc7c68" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 5h.01M5 -15h.01" stroke="#c96e57" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 0h.01M0 -15h.01" stroke="#c15032" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -5h.01M-5 -15h.01" stroke="#dde5ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -10h.01M-10 -15h.01" stroke="#87a6d1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -15h.01" stroke="#a2b9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -20h.01M-20 -15h.01" stroke="#b9cae1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -25h.01M-25 -15h.01" stroke="#c9d6e6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 -30h.01M-30 -15h.01" stroke="#d0dbe8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 10h.01M10 -20h.01" stroke="#ddc6c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 5h.01M5 -20h.01" stroke="#e3e0e1" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 0h.01M0 -20h.01" stroke="#dcbfb9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -5h.01M-5 -20h.01" stroke="#d19282" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -10h.01M-10 -20h.01" stroke="#d2dce9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -20h.01" stroke="#dbe3ec" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -25h.01M-25 -20h.01" stroke="#dae2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 -30h.01M-30 -20h.01" stroke="#d9e2eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 10h.01M10 -25h.01" stroke="#e5e8eb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 5h.01M5 -25h.01" stroke="#bfcee3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 0h.01M0 -25h.01" stroke="#aec2dd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -5h.01M-5 -25h.01" stroke="#c4d2e4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -10h.01M-10 -25h.01" stroke="#e3dfe0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -25h.01" stroke="#e3e9ee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 -30h.01M-30 -25h.01" stroke="#e4eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 15h.01M-20 20h.01M15 5h.01M20 -20h.01" stroke="#e6eaee" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 15h.01M15 0h.01" stroke="#dfcecc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 15h.01M15 -5h.01" stroke="#d9b5ad" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 15h.01M15 -10h.01" stroke="#c04b2b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 15h.01M15 -15h.01" stroke="#c9715a" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 15h.01M15 -20h.01" stroke="#d9b3ab" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 15h.01M15 -25h.01" stroke="#e0d1cf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 15h.01M15 -30h.01" stroke="#dcc0ba" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 20h.01M20 5h.01" stroke="#cd7f6b" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 20h.01M20 0h.01" stroke="#cc7c67" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 20h.01M20 -5h.01" stroke="#cb7965" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 20h.01M20 -10h.01" stroke="#cb7964" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 20h.01M20 -15h.01" stroke="#d6a89d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 20h.01M20 -25h.01" stroke="#9db6d8" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 20h.01M20 -30h.01" stroke="#a1b9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M5 25h.01M25 5h.01" stroke="#d39b8d" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M0 25h.01M25 0h.01" stroke="#d8afa6" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-5 25h.01M25 -5h.01" stroke="#e3dedf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-10 25h.01M15 30h.01M25 -10h.01M30 15h.01" stroke="#d6e0ea" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 25h.01" stroke="#b5c8e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 25h.01M25 -20h.01" stroke="#5884c2" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 25h.01M25 -25h.01" stroke="#5b86c3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-30 25h.01M25 -30h.01" stroke="#8caad3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-15 30h.01M30 -15h.01" stroke="#a5bcdb" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-20 30h.01M30 -20h.01" stroke="#b1c5de" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M-25 30h.01M30 -25h.01" stroke="#e2d9d9" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 15h.01M15 10h.01" stroke="#c1d0e3" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 20h.01M20 10h.01" stroke="#d39c8e" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M10 25h.01M25 10h.01" stroke="#d6a79c" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 15h.01" stroke="#b6c8e0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 20h.01M20 15h.01" stroke="#e6ebef" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M15 25h.01" stroke="#ddc3bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 20h.01" stroke="#90add4" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 25h.01M25 25h.01" stroke="#e2dcdc" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M20 30h.01" stroke="#e4e3e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 15h.01" stroke="#ddc4bf" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 20h.01" stroke="#e2dcdd" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 30h.01M30 25h.01" stroke="#ddc5c0" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M30 20h.01" stroke="#e4e2e5" stroke-width="4.3" stroke-linecap="round"/>
+<path d="M25 -15h.01" stroke="#b5c7e0" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<text x="22" y="815" text-anchor="start" font-size="13" font-weight="400">Grey blocks mark building footprints. Arrows show flow direction. An asterisk marks a failed numerical check.</text>
+<text x="22" y="840" text-anchor="start" font-size="12" font-weight="400">AIJ Case C · Nonomura et al. · CC BY 4.0   /   UrbanFlowBench · steady RANS · scalar speed versus mean-vector magnitude</text>
+</svg>

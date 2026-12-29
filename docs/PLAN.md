@@ -17,6 +17,8 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
+**Current status.** [v0.4 complete](RESULTS_04.md) with 12 of 12 solves. One failed its numerical check. Two of six paired comparisons beat the zero-change baseline. Proceed to v0.5.
+
 ## What counts as finished
 
 v1.0 is a reproducible pedestrian wind benchmark. A reader must be able to trace a reported result to its inputs, rerun the analysis, identify the failures and understand which conclusions survive. Successful prediction is a separate question.
@@ -30,7 +32,7 @@ Working days are planning caps, not elapsed-time promises. Stop each study at it
 | Stage | Budget | Deliverable and exit condition |
 |---|---:|---|
 | v0.3.8 | 1 day | Record this decision and freeze [Case C](PROTOCOL_04.md). |
-| v0.4 | 3–5 days | Nine block arrays and three controls. Report all attempts, directional maps, paired centre-height changes and scalar-speed limitations. |
+| v0.4 | 3–5 days | [Complete](RESULTS_04.md). Nine block arrays and three controls, directional maps, paired centre-height changes and scalar-speed limitations. |
 | v0.5 | 4–6 days | Case D district. Verify STL scale, coordinate frame and instruments. Freeze the affordable direction set before scoring. Report each instrument separately, including missing data. |
 | v0.6 | 2–3 days | Screen canopy, windbreak and podium or setback against a common baseline at up to three adverse directions. Check new hotspots and describe differences as scenarios only. |
 | v0.7 | 3–4 days | Implement a documented comfort criterion and joint speed–direction weighting. Test on a known distribution. Withhold annual estimates without adequate wind coverage, climate and predictive evidence. |

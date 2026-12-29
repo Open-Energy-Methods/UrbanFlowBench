@@ -67,3 +67,8 @@ jobs:
           python neutral_report.py
           python neutral_plot.py
           git diff --exit-code -- results/neutral/
+      - name: Recompute Case C paired changes, drift, numerical checks and maps
+        run: |
+          python array_report.py
+          python array_plot.py
+          git diff --exit-code -- results/array/

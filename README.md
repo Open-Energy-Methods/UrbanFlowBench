@@ -2,13 +2,19 @@
 
 How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
 
-**v0.3.8 · Case A closed.** The [fixed Case C method](docs/PROTOCOL_04.md) carries forward the standard k–ε baseline for exploratory comparison. The [release plan](docs/PLAN.md) defines the stopping rules through v1.0.
+**v0.4 · Case C complete.** The model beat a prediction of no change in **two of six** comparisons. Both involved a centre building twice as tall as its neighbours, at 22.5° and 45°. In those two configurations it reduced the mean absolute error in the speed change by about 41%.
 
-**v0.3.7 · The wall correction worked locally. None of seven runs reproduced the approach flow within all limits.** For the measured inlet, the maximum turbulent kinetic energy error rose from 32.86% to 33.90% after both corrections. The tunnel measurements also rule out any strictly constant k profile at the 20% limit. Even the best constant would miss by 24.60% at the extremes.
+[Case C results](docs/RESULTS_04.md) · [Frozen method](docs/PROTOCOL_04.md) · [Reproduce the study](docs/REPRODUCE_04.md) · [Roadmap to v1.0](docs/PLAN.md)
 
-[Neutral-layer results](docs/RESULTS_037.md) · [Frozen protocol](docs/PROTOCOL_037.md) · [Reproduce the controls and runs](docs/REPRODUCE_037.md) · [Study plan](docs/PLAN.md)
+![Measured and modelled speed changes from the open centre at 120 locations for each height and wind direction](results/array/changes.svg)
 
-![Predicted kinetic energy against the tunnel data and the seven numerical comparisons](results/neutral/comparison.svg)
+The twelve OpenFOAM runs cover nine building configurations and three empty controls. Eleven passed the numerical checks. The equal-height run at 0° failed the velocity stability limit. Across all 1,080 readings, mean absolute discrepancy was 0.469 m/s. The tunnel measured mean scalar speed while the simulation supplied the magnitude of mean velocity. Substantial drift in the empty controls still blocks predictive use.
+
+**Next is v0.5, the Case D district.** Check the geometry, coordinate frame and instruments before scoring. The Case A inlet search is closed.
+
+## Case A background
+
+The [seven neutral-layer tests](docs/RESULTS_037.md) showed that a local wall correction could pass its own checks while the approach profile remained outside the limits. Even the best constant k would miss the measured extremes by 24.60% at a 20% limit.
 
 The [inlet distance and ceiling tests](docs/RESULTS_036.md) showed that much of the difference between simulated profiles disappeared when compared at the same distance from the inlet.
 
@@ -27,7 +33,7 @@ At 10 mm above the tunnel floor the streamwise flow reverses at some points down
 | Case | Measurements included | Role |
 |---|---|---|
 | [A · isolated block](docs/CASE_A.md) | 24 approach heights and 186 spatial readings at 181 locations. The k check covers all 210 rows. | Closure comparison complete |
-| [C · 3 × 3 blocks](results/coverage.json) | 1,080 scalar readings over three centre heights and three directions | Reserved for evaluation |
+| [C · 3 × 3 blocks](results/coverage.json) | 1,080 scalar readings over three centre heights and three directions | [Exploratory comparison complete](docs/RESULTS_04.md) |
 | [D · urban high-rise](results/coverage.json) | 33 hot-wire records and 198 thermistor readings after missing-value masking | Reserved for evaluation |
 
 ## Reproduce the checks
@@ -57,13 +63,15 @@ python development_report.py
 python development_plot.py
 python neutral_report.py
 python neutral_plot.py
+python array_report.py
+python array_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.
 
 ## What this does not show
 
-This benchmark explores four steady RANS models and their sensitivity to the mesh and solver settings in Case A. The empty-domain checks have yet to qualify an incident flow. Independent predictive evaluation, annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
+This benchmark explores four steady RANS models and their sensitivity to the mesh and solver settings in Case A. The empty-domain checks have yet to qualify an incident flow. The Case C results are exploratory. Annual comfort estimates and design recommendations remain open. The steady model targets mean flow. Peak gusts, wind safety, code compliance and engineering sign-off are outside scope.
 
 ## Licence and contributions
 

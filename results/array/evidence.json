@@ -1,0 +1,518 @@
+{
+  "0D_0": {
+    "500": {
+      "min_epsilon": 0.00113337052419,
+      "min_k": 0.0302865959425,
+      "qin": 119.73197615662026,
+      "qout": 119.73197727501272
+    },
+    "600": {
+      "min_epsilon": 0.0011333705242,
+      "min_k": 0.0302865533104,
+      "qin": 119.73197615662026,
+      "qout": 119.73197724376486
+    },
+    "inputs": {
+      "0/U": "d54c8d0e865144f2ccfa92c1d041f7bb3f9cf44d5841b15572ca83affa2d0f28",
+      "0/epsilon": "fca517852e3195e92a55b5e54b6303c9d131cd900e7a56ccaea299440fc87a78",
+      "0/k": "e722f4ae27371001d429190997c8f47caef9470d858ce986943e468513cb9a1c",
+      "0/nut": "47cf7e2d4373659ba06dabd2cab4a43ad82beee4300397373ef8212836e9a882",
+      "0/p": "95b48eac90718238553b18f6efbbf5dc57cb90711708bc624293b3a13a1414a2",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "1db3ede4b2d03562f63b0559be0f8d145c7b2b648793f5d7794be0703006e81e",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61848,
+      "skew": 1.55049039818e-14,
+      "volume": 194.336
+    },
+    "residual_max": {
+      "Ux": 2.72673823628e-07,
+      "Uy": 6.83712921521e-06,
+      "Uz": 4.88156134602e-06,
+      "epsilon": 7.13266194215e-06,
+      "k": 1.22569573493e-05,
+      "p": 0.000100623921337
+    },
+    "sample_sha256": "00abf0544c8768b5ea509dd061048775d8a8408d4d80dc745139c7f6cbddc152",
+    "seconds": 107.517
+  },
+  "0D_22.5": {
+    "500": {
+      "min_epsilon": 0.00113422868747,
+      "min_k": 0.0170664657846,
+      "qin": 156.43736575766226,
+      "qout": 156.4373655482468
+    },
+    "600": {
+      "min_epsilon": 0.00113422623066,
+      "min_k": 0.0170663858879,
+      "qin": 156.43736575766226,
+      "qout": 156.43736554019014
+    },
+    "inputs": {
+      "0/U": "52326aa307f8eee15fd7ad68543599ce695ac334050d69584a229710d6bcc3fb",
+      "0/epsilon": "637f26fbe6d31dfee991b7456c49f5fa0d85181dcccbe84448d9c60cf9a2e4eb",
+      "0/k": "fb10f7a828cb71b92730dbf49af7a38dd73fce272679c30660c0d23d9fcda98e",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "1d991fa7ff3abe5a9614781ea9edf5b8eb5c627777136426cf83bf319ab71046",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61848,
+      "skew": 1.55049039818e-14,
+      "volume": 194.336
+    },
+    "residual_max": {
+      "Ux": 8.53208865073e-08,
+      "Uy": 1.29722082134e-07,
+      "Uz": 1.37549458764e-06,
+      "epsilon": 4.34641599143e-06,
+      "k": 2.00175892666e-06,
+      "p": 3.24442482538e-05
+    },
+    "sample_sha256": "d0bba1d607e5f590475579ad8f936a7f5a6f816447207c1b7bca49f5b2dfe885",
+    "seconds": 104.013
+  },
+  "0D_45": {
+    "500": {
+      "min_epsilon": 0.00113474232825,
+      "min_k": 0.032383709501,
+      "qin": 169.32658453044027,
+      "qout": 169.3265845848584
+    },
+    "600": {
+      "min_epsilon": 0.00113474232534,
+      "min_k": 0.0323834028764,
+      "qin": 169.32658453044027,
+      "qout": 169.3265845315819
+    },
+    "inputs": {
+      "0/U": "91a68a4438c99e653b530037b43c12fd817fabc8ef6a177c57c97d79a5913af6",
+      "0/epsilon": "637f26fbe6d31dfee991b7456c49f5fa0d85181dcccbe84448d9c60cf9a2e4eb",
+      "0/k": "fb10f7a828cb71b92730dbf49af7a38dd73fce272679c30660c0d23d9fcda98e",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "1d991fa7ff3abe5a9614781ea9edf5b8eb5c627777136426cf83bf319ab71046",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61848,
+      "skew": 1.55049039818e-14,
+      "volume": 194.336
+    },
+    "residual_max": {
+      "Ux": 6.18939754899e-08,
+      "Uy": 6.17496090211e-08,
+      "Uz": 7.17606568224e-07,
+      "epsilon": 4.21987094721e-06,
+      "k": 1.16364033009e-06,
+      "p": 2.08714774228e-05
+    },
+    "sample_sha256": "a147e08b2ff5e61dbb7620e18cddda22d7f856b498dd154bf0bb438a1ec71155",
+    "seconds": 108.464
+  },
+  "1D_0": {
+    "500": {
+      "min_epsilon": 0.00113336963157,
+      "min_k": 0.0234006483818,
+      "qin": 119.73197615662026,
+      "qout": 119.73198131261519
+    },
+    "600": {
+      "min_epsilon": 0.00113336691856,
+      "min_k": 0.0220243833977,
+      "qin": 119.73197615662026,
+      "qout": 119.73197124489923
+    },
+    "inputs": {
+      "0/U": "2c0d0beb85d57491b906adfc39974e8b0909b9d0aab75e025f1eac129d5d84b3",
+      "0/epsilon": "88084c54cc70fd69325d602f0e1af3b5d62eb2806696c319314b22da5788782e",
+      "0/k": "553775d8d5dc777e643f979b49a9c7f2b4ee651df88451920b6e4f6d3a52e243",
+      "0/nut": "47cf7e2d4373659ba06dabd2cab4a43ad82beee4300397373ef8212836e9a882",
+      "0/p": "95b48eac90718238553b18f6efbbf5dc57cb90711708bc624293b3a13a1414a2",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "426168ec446fa81b359986a7ece565fbbb01380b6132b2b6104ab4cf81b23d47",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61560,
+      "skew": 1.55049039818e-14,
+      "volume": 194.328
+    },
+    "residual_max": {
+      "Ux": 1.53673203489e-06,
+      "Uy": 6.14544256217e-05,
+      "Uz": 1.96495626387e-05,
+      "epsilon": 8.56002686165e-06,
+      "k": 1.03200767795e-05,
+      "p": 0.000297372317445
+    },
+    "sample_sha256": "7b5dceea1833e3adb830b7cb51f53cbc9b23f26aaaf34b18b7cd458e74890052",
+    "seconds": 107.66
+  },
+  "1D_22.5": {
+    "500": {
+      "min_epsilon": 0.00113359959468,
+      "min_k": 0.0157169294415,
+      "qin": 156.43736575766226,
+      "qout": 156.43736597119744
+    },
+    "600": {
+      "min_epsilon": 0.00113359959459,
+      "min_k": 0.015716796162,
+      "qin": 156.43736575766226,
+      "qout": 156.43736595612586
+    },
+    "inputs": {
+      "0/U": "8819ca8a5b02f52d24f169c75e3410bf34488fc72071073fa1fd7d43ea0470b7",
+      "0/epsilon": "68c47b981707cdf431a729b084eda00f8b4e7858c3c04cb5cbc951636ac7540b",
+      "0/k": "c1ec40974a20464cb11fec087db37b722ef94b19d8d00cea9e5205a56b5f0634",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "9e70363412463b724280d78ff581ac2b174a735a8ce1216f3fcd50db17fdfa27",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61560,
+      "skew": 1.55049039818e-14,
+      "volume": 194.328
+    },
+    "residual_max": {
+      "Ux": 9.11527928967e-08,
+      "Uy": 1.4011789944e-07,
+      "Uz": 1.19747417868e-06,
+      "epsilon": 4.01843912595e-06,
+      "k": 2.1057340913e-06,
+      "p": 3.42240735016e-05
+    },
+    "sample_sha256": "cca12aef54a9376a0181e283e3fadb9d6d0afc4731b8977a5d051ddc43697194",
+    "seconds": 103.957
+  },
+  "1D_45": {
+    "500": {
+      "min_epsilon": 0.00113473892533,
+      "min_k": 0.021861134151,
+      "qin": 169.32658453044027,
+      "qout": 169.32658460721322
+    },
+    "600": {
+      "min_epsilon": 0.00113473892668,
+      "min_k": 0.0218611061533,
+      "qin": 169.32658453044027,
+      "qout": 169.326584590262
+    },
+    "inputs": {
+      "0/U": "44d7e8bd0cac3991f94efbf48c2b1aa49f5280b0c32e4d0a7c4d6083badf46b3",
+      "0/epsilon": "68c47b981707cdf431a729b084eda00f8b4e7858c3c04cb5cbc951636ac7540b",
+      "0/k": "c1ec40974a20464cb11fec087db37b722ef94b19d8d00cea9e5205a56b5f0634",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "9e70363412463b724280d78ff581ac2b174a735a8ce1216f3fcd50db17fdfa27",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61560,
+      "skew": 1.55049039818e-14,
+      "volume": 194.328
+    },
+    "residual_max": {
+      "Ux": 8.1994323662e-08,
+      "Uy": 8.24617791616e-08,
+      "Uz": 8.24193817821e-07,
+      "epsilon": 7.25276398316e-06,
+      "k": 1.5300193366e-06,
+      "p": 2.8608126727e-05
+    },
+    "sample_sha256": "4b25f8cad74156deb3e1a5da8821d223ef1fdcfee46b6c168eaee20833f0cf80",
+    "seconds": 100.068
+  },
+  "2D_0": {
+    "500": {
+      "min_epsilon": 0.00113336993818,
+      "min_k": 0.0215651920388,
+      "qin": 119.73197615662026,
+      "qout": 119.73197538753801
+    },
+    "600": {
+      "min_epsilon": 0.00113336993817,
+      "min_k": 0.0215653888638,
+      "qin": 119.73197615662026,
+      "qout": 119.7319754758481
+    },
+    "inputs": {
+      "0/U": "9042b7a73bfb7717f2841a35852fdc640cc95d2c36c60387ab30374d29492da6",
+      "0/epsilon": "47d65fd706396f0b259880d2cbc6b62d5c57e3e5b84e54f3a456c7f841f99102",
+      "0/k": "65d96acd73173c101471951487bcffa314811267cb68ae11bff26638bfac1f4a",
+      "0/nut": "47cf7e2d4373659ba06dabd2cab4a43ad82beee4300397373ef8212836e9a882",
+      "0/p": "95b48eac90718238553b18f6efbbf5dc57cb90711708bc624293b3a13a1414a2",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "40e39456030b12087d269275eb78f40d2afc5399cead0dfde847aec58a41e3f6",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61380,
+      "skew": 1.55049039818e-14,
+      "volume": 194.32
+    },
+    "residual_max": {
+      "Ux": 5.51672741859e-07,
+      "Uy": 2.06168894761e-05,
+      "Uz": 8.55245724505e-06,
+      "epsilon": 3.31464900806e-05,
+      "k": 1.49085211355e-05,
+      "p": 0.000143506344409
+    },
+    "sample_sha256": "add95607b7f7dd1fe538a44cc42896e8237b93e2e1fcb9b6853ace683ce222f0",
+    "seconds": 117.305
+  },
+  "2D_22.5": {
+    "500": {
+      "min_epsilon": 0.00113422647312,
+      "min_k": 0.0155523316438,
+      "qin": 156.43736575766226,
+      "qout": 156.4373655614679
+    },
+    "600": {
+      "min_epsilon": 0.00113423857057,
+      "min_k": 0.0155523896512,
+      "qin": 156.43736575766226,
+      "qout": 156.4373656082734
+    },
+    "inputs": {
+      "0/U": "ab0ccb365661053a6cbfe32a0972186cb9d3262fe1fe07909c56a2517704718e",
+      "0/epsilon": "305eb909c8b5b5b6b26680d67ae9aad9dc06b1629d098302a2d31297c0405805",
+      "0/k": "1a35371aea615d0dc6dce889e27d8415ba9532020c45ca304cdb0b652a907358",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "f90f4a2a7ac16a832698dc6c9daa2f85a0b6a4bb700fb45eca8636c781a5a108",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61380,
+      "skew": 1.55049039818e-14,
+      "volume": 194.32
+    },
+    "residual_max": {
+      "Ux": 1.49679771382e-07,
+      "Uy": 2.42424054337e-07,
+      "Uz": 2.16583449938e-06,
+      "epsilon": 7.96942505689e-06,
+      "k": 2.47749057577e-06,
+      "p": 3.99671597928e-05
+    },
+    "sample_sha256": "97055c75d571e6ae7ed3b68864264b5d5df20ba19aca4be017b962a57763399d",
+    "seconds": 115.203
+  },
+  "2D_45": {
+    "500": {
+      "min_epsilon": 0.00113475248583,
+      "min_k": 0.0290900008031,
+      "qin": 169.32658453044027,
+      "qout": 169.3265845538199
+    },
+    "600": {
+      "min_epsilon": 0.00113475248584,
+      "min_k": 0.0290899500118,
+      "qin": 169.32658453044027,
+      "qout": 169.32658454287363
+    },
+    "inputs": {
+      "0/U": "d8cf4aeb0ea2492815ada5b457a0411b201cbe8dec14a18b62a61364cb26cd5a",
+      "0/epsilon": "305eb909c8b5b5b6b26680d67ae9aad9dc06b1629d098302a2d31297c0405805",
+      "0/k": "1a35371aea615d0dc6dce889e27d8415ba9532020c45ca304cdb0b652a907358",
+      "0/nut": "940273259cd087a91afdf0b7b90f72297b5b534a276151d517916fa10585a028",
+      "0/p": "7a9bfcf5eba7b57c109384d43643a243ba58464e14889e2b5d2823a8ccee4d01",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "f90f4a2a7ac16a832698dc6c9daa2f85a0b6a4bb700fb45eca8636c781a5a108",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 61380,
+      "skew": 1.55049039818e-14,
+      "volume": 194.32
+    },
+    "residual_max": {
+      "Ux": 1.29029530624e-07,
+      "Uy": 1.2709177071e-07,
+      "Uz": 1.27474611691e-06,
+      "epsilon": 7.65750553935e-06,
+      "k": 1.59373715578e-06,
+      "p": 3.99658130819e-05
+    },
+    "sample_sha256": "cef4395221a1a75b1041948c2c37cc4a407eb39d2f5835c751c76c12511b7eb9",
+    "seconds": 115.208
+  },
+  "empty_0": {
+    "500": {
+      "min_epsilon": 0.00113277440956,
+      "min_k": 0.0325098411279,
+      "qin": 119.73197615662026,
+      "qout": 119.73197688154085
+    },
+    "600": {
+      "min_epsilon": 0.00113277516756,
+      "min_k": 0.0325098192071,
+      "qin": 119.73197615662026,
+      "qout": 119.73197562335034
+    },
+    "inputs": {
+      "0/U": "f18aa6c48867b2bcff40eae79b1315ef90252155721a69406bd23e4ffebd0bc4",
+      "0/epsilon": "e297f29e4f17e6a9cd3ef2ab3c163ebebd7ecbbdf5da660de623e96c9772697d",
+      "0/k": "5784ef3c18427a4daa5c45b5b48d11c3b9490ad02b27b8dbe95bee2578089e74",
+      "0/nut": "c574871c9cd746365d745e2627ba04a4f8813406cb0489baa2ee3289ce92b2b0",
+      "0/p": "3365a0e5c91cd690c349aa106eec8caad374fc6ffc8a1d6df9ed85fcf2d5ecb4",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "84dae3470b693ef500b3d35365f2c0d6be0d4996de9a1873db91d8a5a6ac99e4",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 64152,
+      "skew": 1.33093061201e-14,
+      "volume": 194.4
+    },
+    "residual_max": {
+      "Ux": 4.85694280605e-07,
+      "Uy": 0.000200646280953,
+      "Uz": 1.53793900784e-05,
+      "epsilon": 1.51307909327e-06,
+      "k": 1.08047442231e-05,
+      "p": 0.000269484633103
+    },
+    "sample_sha256": "456ac56a6bdb06c9c415eeb00b3902196da85bf275eefafc52946aa019b87137",
+    "seconds": 133.137
+  },
+  "empty_22.5": {
+    "500": {
+      "min_epsilon": 0.00113359895929,
+      "min_k": 0.0325074010754,
+      "qin": 156.43736575766226,
+      "qout": 156.43736569934146
+    },
+    "600": {
+      "min_epsilon": 0.00113359900053,
+      "min_k": 0.0325074036063,
+      "qin": 156.43736575766226,
+      "qout": 156.43736571207998
+    },
+    "inputs": {
+      "0/U": "a83dd7f56d56e1020a00bb751e8f77f281bd4f7713b6c9ff541d9123d230c34d",
+      "0/epsilon": "b24602bc7f3105f4664ee3483606ca2ecd3319e601f8411859db3fb613d94bae",
+      "0/k": "07a2bf45aa0433be899c85383501f0b3fa9e252f4f057326469e18f61a2a0bff",
+      "0/nut": "d96f8d12219e8610f6eb9ffdf86dce469621afdcf43347aa4d74708e2019d04e",
+      "0/p": "d2d7ff0236209cee493b96c47bc2ea0a3575e61c1caba23da8c45913cb268fd2",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "d1d38220b483d2a08d01263477dab58d7e2c2ae8b72bf8d869038f72b0819104",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 64152,
+      "skew": 1.33093061201e-14,
+      "volume": 194.4
+    },
+    "residual_max": {
+      "Ux": 4.25430035373e-08,
+      "Uy": 4.91089916927e-08,
+      "Uz": 1.4530335361e-06,
+      "epsilon": 1.8282842491e-07,
+      "k": 1.31615978329e-06,
+      "p": 1.95952167657e-05
+    },
+    "sample_sha256": "ca5172da59ce847915f9a91cfb5385605b35eec0c02cc1e0626b31e797e8d99a",
+    "seconds": 130.669
+  },
+  "empty_45": {
+    "500": {
+      "min_epsilon": 0.00113478541589,
+      "min_k": 0.0324925937576,
+      "qin": 169.32658453044027,
+      "qout": 169.32658451025037
+    },
+    "600": {
+      "min_epsilon": 0.00113478541589,
+      "min_k": 0.0324925952217,
+      "qin": 169.32658453044027,
+      "qout": 169.32658451023454
+    },
+    "inputs": {
+      "0/U": "3a9e03f6f0da0ffcdebac5ba7ba6982276d56bae746948c73e04eb510c7c1604",
+      "0/epsilon": "b24602bc7f3105f4664ee3483606ca2ecd3319e601f8411859db3fb613d94bae",
+      "0/k": "07a2bf45aa0433be899c85383501f0b3fa9e252f4f057326469e18f61a2a0bff",
+      "0/nut": "d96f8d12219e8610f6eb9ffdf86dce469621afdcf43347aa4d74708e2019d04e",
+      "0/p": "d2d7ff0236209cee493b96c47bc2ea0a3575e61c1caba23da8c45913cb268fd2",
+      "constant/transportProperties": "a201be029fe418578bb3d3a33994a061de6d66574752816c58fbb2be333fcc1b",
+      "constant/turbulenceProperties": "83d2b72fe2156e53dad65b0c10c789121316ce5ae4c057dc41e3e7cf4156794b",
+      "system/blockMeshDict": "d1d38220b483d2a08d01263477dab58d7e2c2ae8b72bf8d869038f72b0819104",
+      "system/controlDict": "4e0edbf33f510442c088d0b2992f9aa7cd2f375370df8ee09e68d85a7ac5fe5a",
+      "system/fvSchemes": "eb0969a16cbfb111e869d6650528b027943785463a425907e4238c1245217da4",
+      "system/fvSolution": "09ba6e778815a5c55a4ce5638a81c270fdb0d94edbe7c9fb541b49ce6089dbed"
+    },
+    "mesh": {
+      "aspect": 60.706273259,
+      "cells": 64152,
+      "skew": 1.33093061201e-14,
+      "volume": 194.4
+    },
+    "residual_max": {
+      "Ux": 7.22245238648e-09,
+      "Uy": 7.28932179595e-09,
+      "Uz": 2.36456925554e-07,
+      "epsilon": 1.31217654826e-08,
+      "k": 3.67768456063e-07,
+      "p": 4.52109202288e-06
+    },
+    "sample_sha256": "7889f3a78d2875c982a8ea209848c93cbe207e29840a14fd134d530219e150c1",
+    "seconds": 131.87
+  }
+}
