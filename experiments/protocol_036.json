@@ -1,0 +1,18 @@
+{
+  "base": "2394353e5cd825e6fd53e24d5707f9e2a2227576",
+  "inlet": "stress18",
+  "reference": "sym84",
+  "runs": {
+    "sym52": [0.52, "symmetryPlane"],
+    "sym84": [0.84, "symmetryPlane"],
+    "sym116": [1.16, "symmetryPlane"],
+    "wall52": [0.52, "wall"],
+    "wall84": [0.84, "wall"],
+    "wall116": [1.16, "wall"]
+  },
+  "outlet_m": 1.64,
+  "dx_m": 0.04,
+  "fixed_fetch_m": 0.84,
+  "stations_m": [-0.32, 0, 0.32],
+  "gates": "experiments/protocol.json"
+}
