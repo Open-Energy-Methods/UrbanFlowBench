@@ -1,4 +1,4 @@
-# UrbanFlowBench master plan v0.3.7
+# UrbanFlowBench · path to v1.0
 
 This is the working roadmap for the repository. Plan versions and software milestones are separate.
 
@@ -15,46 +15,27 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.5 | Match the three incident-profile stations and separate spatial development from averaging effects. | [Comparison complete](RESULTS_035.md). Averaging leaves the turbulence deficit unresolved. |
 | v0.3.6 | Cross three inlet distances with two upper boundaries and compare profiles at equal distance from the inlet. | [Six solves complete](RESULTS_036.md). None passed all checks. |
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
-| v0.4 | Score Case C without retuning. Include poor predictions and a reproducible technical note. | Pending |
-| v0.5 | Evaluate Case D by instrument and direction. Report inflow, measurement, mesh and model uncertainty separately. | Pending |
-| v0.6–v0.7 | Compare two interventions at adverse directions, then add a directional wind climate for annual screening. | Conditional on transfer results |
-| v0.8–v1.0 | Separate pressure benchmark, ventilation, solar and thermal screening, then an integrated report. | Deferred |
+| v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
-Case A is **80 mm wide, 80 mm deep and 160 mm high**. A single block spans 1 × 1 × 2 in width, depth and height units. The [reference STL](../results/caseA.stl) and the fitted block mesh share the verified coordinates. The archived [Case A note](CASE_A.md) documents repeated points.
+## What counts as finished
 
-Each milestone includes a short technical note, exact commands, limitations and a decision. A failed gate stays visible and blocks dependent claims. Timing estimates for a laptop remain open until runs on that machine.
+v1.0 is a reproducible pedestrian wind benchmark. A reader must be able to trace a reported result to its inputs, rerun the analysis, identify the failures and understand which conclusions survive. Successful prediction is a separate question.
 
-## Decision after the fixed matrix
+Case A (80 × 80 × 160 mm) exposed excessive wake reversal, sensitivity to numerics and persistent approach-flow drift. The [four closures](RESULTS_031.md) produced no qualified winner. [Local wall corrections](RESULTS_037.md) did not resolve the turbulence deficit. The best possible constant k still misses the measured extremes by 24.60% against the original 20% limit. Close Case A here. Retain the original measured-profile standard k–ε baseline as a fixed reference for exploratory transfer. Its known failures continue to block predictive use. No new inlet tuning or retroactive threshold changes.
 
-The [v0.2.1 protocol](PROTOCOL_021.md) stops the present search after six solves or three working days, whichever comes first. The six solves are complete. Further roughness tuning against these observations would compromise interpretation.
+## Remaining work and stopping rules
 
-The [paired building study](RESULTS_03.md) found persistent excess reverse flow. The [four-model comparison](RESULTS_031.md) reproduced the sign error in the three passing pairs and resolved the [Reynolds-number convention](CASE_A.md#reynolds-number-and-probe-height). The occupied minus empty difference measures sensitivity but cannot remove the effect of incoming turbulence on the wake.
+Working days are planning caps, not elapsed-time promises. Stop each study at its fixed matrix or time cap, whichever comes first. Archive partial results and explicit blockers. Move nonessential refinements to the backlog. A missing deliverable stays marked incomplete. A failed scientific test counts as a result. Each stage ends with a technical note, exact commands, limitations and a decision.
 
-The [SST diagnostics](RESULTS_032.md) showed that a numerically settled solution can still predict the wrong flow direction. Keep first-order upwind as a diagnostic only. End this matrix here.
+| Stage | Budget | Deliverable and exit condition |
+|---|---:|---|
+| v0.3.8 | 1 day | Record this decision and freeze [Case C](PROTOCOL_04.md). |
+| v0.4 | 3–5 days | Nine block arrays and three controls. Report all attempts, directional maps, paired centre-height changes and scalar-speed limitations. |
+| v0.5 | 4–6 days | Case D district. Verify STL scale, coordinate frame and instruments. Freeze the affordable direction set before scoring. Report each instrument separately, including missing data. |
+| v0.6 | 2–3 days | Screen canopy, windbreak and podium or setback against a common baseline at up to three adverse directions. Check new hotspots and describe differences as scenarios only. |
+| v0.7 | 3–4 days | Implement a documented comfort criterion and joint speed–direction weighting. Test on a known distribution. Withhold annual estimates without adequate wind coverage, climate and predictive evidence. |
+| v0.8 | 2–3 days | Separate mesh, closure, inflow, measurement and climate uncertainty. Record unquantified sources and assess whether any ranking survives. |
+| v0.9 | 3–5 days | Interactive viewer and engineering report reading the same results. Show units, sample counts, failed checks and download links. |
+| v1.0 | 2–3 days | Clean-checkout replay, manuscript, release manifest, licence and attribution audit, tagged release and archival DOI. Verify public links before calling the release archived. |
 
-The [incident stress study](RESULTS_033.md) found that changing dissipation and roughness did not preserve the approach flow. End this inlet matrix. Separate station profiles, floor layout and an independent turbulence length scale would help isolate the upstream conditions. Until then retain the experimental reconstruction limits and keep predictive use blocked. Cases C and D stay reserved.
-
-The [transport audit](RESULTS_034.md) rules out exact parallel preservation of the observed stress under the assumed boundaries. The [three-station study](RESULTS_035.md) shows that the simulated mean can closely match the centre while the flow develops substantially. Keep the existing gates. Seek separate experimental profiles and the turbulence averaging procedure before assessing measured spatial development.
-
-The [distance and ceiling study](RESULTS_036.md) showed that matching the distance from the inlet nearly eliminated the difference between the simulated profiles for the same top condition. Moving the inlet traded errors at different heights. Close this matrix and keep transfer on hold.
-
-The [neutral-layer comparison](RESULTS_037.md) found that a strictly constant k profile cannot meet the measured range under the existing threshold. Retain the analytical control and the failed screens. Further work needs a defensible height-varying profile and separate evidence on upstream development.
-
-## Before the first production simulation
-
-1. Reproduce the measurement audit. Inspect the original measurement diagrams and confirm the coordinate mapping. Record the solver distribution, version, operating system and memory available.
-2. Retain the completed tutorial and pilot as baseline checks. Measure cost again on the target machine and keep pilot and production runs separate.
-3. Commit profile heights, drift limits, normalization, residual limits, monitor windows, mass imbalance limits and mesh acceptance rules before production. An unresolved drift failure blocks predictive claims. Report pilot failures.
-4. Check empty-domain profiles upstream, at the future building and downstream. Test mean velocity, k and the appropriate dissipation variable for each model against its prescribed inlet. Separately compare the incoming velocity and turbulence with measured approach profiles.
-
-## Selection and transfer
-
-- Case A. Compare standard, realizable and RNG k-epsilon with k-omega SST, subject to compatible inlet and ground treatment. Use the exploratory grid and model comparisons to design a fresh qualification run and refinement check. Report localized changes at the wake, roof and near-ground probes.
-- Proposed ranking. Use location-weighted mean absolute error in signed U divided by measured approach speed at building height. Show wake and side-region errors separately. Also report V, W and k. Case A results are already known. Freeze the ranking and tie policy before new runs and disclose that prior evidence. Selection differs from fitting model coefficients.
-- Freeze the chosen closure, numerical schemes, meshing rules, inlet construction and scoring protocol in a tagged commit before evaluating C. Match each case's measured inflow and geometry. Log any later changes and retain the original scores.
-- Case C. Compare like quantities at pedestrian height. Document scalar speed versus magnitude of the mean velocity vector and state any approximation. Publish the first short comparison report even if the transfer fails.
-- Case D. Extend to multiple wind directions after checking runtime. Keep E optional and leave non-isothermal J for later.
-
-## Design question
-
-Screen two layout interventions at the most adverse directions identified for the baseline. Check for new hotspots outside the target area. A limited direction study supports directional conclusions only. Annual comfort estimates require appropriate directional coverage, a joint wind speed and direction distribution and a documented criterion. Defer facade pressure, solar and thermal work until the wind comparison is reproducible.
+Only a correctness or reproducibility defect reopens a closed analysis. Keep the original result, document the correction and version the replacement. Case E, buoyancy, facade pressure, ventilation, solar and thermal work stay outside v1.0.

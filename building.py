@@ -191,6 +191,15 @@ class Mesh:
             > 1e-8
         ):
             raise ValueError("Unexpected mesh or volume")
+        self.verify_addressing(path)
+        return {
+            "cells": len(self.cells),
+            "volume": vol,
+            "aspect": metric("Max aspect ratio"),
+            "skew": metric("Max skewness"),
+        }
+
+    def verify_addressing(self, path):
         root = path / "constant/polyMesh"
 
         def lines(key):
@@ -231,12 +240,6 @@ class Mesh:
         for (x, y, z), ids in zip(self.cells, corners, strict=True):
             if {pts[i] for i in ids} != {(x + a, y + b, z + c) for a, b, c in VERTS}:
                 raise ValueError("Cell coordinate mismatch")
-        return {
-            "cells": len(self.cells),
-            "volume": vol,
-            "aspect": metric("Max aspect ratio"),
-            "skew": metric("Max skewness"),
-        }
 
     def setup(self, path, kind):
         values = [inlet(kind, h) for h in self.centres[2]]

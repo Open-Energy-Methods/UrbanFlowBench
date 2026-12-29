@@ -1,6 +1,8 @@
 # UrbanFlowBench
 
-Can a steady RANS model selected on one isolated building predict pedestrian wind speeds among neighbouring buildings?
+How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
+
+**v0.3.8 · Case A closed.** The [fixed Case C method](docs/PROTOCOL_04.md) carries forward the standard k–ε baseline for exploratory comparison. The [release plan](docs/PLAN.md) defines the stopping rules through v1.0.
 
 **v0.3.7 · The wall correction worked locally. None of seven runs reproduced the approach flow within all limits.** For the measured inlet, the maximum turbulent kinetic energy error rose from 32.86% to 33.90% after both corrections. The tunnel measurements also rule out any strictly constant k profile at the 20% limit. Even the best constant would miss by 24.60% at the extremes.
 
@@ -12,7 +14,7 @@ The [inlet distance and ceiling tests](docs/RESULTS_036.md) showed that much of 
 
 The [inlet study](docs/RESULTS_033.md) found persistent turbulence errors. The [transport audit](docs/RESULTS_034.md) showed why the approach flow changes downstream. The [three-station comparison](docs/RESULTS_035.md) showed how averaging can hide that development.
 
-The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. Model selection and independent evaluation on C and D remain on hold.
+The [previous SST study](docs/RESULTS_032.md) found that a numerically settled solution still predicted the wrong wake direction. No model qualified for predictive use.
 
 Previous studies cover the [pilot](docs/PILOT.md), [3D inlet checks](docs/RESULTS_02.md), [grid and dissipation study](docs/RESULTS_021.md), [12-run building and inlet comparison](docs/RESULTS_03.md) and [four-model wake study](docs/RESULTS_031.md).
 
@@ -24,7 +26,7 @@ At 10 mm above the tunnel floor the streamwise flow reverses at some points down
 
 | Case | Measurements included | Role |
 |---|---|---|
-| [A · isolated block](docs/CASE_A.md) | 24 approach heights and 186 spatial readings at 181 locations. The k check covers all 210 rows. | Model selection |
+| [A · isolated block](docs/CASE_A.md) | 24 approach heights and 186 spatial readings at 181 locations. The k check covers all 210 rows. | Closure comparison complete |
 | [C · 3 × 3 blocks](results/coverage.json) | 1,080 scalar readings over three centre heights and three directions | Reserved for evaluation |
 | [D · urban high-rise](results/coverage.json) | 33 hot-wire records and 198 thermistor readings after missing-value masking | Reserved for evaluation |
 

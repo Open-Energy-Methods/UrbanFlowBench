@@ -1,0 +1,17 @@
+{
+  "angles_deg": [0, 22.5, 45],
+  "layouts": ["0D", "1D", "2D", "empty"],
+  "xy_edges_m": [-4.5, -0.5, -0.3, -0.1, 0.1, 0.3, 0.5, 4.5],
+  "xy_cells": [12, 6, 6, 6, 6, 6, 12],
+  "halo_expansion": 25,
+  "z_edges_m": [0, 0.2, 0.4, 2.4],
+  "z_cells": [8, 5, 9],
+  "z_grading": [2, 1, 14],
+  "steps": 600,
+  "write_interval": 100,
+  "window": 50,
+  "max_residual": 0.001,
+  "max_flux_error": 0.00001,
+  "max_probe_change": 0.01,
+  "reference_m_s": 2.434
+}
