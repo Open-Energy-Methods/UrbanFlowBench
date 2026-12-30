@@ -73,6 +73,11 @@ def axis(edges, counts, ratios):
             splits = [a + sum(lengths[:i]) for i in range(len(lengths))] + [b]
             result.extend(axis(splits, sizes, grades)[:-1])
             continue
+        if n == 1 and r == 1:
+            result.append(a)
+            continue
+        if n < 2:
+            raise ValueError("A graded band needs at least two cells")
         step = r ** (1 / (n - 1))
         widths = [step**i for i in range(n)]
         for i in range(n):
