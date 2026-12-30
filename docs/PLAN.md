@@ -17,7 +17,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
-**Current status.** [v0.5 complete](RESULTS_05.md). All three district runs and two empty controls passed their numerical checks. The 0° empty control failed its residual limit. Inflow drift and instrument differences remain open limitations. Proceed to v0.6 without retuning the baseline.
+**Current status.** [v0.6 complete](RESULTS_06.md). Eight runs passed the numerical checks. No intervention passed every directional criterion. Close this comparison and proceed to v0.7 without tuning the geometry or the thresholds.
 
 ## What counts as finished
 
@@ -34,7 +34,7 @@ Working days are planning caps, not elapsed-time promises. Stop each study at it
 | v0.3.8 | 1 day | Record this decision and freeze [Case C](PROTOCOL_04.md). |
 | v0.4 | 3–5 days | [Complete](RESULTS_04.md). Nine block arrays and three controls, directional maps, paired centre-height changes and scalar-speed limitations. |
 | v0.5 | 4–6 days | [Complete](RESULTS_05.md). Three district angles and three empty controls, 198 thermistor readings, 33 split-fibre records and a separate VTK sampling check. |
-| v0.6 | 2–3 days | Screen canopy, windbreak and podium or setback against a common baseline at up to three adverse directions. Check new hotspots and describe differences as scenarios only. |
+| v0.6 | 2–3 days | [Complete](RESULTS_06.md). Three interventions, two directions and matched baselines. All 396 paired changes and hotspot checks are archived. |
 | v0.7 | 3–4 days | Implement a documented comfort criterion and joint speed–direction weighting. Test on a known distribution. Withhold annual estimates without adequate wind coverage, climate and predictive evidence. |
 | v0.8 | 2–3 days | Separate mesh, closure, inflow, measurement and climate uncertainty. Record unquantified sources and assess whether any ranking survives. |
 | v0.9 | 3–5 days | Interactive viewer and engineering report reading the same results. Show units, sample counts, failed checks and download links. |

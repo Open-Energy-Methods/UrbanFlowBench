@@ -2,6 +2,18 @@
 
 How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
 
+**v0.6 · Can a sheltered frontage shift wind exposure elsewhere?** The modelled podium reduced mean speed at four target probes by 28.8% and 33.1% for the two wind directions. Elsewhere, 14 of 62 locations per angle exceeded the study’s limit on local increases. None of the three interventions met every screening criterion.
+
+[Intervention results](docs/RESULTS_06.md) · [Frozen protocol](docs/PROTOCOL_06.md) · [Reproduction](docs/REPRODUCE_06.md) · [Roadmap to v1.0](docs/PLAN.md)
+
+![Canopy, windbreak and podium speed changes at two angles. Rings indicate a new hotspot or excessive local increase outside the target.](results/interventions/changes.svg)
+
+All eight OpenFOAM runs passed the numerical checks. The interventions are hypothetical. The two directions and coarse mesh support an exploratory comparison only.
+
+**Next is v0.7.** Test wind-climate weighting and comfort calculations on known distributions. Annual estimates require adequate directional coverage, climate data and predictive evidence.
+
+## Case D · tower in a low-rise district
+
 **v0.5 · Case D complete.** In a wind-tunnel district with a tower and 82 low buildings, the model reproduced the streamwise flow direction at **28 of 33** split-fibre locations. It underestimated mean thermistor speed at all three angles. All three district runs and two of three empty controls passed their numerical checks.
 
 [District results](docs/RESULTS_05.md) · [Frozen method](docs/PROTOCOL_05.md) · [Reproduction](docs/REPRODUCE_05.md) · [Roadmap to v1.0](docs/PLAN.md)
@@ -9,8 +21,6 @@ How well does a steady RANS baseline studied on an isolated building reproduce p
 ![Pedestrian speed around the high-rise at three wind angles, with tunnel and CFD results and signed differences](results/district/speeds.svg)
 
 At 45° the model and thermistor identified the same fastest sampled location. The measured scalar speed was 6.366 m/s and the magnitude of the mean CFD velocity was 5.584 m/s. The [instrument comparison](docs/RESULTS_05.md#where-the-instruments-overlap) shows why the distinction matters. Inlet drift, coarse resolution and measurement differences limit predictive use.
-
-**Next is v0.6.** Compare three geometry changes at selected wind directions and check for new hotspots. Keep the results exploratory.
 
 ## Case C · building arrays
 
@@ -77,6 +87,8 @@ python array_report.py
 python array_plot.py
 python district_report.py
 python district_plot.py
+python intervention_report.py
+python intervention_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

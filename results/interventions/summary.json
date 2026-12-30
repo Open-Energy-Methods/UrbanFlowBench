@@ -1,0 +1,339 @@
+{
+  "baseline_shift": {
+    "22.5": {
+      "max_abs": 0.04843937344466176,
+      "max_abs_id": 7,
+      "mean_abs": 0.016164751741139807,
+      "target_mean_change": 0.009952519342300015
+    },
+    "45": {
+      "max_abs": 0.098271345153498,
+      "max_abs_id": 77,
+      "mean_abs": 0.018020262635134118,
+      "target_mean_change": 0.026121325813325824
+    }
+  },
+  "both_angles": {
+    "canopy": false,
+    "podium": false,
+    "windbreak": false
+  },
+  "numerical": {
+    "baseline_22.5": {
+      "failed": [],
+      "flux_error": 5.496089272957596e-09,
+      "k_change": 3.61503353993487e-05,
+      "passed": true,
+      "residual": 3.79072321351e-05,
+      "velocity_change": 4.8531778177164545e-05
+    },
+    "baseline_45": {
+      "failed": [],
+      "flux_error": 2.693280292813119e-09,
+      "k_change": 2.871517746969107e-05,
+      "passed": true,
+      "residual": 1.59314127672e-05,
+      "velocity_change": 6.328906296166122e-05
+    },
+    "canopy_22.5": {
+      "failed": [],
+      "flux_error": 7.768858076823768e-09,
+      "k_change": 2.1660642821355877e-05,
+      "passed": true,
+      "residual": 3.57023551258e-05,
+      "velocity_change": 7.159224260381807e-05
+    },
+    "canopy_45": {
+      "failed": [],
+      "flux_error": 1.1813750732367237e-08,
+      "k_change": 3.4231005965266304e-05,
+      "passed": true,
+      "residual": 2.36147186113e-05,
+      "velocity_change": 6.732685448148211e-05
+    },
+    "podium_22.5": {
+      "failed": [],
+      "flux_error": 7.729883187871973e-09,
+      "k_change": 5.9718910890189826e-06,
+      "passed": true,
+      "residual": 3.23720618569e-05,
+      "velocity_change": 2.753269576137088e-05
+    },
+    "podium_45": {
+      "failed": [],
+      "flux_error": 3.825634088259071e-09,
+      "k_change": 1.2972947386143978e-05,
+      "passed": true,
+      "residual": 1.61763933855e-05,
+      "velocity_change": 2.4986113000555386e-05
+    },
+    "windbreak_22.5": {
+      "failed": [],
+      "flux_error": 8.702838924428394e-09,
+      "k_change": 2.661413110321629e-05,
+      "passed": true,
+      "residual": 3.85092458325e-05,
+      "velocity_change": 4.500181501070988e-05
+    },
+    "windbreak_45": {
+      "failed": [],
+      "flux_error": 2.9290213449535066e-09,
+      "k_change": 4.1891000537791555e-05,
+      "passed": true,
+      "residual": 1.72784433108e-05,
+      "velocity_change": 0.00011780059418976486
+    }
+  },
+  "pairs": {
+    "canopy_22.5": {
+      "criteria": {
+        "new_hotspots": true,
+        "numerical": true,
+        "outside_rise": false,
+        "target_mean": false,
+        "target_peak": false
+      },
+      "excess_rise_ids": [
+        56,
+        65,
+        66,
+        67,
+        68
+      ],
+      "largest_change_id": 68,
+      "largest_outside_change": 0.6069022925339222,
+      "mean_reduction": -0.02471119321270035,
+      "new_hotspot_ids": [],
+      "outside_after": {
+        "mean": 1.9248110491647714,
+        "peak": 4.872257096936686,
+        "peak_id": 51
+      },
+      "outside_before": {
+        "mean": 1.9205861563038182,
+        "peak": 4.878097947061705,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 4.764404515594771,
+        "peak": 5.56328089110176,
+        "peak_id": 35
+      },
+      "target_before": {
+        "mean": 4.649509585873938,
+        "peak": 5.473911993265122,
+        "peak_id": 35
+      }
+    },
+    "canopy_45": {
+      "criteria": {
+        "new_hotspots": false,
+        "numerical": true,
+        "outside_rise": true,
+        "target_mean": false,
+        "target_peak": true
+      },
+      "excess_rise_ids": [],
+      "largest_change_id": 48,
+      "largest_outside_change": 0.37962825239625075,
+      "mean_reduction": 0.05290709321459843,
+      "new_hotspot_ids": [
+        59
+      ],
+      "outside_after": {
+        "mean": 2.2945919486125534,
+        "peak": 5.582088207183949,
+        "peak_id": 51
+      },
+      "outside_before": {
+        "mean": 2.273153600533684,
+        "peak": 5.5881520901242245,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 4.522317792804777,
+        "peak": 5.089246702191133,
+        "peak_id": 31
+      },
+      "target_before": {
+        "mean": 4.774946323011025,
+        "peak": 5.619055512073548,
+        "peak_id": 35
+      }
+    },
+    "podium_22.5": {
+      "criteria": {
+        "new_hotspots": true,
+        "numerical": true,
+        "outside_rise": false,
+        "target_mean": true,
+        "target_peak": true
+      },
+      "excess_rise_ids": [
+        7,
+        8,
+        11,
+        12,
+        15,
+        22,
+        52,
+        58,
+        59,
+        63,
+        68,
+        69,
+        72,
+        77
+      ],
+      "largest_change_id": 58,
+      "largest_outside_change": 2.499849204580036,
+      "mean_reduction": 0.2883148018275996,
+      "new_hotspot_ids": [],
+      "outside_after": {
+        "mean": 1.8670460371210909,
+        "peak": 3.8035950999062984,
+        "peak_id": 59
+      },
+      "outside_before": {
+        "mean": 1.9205861563038182,
+        "peak": 4.878097947061705,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 3.3089871510271687,
+        "peak": 3.9229127214171338,
+        "peak_id": 31
+      },
+      "target_before": {
+        "mean": 4.649509585873938,
+        "peak": 5.473911993265122,
+        "peak_id": 35
+      }
+    },
+    "podium_45": {
+      "criteria": {
+        "new_hotspots": true,
+        "numerical": true,
+        "outside_rise": false,
+        "target_mean": true,
+        "target_peak": true
+      },
+      "excess_rise_ids": [
+        7,
+        8,
+        15,
+        17,
+        48,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        63,
+        72,
+        77
+      ],
+      "largest_change_id": 57,
+      "largest_outside_change": 1.9316171243573623,
+      "mean_reduction": 0.33059335933543627,
+      "new_hotspot_ids": [],
+      "outside_after": {
+        "mean": 2.2798526348466894,
+        "peak": 4.7757239138529375,
+        "peak_id": 59
+      },
+      "outside_before": {
+        "mean": 2.273153600533684,
+        "peak": 5.5881520901242245,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 3.196380777440421,
+        "peak": 3.993504798686626,
+        "peak_id": 31
+      },
+      "target_before": {
+        "mean": 4.774946323011025,
+        "peak": 5.619055512073548,
+        "peak_id": 35
+      }
+    },
+    "windbreak_22.5": {
+      "criteria": {
+        "new_hotspots": true,
+        "numerical": true,
+        "outside_rise": false,
+        "target_mean": false,
+        "target_peak": true
+      },
+      "excess_rise_ids": [
+        7
+      ],
+      "largest_change_id": 7,
+      "largest_outside_change": 0.4758762800617202,
+      "mean_reduction": 0.0543746574805538,
+      "new_hotspot_ids": [],
+      "outside_after": {
+        "mean": 1.9164609826736079,
+        "peak": 4.872995702067601,
+        "peak_id": 51
+      },
+      "outside_before": {
+        "mean": 1.9205861563038182,
+        "peak": 4.878097947061705,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 4.396694094689491,
+        "peak": 5.469394900486144,
+        "peak_id": 35
+      },
+      "target_before": {
+        "mean": 4.649509585873938,
+        "peak": 5.473911993265122,
+        "peak_id": 35
+      }
+    },
+    "windbreak_45": {
+      "criteria": {
+        "new_hotspots": true,
+        "numerical": true,
+        "outside_rise": true,
+        "target_mean": false,
+        "target_peak": true
+      },
+      "excess_rise_ids": [],
+      "largest_change_id": 7,
+      "largest_outside_change": 0.3826547327859786,
+      "mean_reduction": 0.07099794521016212,
+      "new_hotspot_ids": [],
+      "outside_after": {
+        "mean": 2.266599153580988,
+        "peak": 5.583729523055244,
+        "peak_id": 51
+      },
+      "outside_before": {
+        "mean": 2.273153600533684,
+        "peak": 5.5881520901242245,
+        "peak_id": 51
+      },
+      "passed": false,
+      "target_after": {
+        "mean": 4.435934945588423,
+        "peak": 5.52400031848087,
+        "peak_id": 35
+      },
+      "target_before": {
+        "mean": 4.774946323011025,
+        "peak": 5.619055512073548,
+        "peak_id": 35
+      }
+    }
+  }
+}

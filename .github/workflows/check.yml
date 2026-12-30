@@ -77,3 +77,8 @@ jobs:
           python district_report.py
           python district_plot.py
           git diff --exit-code -- results/district/
+      - name: Recompute matched intervention screens and hotspot maps
+        run: |
+          python intervention_report.py
+          python intervention_plot.py
+          git diff --exit-code -- results/interventions/

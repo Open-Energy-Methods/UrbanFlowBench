@@ -1,0 +1,42 @@
+{
+  "baseline_22.5": {
+    "max_k_difference_m2_s2": 3.7134499999424975e-06,
+    "max_velocity_difference_m_s": 2.9685465991445976e-06,
+    "points": 66
+  },
+  "baseline_45": {
+    "max_k_difference_m2_s2": 1.7292200000795788e-06,
+    "max_velocity_difference_m_s": 4.154298566243419e-06,
+    "points": 66
+  },
+  "canopy_22.5": {
+    "max_k_difference_m2_s2": 2.745299999773465e-06,
+    "max_velocity_difference_m_s": 3.420419948856935e-06,
+    "points": 66
+  },
+  "canopy_45": {
+    "max_k_difference_m2_s2": 2.100989999753722e-06,
+    "max_velocity_difference_m_s": 3.513700623191299e-06,
+    "points": 66
+  },
+  "podium_22.5": {
+    "max_k_difference_m2_s2": 1.2385029999339991e-06,
+    "max_velocity_difference_m_s": 3.0209130120521043e-06,
+    "points": 66
+  },
+  "podium_45": {
+    "max_k_difference_m2_s2": 1.405239999918706e-06,
+    "max_velocity_difference_m_s": 2.476929631992021e-06,
+    "points": 66
+  },
+  "windbreak_22.5": {
+    "max_k_difference_m2_s2": 1.6040990000742994e-06,
+    "max_velocity_difference_m_s": 3.852357208640286e-06,
+    "points": 66
+  },
+  "windbreak_45": {
+    "max_k_difference_m2_s2": 1.7231220000857306e-06,
+    "max_velocity_difference_m_s": 2.9497319009913767e-06,
+    "points": 66
+  }
+}
