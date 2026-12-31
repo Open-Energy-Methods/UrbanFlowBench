@@ -1,0 +1,50 @@
+{
+  "climate": "synthetic",
+  "total_hours": 1000,
+  "strict_threshold_m_s": 5,
+  "complete_fixtures": [
+    {
+      "fast_hours_22_5": 10,
+      "fast_hours_45": 110,
+      "exceed_hours": 10,
+      "percent": 1.0,
+      "fixture_grade": "A"
+    },
+    {
+      "fast_hours_22_5": 60,
+      "fast_hours_45": 60,
+      "exceed_hours": 60,
+      "percent": 6.0,
+      "fixture_grade": "C"
+    },
+    {
+      "fast_hours_22_5": 110,
+      "fast_hours_45": 10,
+      "exceed_hours": 110,
+      "percent": 11.0,
+      "fixture_grade": "D"
+    }
+  ],
+  "coverage": {
+    "fast_hours_22_5": 60,
+    "directional_factors": 528,
+    "layout_probe_pairs": 264,
+    "angles_deg": [
+      22.5,
+      45
+    ],
+    "calm_hours": 60,
+    "resolved_wind_hours": 240,
+    "unresolved_hours": 700,
+    "bound_width_percentage_points": 70.0
+  },
+  "annual_estimate": null,
+  "annual_grade": null,
+  "blockers": [
+    "no site wind climate or reference transfer",
+    "missing directional responses",
+    "unqualified approach flow",
+    "different pedestrian height",
+    "steady vector magnitude used as scalar speed proxy"
+  ]
+}

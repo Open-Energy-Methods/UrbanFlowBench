@@ -82,3 +82,8 @@ jobs:
           python intervention_report.py
           python intervention_plot.py
           git diff --exit-code -- results/interventions/
+      - name: Recompute synthetic wind weighting and Case D coverage
+        run: |
+          python climate_report.py
+          python climate_plot.py
+          git diff --exit-code -- results/climate/
