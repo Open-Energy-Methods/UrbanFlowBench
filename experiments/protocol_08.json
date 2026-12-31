@@ -1,0 +1,55 @@
+{
+  "source_commit": "8ccadbc48716f257575f13dd76bbfeda8fa71b69",
+  "grids": [
+    "coarse",
+    "medium",
+    "fine"
+  ],
+  "inlets": [
+    "measured",
+    "equilibrium"
+  ],
+  "closures": [
+    "kEpsilon",
+    "realizableKE",
+    "RNGkEpsilon",
+    "kOmegaSST"
+  ],
+  "regions": [
+    "all",
+    "pedestrian",
+    "wake",
+    "side",
+    "roof"
+  ],
+  "array_cases": [
+    "1D_0",
+    "1D_22.5",
+    "1D_45",
+    "2D_0",
+    "2D_22.5",
+    "2D_45"
+  ],
+  "inputs_sha256": {
+    "results/building/summary.json": "b9397a941f0d1b78a266db2f7c4f0ef98e9e1b33aa713cf088b0f64c63e24c90",
+    "results/building/coarse_equilibrium_paired.csv": "830e50d6c08b2383c41625d61a1f41e2b824dffc9e20f9975ce067248c36033b",
+    "results/building/coarse_measured_paired.csv": "7c25689e26d053e2a00f338e097d344934e7e2cb280216f62a3abc6abdd8e7c7",
+    "results/building/fine_equilibrium_paired.csv": "0ca3c566786c4c6b39329e5f1a654327445c970edee1f9eb735ee7f6abc2ca19",
+    "results/building/fine_measured_paired.csv": "61464b5c75f228d463f00654c86dfbf70237710eb645b024acd96efc709201ea",
+    "results/building/medium_equilibrium_paired.csv": "3856c621db091fe0f88a7cf4e27d9a5858ebee20f9738e1793a53a6209cf880e",
+    "results/building/medium_measured_paired.csv": "8902d329f6e3679697a2df58352aede82baa4fb6132e2ebbdb90e7d6bb3e1232",
+    "results/wake/summary.json": "9096c4ef3e564fd6e13eaab034e377fba191e6aebc7b1b17b6026026cf6645a2",
+    "results/wake/RNGkEpsilon_paired.csv": "8fddfc71fb34332f5e8aef8a8990d498961f4684155c46559fc93ecaf5e4e283",
+    "results/wake/kEpsilon_paired.csv": "fd2d414a77bed6519f69961555dfff49debc4e823a3a9e6556114f121a6dcc78",
+    "results/wake/kOmegaSST_paired.csv": "2b124eaa5cb28237a22db32b2e7ae8c0d556564eb011a946aed466a29cce268e",
+    "results/wake/realizableKE_paired.csv": "5ae732ccddb295c5d67e4c7c1c0aabc8b0661c86cd828d266477dc0d06a1f84c",
+    "results/array/changes.csv": "62da89c9cc8ad13a54a535835657cc63ba22ee662371328402fae1117df1935d",
+    "results/array/summary.json": "861c34c0ced35f251fc085c1e4ea91d2a30dca00558770a0a966aa0d09d8b311",
+    "results/district/wire.csv": "25e0a7a1ab66c3bbfc3e91af07cb1bf7c1f6470810ba7034ee16ccea58e40d48",
+    "results/interventions/summary.json": "4d93530d2340c146daa825ef62620985a1272c9bcdc915cf492b841bf8c16eb8",
+    "results/interventions/changes.csv": "beabfe6fd3715080bf2a6befc685eeaa9e93377053d963a1d711dc6030b06c52",
+    "results/interventions/baseline_shift.csv": "91511ce91f7c033457c6312656600ee6fc83e2daf6d04519c693db875e1b7b80",
+    "results/climate/coverage.csv": "46a99ca6f4deaeac229b51561305c41a1aa6040dc80bf67dd63b3e1bb822d68d",
+    "results/climate/summary.json": "cab9e4bfc82204fda8a62edc47847a0cdbe5513dc908e3960f8b7841f6955b47"
+  }
+}
