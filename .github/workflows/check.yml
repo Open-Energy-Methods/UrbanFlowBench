@@ -92,3 +92,25 @@ jobs:
           python uncertainty_report.py
           python uncertainty_plot.py
           git diff --exit-code -- results/uncertainty/
+      - name: Rebuild the portable explorer and engineering report
+        run: |
+          python viewer.py
+          git diff --exit-code -- docs/UrbanFlowBench.html docs/ENGINEERING_REPORT.md
+  viewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exercise all views and exports offline in Chrome
+        run: |
+          python -m pip install playwright==1.52.0 pypdf==5.5.0
+          python web/check_browser.py "$RUNNER_TEMP/preview"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viewer-preview
+          path: ${{ runner.temp }}/preview
+          retention-days: 7
+          if-no-files-found: warn

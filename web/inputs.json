@@ -1,0 +1,21 @@
+{
+  "commit": "95d8dcf71109b4582b0071e2b700cbfa078db1fe",
+  "files": {
+    "results/building/fine_measured_paired.csv": "61464b5c75f228d463f00654c86dfbf70237710eb645b024acd96efc709201ea",
+    "results/array/changes.csv": "62da89c9cc8ad13a54a535835657cc63ba22ee662371328402fae1117df1935d",
+    "results/district/thermistor.csv": "fe850010af8604f9ecc949759f362e0d5e91476f78ae054955013ecff7b643ed",
+    "results/interventions/changes.csv": "beabfe6fd3715080bf2a6befc685eeaa9e93377053d963a1d711dc6030b06c52",
+    "results/climate/coverage.csv": "46a99ca6f4deaeac229b51561305c41a1aa6040dc80bf67dd63b3e1bb822d68d",
+    "results/uncertainty/case_a_ranks.csv": "5e448d5ba22ea88e8d9d8fec4e47a7742378199839881d1519f90443eca98a9c",
+    "results/uncertainty/array_omissions.csv": "66755acfeb9fa9af12356503675ef992636db50b488ad39f311f3f4516f3abec",
+    "results/uncertainty/outside_margins.csv": "ad851a8f9d0f7a26de0c77fce3d7b7cd4ccc7540e4f0e1e000100600c344ecf0",
+    "results/uncertainty/target_pairs.csv": "06ac4f1a239ab0f3351b8bf9bc2ae970ddc5f3b53697c6f79720f8ea4be8283f",
+    "results/district/buildings.csv": "0c5d4c2b28e2eec32ed345a18cc5bb5341062ea35db605c3d8f2167db014858a",
+    "results/array/summary.json": "861c34c0ced35f251fc085c1e4ea91d2a30dca00558770a0a966aa0d09d8b311",
+    "results/district/summary.json": "225e071b9bec9020053a92a089dc1d4a786f39307f2e5afdcf75b4aeef4eccd5",
+    "results/interventions/summary.json": "4d93530d2340c146daa825ef62620985a1272c9bcdc915cf492b841bf8c16eb8",
+    "results/climate/summary.json": "cab9e4bfc82204fda8a62edc47847a0cdbe5513dc908e3960f8b7841f6955b47",
+    "results/uncertainty/summary.json": "38c2b0cb9a3ec53adcceec50dc6ee453fafb699bc8816d78e0f3d7f2345d7ca9",
+    "experiments/protocol_06.json": "0578b6b5d99a5884b28da9cbab7270c211adaee5686b49d4b50ddfc5c2e4442d"
+  }
+}

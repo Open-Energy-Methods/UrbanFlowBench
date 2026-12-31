@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UrbanFlowBench · Pedestrian wind</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#explorer" aria-label="UrbanFlowBench home">
+<svg width="37" height="34" viewBox="0 0 37 34" fill="none" stroke="#62e2ce" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+<path d="M3 10H20C27 10 27 3 21 3M3 17H29C37 17 36 9 31 9M3 24H20C27 24 27 31 21 31"/></svg>
+UrbanFlowBench</a><span class="version">v0.9</span>
+<nav><a href="#explorer">Explorer</a><a href="#report">Engineering report</a><a href="#data">Data &amp; sources</a></nav>
+<a class="git" href="https://github.com/Open-Energy-Methods/UrbanFlowBench">GitHub ↗</a>
+</div></header>
+<noscript><p>Enable JavaScript for the explorer. The engineering report follows below.</p></noscript>
+<main class="wrap">
+<section id="explorer" hidden>
+<div class="intro"><div><div class="eyebrow">AIJ wind tunnel benchmark &nbsp; / &nbsp; Steady RANS</div>
+<h1>Pedestrian wind explorer</h1></div>
+<button class="download" id="download"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 1v10m-5-5 5 5 5-5M2 12v4h14v-4"/></svg> Export view · CSV</button></div>
+<div class="filters card">
+<label>Study<select id="study">
+<option value="I">D · Tower interventions</option>
+<option value="D">D · District vs tunnel</option>
+<option value="C">C · Building array</option>
+<option value="A">A · Isolated building</option>
+</select></label>
+<label id="variantLabel"><span id="variantTitle">Layout</span><select id="variant"></select></label>
+<div><div class="caption">Flow angle</div><div id="angles" class="seg" role="group" aria-label="Flow angle"></div></div>
+<label>Map quantity<select id="quantity"></select></label>
+</div>
+<div class="grid">
+<section class="card plan">
+<div class="row mapTitle"><h2 id="mapTitle"></h2><span id="count"></span></div>
+<div id="map"></div>
+<div id="legend"></div>
+<div class="strip"><span id="mapNote"></span><button id="reset">Reset view</button></div>
+</section>
+<aside>
+<section class="card probe">
+<div class="row"><label for="probe">Selected probe</label><select id="probe"></select></div>
+<div id="reading" aria-live="polite"></div>
+</section>
+<section class="card results" id="metrics"></section>
+</aside>
+</div>
+<div id="context" class="context"></div>
+<details class="card" id="samples"><summary>Probe table <span id="tableCount"></span></summary>
+<div class="scroll"><table id="readings"></table></div></details>
+</section>
+<section id="report">
+<div class="reportBar"><span>Engineering report &nbsp; / &nbsp; v0.9</span><button id="print" class="download">Print / Save PDF</button></div>
+@@REPORT@@
+</section>
+<section id="data" hidden>
+<div class="intro"><div><div class="eyebrow">Traceability &nbsp; / &nbsp; v0.8 evidence</div><h1>Data &amp; sources</h1></div></div>
+<article class="card sources">
+<h2>Working offline</h2>
+<p>Choose a study and export its full probe table in the explorer. Angles describe the direction of flow from +x, towards −y for Case C and +y for Case D. Coordinates and speeds use model scale. Probe markers show samples without spatial interpolation.</p>
+<p>The following links open the exact GitHub revision used to build this file. Source files require internet access. CSV exports and report printing work offline.</p>
+<div id="files"></div>
+<h2>Attribution</h2>
+<p>Derived readings and geometry use AIJ UWE Benchmark Dataset v1 under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Case A was collected by Takeshi Ishihara and Kazuki Hibi and curated by Yoshihide Tominaga, Hideki Kikumoto and Tsubasa Okaze. Case C credits Yoshitami Nonomura and the same three curators. Case D credits Tominaga, Kikumoto and Okaze. We paired observations with simulated values, aggregated repeated Case A readings for display and computed differences.</p>
+<p><a href="https://doi.org/10.5281/zenodo.15050148">Case A deposit</a> · <a href="https://doi.org/10.5281/zenodo.15401792">Case C deposit</a> · <a href="https://doi.org/10.5281/zenodo.15402669">Case D deposit</a></p>
+<details><summary>Software licence</summary><pre>@@LICENSE@@</pre></details>
+</article></section>
+</main>
+<footer class="wrap">Exploratory benchmark &nbsp; · &nbsp; No annual comfort or safety rating &nbsp; · &nbsp; <a href="#data">AIJ data · CC BY 4.0</a></footer>
+<script id="model" type="application/json">@@MODEL@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>
