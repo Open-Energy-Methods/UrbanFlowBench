@@ -1,0 +1,22 @@
+{
+  "threshold_m_s": 5,
+  "grade_edges_percent": [2.5, 5, 10, 20],
+  "sector_count": 16,
+  "calm_hours": 60,
+  "slow_m_s": 2,
+  "fast_m_s": 4,
+  "other_sector_hours": 50,
+  "paired_angles_deg": [22.5, 45],
+  "hours_per_paired_sector": 120,
+  "fast_hours_total": 120,
+  "fast_hours_first_sector": [10, 60, 110],
+  "first_sector_gain": 1.5,
+  "other_gain": 1,
+  "expected_exceed_hours": [10, 60, 110],
+  "expected_grades": ["A", "C", "D"],
+  "coverage_fast_hours_first_sector": 60,
+  "sample_height_m": 0.005,
+  "reference_m_s": 3.833,
+  "expected_unresolved_hours": 700,
+  "total_hours": 1000
+}
