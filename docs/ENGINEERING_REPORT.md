@@ -31,7 +31,7 @@ Measure the modified layouts at the frontage and around IDs 58 and 57, where the
 
 ## 04   Isolated building · Case A
 
-On the fine grid with the measured inlet, streamwise velocity 260 mm downstream of the building centre at 10 mm height was -0.234 m/s. The two tunnel readings averaged +1.386 m/s. The calculation retained reverse flow too far downstream. Standard k–ε had the lowest overall error among the three passing closures, while RNG k–ε led at the side and roof. SST failed numerical checks. No inlet qualified for prediction.
+On the fine grid with the measured inlet, streamwise velocity 260 mm downstream of the building centre at 10 mm height was -0.234 m/s. The two tunnel readings averaged +1.3865 m/s. The calculation retained reverse flow too far downstream. Standard k–ε had the lowest overall error among the three passing closures, while RNG k–ε led at the side and roof. SST failed numerical checks. No inlet qualified for prediction.
 
 ## 05   Building array · Case C
 
@@ -52,7 +52,7 @@ The two 2D wins at oblique angles survived every single-probe omission. In the 1
 
 Across 66 readings per angle in Case D, mean absolute discrepancy ranged from 0.905 to 1.037 m/s. A thermistor measures mean scalar speed, while CFD supplies the magnitude of mean velocity. At 33 common points at 0° the two measured quantities differed by 0.676 m/s on average. The 0° empty control failed its residual check.
 
-The two intervention directions leave 700 of 1,000 synthetic hours unresolved. All 198 paired intervals overlap. No site climate, annual grade, safety assessment or construction recommendation is available.
+The three synthetic climates gave 1%, 6% and 11% exceedance above 5 m/s with identical speed and direction totals. Only the pairing changed. The two intervention directions leave 700 of 1,000 synthetic hours unresolved. All 198 paired intervals overlap. No site climate, annual grade, safety assessment or construction recommendation is available.
 
 [Case A](https://github.com/Open-Energy-Methods/UrbanFlowBench/blob/95d8dcf71109b4582b0071e2b700cbfa078db1fe/docs/RESULTS_03.md) · [Case C](https://github.com/Open-Energy-Methods/UrbanFlowBench/blob/95d8dcf71109b4582b0071e2b700cbfa078db1fe/docs/RESULTS_04.md) · [Case D](https://github.com/Open-Energy-Methods/UrbanFlowBench/blob/95d8dcf71109b4582b0071e2b700cbfa078db1fe/docs/RESULTS_05.md) · [Climate](https://github.com/Open-Energy-Methods/UrbanFlowBench/blob/95d8dcf71109b4582b0071e2b700cbfa078db1fe/docs/RESULTS_07.md) · [Data credits and CC BY 4.0](https://github.com/Open-Energy-Methods/UrbanFlowBench/blob/95d8dcf71109b4582b0071e2b700cbfa078db1fe/data/README.md)
 

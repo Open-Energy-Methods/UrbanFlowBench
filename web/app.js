@@ -181,7 +181,7 @@ function draw() {
   legend.push("≥ "+cuts.at(-1));
   byId("legend").innerHTML=legend.map((t,i)=>`<span><i style="background:${colors[i]}"></i>${t}</span>`).join("");
   byId("mapNote").textContent=(c==="I"?"Squares mark targets. ":"")+"Select a probe or use arrow keys.";
-  const [scale,cx,cy,bar]=c==="A"?[1900,0.1,-0.08,0.05]:c==="C"?[602,0,0,0.1]:[1550,0.0125,0,0.05];
+  const [scale,cx,cy,bar]=c==="A"?[1650,0.1,-0.08,0.05]:c==="C"?[602,0,0,0.1]:[1550,0.0125,0,0.05];
   const X=x=>380+(x-cx)*scale, Y=y=>220-(y-cy)*scale;
   const rect=([x0,x1,y0,y1],fill,stroke,extra="")=>
     `<rect x="${X(x0)}" y="${Y(y1)}" width="${(x1-x0)*scale}" height="${(y1-y0)*scale}" fill="${fill}" stroke="${stroke}" ${extra}/>`;
@@ -215,7 +215,7 @@ function draw() {
   const name=c==="C"?variant.value:c==="A"?"Block":"Tower";
   byId("map").innerHTML=`<svg viewBox="0 0 760 440" role="group" aria-label="Plan view of ${title}">
     <defs>
-      <pattern id="grid" width="${bar*scale/2}" height="${bar*scale/2}" x="${X(0)}" y="${Y(0)}" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" stroke="#dbe5e9" stroke-width="1.3" fill="none"/></pattern>
+      <pattern id="grid" width="${bar*scale/2}" height="${bar*scale/2}" x="${X(0)}" y="${Y(0)}" patternUnits="userSpaceOnUse"><path d="M0 55V0H55" stroke="#dbe5e9" stroke-width="1.3" fill="none"/></pattern>
       <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#7c9db1" stroke-width="2"/></pattern>
     </defs><rect width="760" height="440" fill="url(#grid)"/>${blocks}
     <text x="${X(0)}" y="${Y(0)+5}" fill="white" text-anchor="middle" font-size="16" font-weight="bold">${name}</text>

@@ -57,6 +57,8 @@ def check(page, out):
                     assert "Failed numerics" in page.inner_text("#metrics")
                 if key == "district_0":
                     assert "Control failed" in page.inner_text("#metrics")
+                if key in {"A", "1D_0", "district_0"}:
+                    page.screenshot(path=out / f"{key}.png", full_page=True)
                 seen.add(key)
     assert seen == set(expected)
     page.click("#reset")
@@ -70,6 +72,9 @@ def check(page, out):
                 "document.documentElement.scrollWidth <= window.innerWidth"
             ), (width, section)
             if section == "explorer":
+                assert page.locator(".numbers strong").evaluate_all(
+                    "nodes=>new Set(nodes.map(n=>n.getBoundingClientRect().bottom)).size===1"
+                )
                 page.screenshot(path=out / f"view-{width}.png", full_page=True)
     page.set_viewport_size({"width": 1360, "height": 920})
     page.emulate_media(media="print")
