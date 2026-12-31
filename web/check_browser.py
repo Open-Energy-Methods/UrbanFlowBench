@@ -78,6 +78,7 @@ def check(page, out):
                 page.screenshot(path=out / f"view-{width}.png", full_page=True)
     page.set_viewport_size({"width": 1360, "height": 920})
     page.emulate_media(media="print")
+    assert not page.locator("footer").is_visible()
     assert page.locator(".sheet .scroll").evaluate_all(
         "els=>els.every(e=>e.scrollWidth<=e.clientWidth+1)"
     )
