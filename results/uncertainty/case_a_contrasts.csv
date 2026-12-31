@@ -1,0 +1,11 @@
+source,first,second,n,mean_abs_m_s,max_abs_m_s,peak_x_m,peak_y_m,peak_z_m
+mesh,coarse_measured,medium_measured,181,0.04977066167,0.4037417377,-0.02,-0.05,0.1
+mesh,medium_measured,fine_measured,181,0.04056366715,0.1779536461,0,-0.07,0.01
+mesh,coarse_equilibrium,medium_equilibrium,181,0.06991303432,0.4244037795,-0.02,-0.05,0.1
+mesh,medium_equilibrium,fine_equilibrium,181,0.04431017232,0.2231997317,0,-0.07,0.01
+inflow,coarse_measured,coarse_equilibrium,181,0.2197016666,1.03153244,0.04,0,0.17
+inflow,medium_measured,medium_equilibrium,181,0.2144165114,1.039436779,0.04,0,0.17
+inflow,fine_measured,fine_equilibrium,181,0.2207699269,1.075424906,0.04,0,0.17
+closure,kEpsilon,realizableKE,181,0.1245106572,0.5821583807,0.1,-0.05,0.01
+closure,kEpsilon,RNGkEpsilon,181,0.1436437194,1.41963752,0,0,0.17
+closure,realizableKE,RNGkEpsilon,181,0.1008216646,0.8417028484,0,0,0.17

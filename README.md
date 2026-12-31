@@ -2,13 +2,25 @@
 
 How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
 
+**v0.8 · Which comparisons hold up?** The podium gave the lowest mean wind speed at the target frontage even after dropping any one probe. It also produced the largest local speed increase elsewhere at both wind angles. No layout passed every check.
+
+[Robustness results](docs/RESULTS_08.md) · [Retrospective protocol](docs/PROTOCOL_08.md) · [Reproduction](docs/RESULTS_08.md#reproduce-the-results) · [Roadmap to v1.0](docs/PLAN.md)
+
+![Probe sensitivity of target speed and maximum local increases across 62 outside locations](results/uncertainty/tradeoffs.svg)
+
+In Case C both taller-centre CFD wins survived every single-location omission. One equal-height comparison changed sign. The [Case A ranking](results/uncertainty/case_a_ranks.csv) changed by region. These findings support specific comparisons only.
+
+**Next is v0.9.** Build the interactive viewer and engineering report using the archived results.
+
+## Wind climate and comfort
+
 **v0.7 · How often would the wind exceed 5 m/s?** Three synthetic climates with the same speed and direction totals gave **1%, 6% and 11%** exceedance. The difference came from which direction carried the faster winds.
 
 [Wind weighting and coverage](docs/RESULTS_07.md) · [Frozen protocol](docs/PROTOCOL_07.md) · [Reproduction](docs/RESULTS_07.md#reproduce-the-results) · [Roadmap to v1.0](docs/PLAN.md)
 
 ![Three synthetic wind pairings and the 700 hours without a matching Case D direction](results/climate/pairing.svg)
 
-The two simulated directions leave 700 of 1,000 synthetic hours unresolved at each probe. **Annual comfort grades are withheld.** Next, v0.8 will examine which conclusions survive uncertainty in the simulations, measurements and climate.
+The two simulated directions leave 700 of 1,000 synthetic hours unresolved at each probe. **Annual comfort grades are withheld.**
 
 ## Case D · changes around the tower
 
@@ -99,6 +111,8 @@ python intervention_report.py
 python intervention_plot.py
 python climate_report.py
 python climate_plot.py
+python uncertainty_report.py
+python uncertainty_plot.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

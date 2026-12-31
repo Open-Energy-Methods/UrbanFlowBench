@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="805" viewBox="0 0 990 805" font-family="DejaVu Sans,sans-serif" fill="#122d44">
+<title>Case D paired target sensitivity and largest outside speed increases</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="32.00" y="40.00" fill="#122d44" font-size="25" font-weight="700" text-anchor="start">Which layout slows the wind at the four targets?</text>
+<text x="32.00" y="72.00" fill="#465f71" font-size="16" font-weight="400" text-anchor="start">First layout minus second in m/s. Positive values favour the second layout.</text>
+<text x="32.00" y="100.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">Squares use all four probes. Lines span the results after dropping each probe in turn.</text>
+<rect x="333.00" y="146.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="333.60" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">-0.4</text>
+<rect x="419.40" y="146.00" width="1.20" height="219.00" fill="#90a4ae"/>
+<text x="420.00" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<rect x="527.40" y="146.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="528.00" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">0.5</text>
+<rect x="635.40" y="146.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="636.00" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">1</text>
+<rect x="743.40" y="146.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="744.00" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">1.5</text>
+<rect x="851.40" y="146.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="852.00" y="137.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<text x="32.00" y="137.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="start">Paired layouts</text>
+<text x="250.00" y="137.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="start">Flow</text>
+<text x="950.00" y="137.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="end">All four</text>
+<text x="32.00" y="169.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy − Windbreak</text>
+<text x="250.00" y="169.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="445.78" y="162.00" width="103.42" height="4.00" fill="#007469"/>
+<rect x="444.78" y="157.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="548.20" y="157.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="494.43" y="159.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="169.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+0.368</text>
+<text x="32.00" y="205.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy − Windbreak</text>
+<text x="250.00" y="205.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="363.79" y="198.00" width="116.25" height="4.00" fill="#b34218"/>
+<rect x="362.79" y="193.00" width="2.00" height="14.00" fill="#b34218"/>
+<rect x="479.04" y="193.00" width="2.00" height="14.00" fill="#b34218"/>
+<rect x="433.66" y="195.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="205.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+0.086</text>
+<text x="32.00" y="241.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy − Podium</text>
+<text x="250.00" y="241.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="690.34" y="234.00" width="106.02" height="4.00" fill="#007469"/>
+<rect x="689.34" y="229.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="795.36" y="229.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="729.37" y="231.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="241.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+1.455</text>
+<text x="32.00" y="277.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy − Podium</text>
+<text x="250.00" y="277.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="629.14" y="270.00" width="124.85" height="4.00" fill="#007469"/>
+<rect x="628.14" y="265.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="752.99" y="265.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="701.40" y="267.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="277.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+1.326</text>
+<text x="32.00" y="313.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Windbreak − Podium</text>
+<text x="250.00" y="313.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="561.15" y="306.00" width="209.44" height="4.00" fill="#007469"/>
+<rect x="560.15" y="301.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="769.58" y="301.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="649.94" y="303.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="313.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+1.088</text>
+<text x="32.00" y="349.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Windbreak − Podium</text>
+<text x="250.00" y="349.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="575.15" y="342.00" width="235.05" height="4.00" fill="#007469"/>
+<rect x="574.15" y="337.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="809.20" y="337.00" width="2.00" height="14.00" fill="#007469"/>
+<rect x="682.74" y="339.00" width="10.00" height="10.00" fill="#122d44"/>
+<text x="950.00" y="349.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">+1.240</text>
+<text x="32.00" y="395.00" fill="#122d44" font-size="15" font-weight="400" text-anchor="start">Omitting probe 25 at 45° reverses the canopy–windbreak order. The podium stays slower at the targets.</text>
+<rect x="32.00" y="417.00" width="926.00" height="1.00" fill="#c9d6dd"/>
+<text x="32.00" y="456.00" fill="#122d44" font-size="23" font-weight="700" text-anchor="start">Where does wind speed rise the most outside the target?</text>
+<text x="32.00" y="485.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">Largest local rise over the matched baseline across 62 probes, in m/s. Orange bars exceed the study limit.</text>
+<rect x="323.40" y="531.00" width="1.20" height="219.00" fill="#90a4ae"/>
+<text x="324.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<rect x="430.40" y="531.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="431.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">0.5</text>
+<rect x="537.40" y="531.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="538.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">1</text>
+<rect x="644.40" y="531.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="645.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">1.5</text>
+<rect x="751.40" y="531.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="752.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<rect x="858.40" y="531.00" width="1.20" height="219.00" fill="#d7e1e6"/>
+<text x="859.00" y="522.00" fill="#465f71" font-size="13" font-weight="400" text-anchor="middle">2.5</text>
+<text x="32.00" y="522.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="start">Layout</text>
+<text x="153.00" y="522.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="start">Probe</text>
+<text x="250.00" y="522.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="start">Flow</text>
+<text x="950.00" y="522.00" fill="#465f71" font-size="14" font-weight="700" text-anchor="end">Rise</text>
+<text x="32.00" y="554.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy</text>
+<text x="153.00" y="554.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">68</text>
+<text x="250.00" y="554.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="324.00" y="541.00" width="129.88" height="16.00" fill="#b34218"/>
+<text x="950.00" y="554.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">0.6069</text>
+<text x="32.00" y="590.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Canopy</text>
+<text x="153.00" y="590.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">48</text>
+<text x="250.00" y="590.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="324.00" y="577.00" width="81.24" height="16.00" fill="#007469"/>
+<text x="950.00" y="590.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">0.3796</text>
+<text x="32.00" y="626.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Windbreak</text>
+<text x="153.00" y="626.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">7</text>
+<text x="250.00" y="626.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="324.00" y="613.00" width="101.84" height="16.00" fill="#b34218"/>
+<text x="950.00" y="626.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">0.4759</text>
+<text x="32.00" y="662.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Windbreak</text>
+<text x="153.00" y="662.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">7</text>
+<text x="250.00" y="662.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="324.00" y="649.00" width="81.89" height="16.00" fill="#007469"/>
+<text x="950.00" y="662.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">0.3827</text>
+<text x="32.00" y="698.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Podium</text>
+<text x="153.00" y="698.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">58</text>
+<text x="250.00" y="698.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">22.5°</text>
+<rect x="324.00" y="685.00" width="534.97" height="16.00" fill="#b34218"/>
+<text x="950.00" y="698.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">2.4998</text>
+<text x="32.00" y="734.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="start">Podium</text>
+<text x="153.00" y="734.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">57</text>
+<text x="250.00" y="734.00" fill="#465f71" font-size="15" font-weight="400" text-anchor="start">45°</text>
+<rect x="324.00" y="721.00" width="413.37" height="16.00" fill="#b34218"/>
+<text x="950.00" y="734.00" fill="#122d44" font-size="15" font-weight="700" text-anchor="end">1.9316</text>
+<rect x="405.03" y="530.00" width="2.00" height="221.00" fill="#122d44"/>
+<text x="406.03" y="775.00" fill="#122d44" font-size="14" font-weight="700" text-anchor="middle">Limit 0.3833 m/s</text>
+</svg>

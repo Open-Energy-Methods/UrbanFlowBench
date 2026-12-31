@@ -87,3 +87,8 @@ jobs:
           python climate_report.py
           python climate_plot.py
           git diff --exit-code -- results/climate/
+      - name: Recompute uncertainty contrasts, ranking sensitivity and decision margins
+        run: |
+          python uncertainty_report.py
+          python uncertainty_plot.py
+          git diff --exit-code -- results/uncertainty/

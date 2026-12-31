@@ -17,7 +17,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
-**Current status.** [v0.7 complete](RESULTS_07.md). All three known distributions gave the expected results. Annual comfort estimates remain withheld. Proceed to v0.8 using the archived evidence.
+**Current status.** [v0.8 complete](RESULTS_08.md). Conditional rankings and remaining uncertainties are documented. Proceed to the v0.9 viewer and engineering report. Annual grades and design recommendations remain withheld.
 
 ## What counts as finished
 
@@ -36,7 +36,7 @@ Working days are planning caps, not elapsed-time promises. Stop each study at it
 | v0.5 | 4–6 days | [Complete](RESULTS_05.md). Three district angles and three empty controls, 198 thermistor readings, 33 split-fibre records and a separate VTK sampling check. |
 | v0.6 | 2–3 days | [Complete](RESULTS_06.md). Three interventions, two directions and matched baselines. All 396 paired changes and hotspot checks are archived. |
 | v0.7 | 3–4 days | [Complete](RESULTS_07.md). Joint speed and direction weighting verified on three synthetic climates. All 264 layout and probe pairs have incomplete directional coverage. |
-| v0.8 | 2–3 days | Separate mesh, closure, inflow, measurement and climate uncertainty. Record unquantified sources and assess whether any ranking survives. |
+| v0.8 | 2–3 days | [Complete](RESULTS_08.md). Separate mesh, closure, inflow, measurement and climate checks, 720 Case C omissions and paired layout rankings. |
 | v0.9 | 3–5 days | Interactive viewer and engineering report reading the same results. Show units, sample counts, failed checks and download links. |
 | v1.0 | 2–3 days | Clean-checkout replay, manuscript, release manifest, licence and attribution audit, tagged release and archival DOI. Verify public links before calling the release archived. |
 
