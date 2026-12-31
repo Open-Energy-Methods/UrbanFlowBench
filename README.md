@@ -2,7 +2,17 @@
 
 How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
 
-**v0.8 · Which comparisons hold up?** The podium gave the lowest mean wind speed at the target frontage even after dropping any one probe. It also produced the largest local speed increase elsewhere at both wind angles. No layout passed every check.
+## Explore the results · v0.9
+
+**[Download the interactive dashboard and PDF](https://github.com/Open-Energy-Methods/UrbanFlowBench/raw/refs/heads/main/docs/UrbanFlowBench-v0.9.zip)** · [Read the two-page report](docs/UrbanFlowBench-report.pdf) · [Text version](docs/ENGINEERING_REPORT.md) · [Rebuild and verify](docs/RESULTS_09.md)
+
+Extract the ZIP and open **UrbanFlowBench.html** in a browser. No installation, server or internet connection is needed for the maps, CSV exports or report. The source links open GitHub.
+
+Start with the podium at 22.5°. At probe 58, speed rose from 0.473 to 2.973 m/s while the mean at the four frontage probes fell 28.8%. Switch to the canopy or windbreak to compare the same point. All 16 views include a probe table, units and the relevant failed checks.
+
+## Which comparisons hold up?
+
+**v0.8 · Sensitivity checks.** The podium gave the lowest mean wind speed at the target frontage even after dropping any one probe. It also produced the largest local speed increase elsewhere at both wind angles. No layout passed every check.
 
 [Robustness results](docs/RESULTS_08.md) · [Retrospective protocol](docs/PROTOCOL_08.md) · [Reproduction](docs/RESULTS_08.md#reproduce-the-results) · [Roadmap to v1.0](docs/PLAN.md)
 
@@ -10,7 +20,7 @@ How well does a steady RANS baseline studied on an isolated building reproduce p
 
 In Case C both taller-centre CFD wins survived every single-location omission. One equal-height comparison changed sign. The [Case A ranking](results/uncertainty/case_a_ranks.csv) changed by region. These findings support specific comparisons only.
 
-**Next is v0.9.** Build the interactive viewer and engineering report using the archived results.
+**Next is v1.0.** The [release checklist](docs/PLAN.md) covers the manuscript, reproducibility, attribution, tagged release and archival DOI.
 
 ## Wind climate and comfort
 
@@ -113,6 +123,7 @@ python climate_report.py
 python climate_plot.py
 python uncertainty_report.py
 python uncertainty_plot.py
+python viewer.py
 ~~~
 
 The tests verify the seven CSVs against Zenodo checksums, audit coverage, and recompute the drift results from archived samples. Run `python audit.py` to recreate the Case A note's data and map. Run `python compare.py` to rebuild the drift plot. CI runs these offline checks. The [Linux instructions](docs/REPRODUCE_021.md) cover a single reference replay with hardware logging and the six v0.2.1 CFD runs.

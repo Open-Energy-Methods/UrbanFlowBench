@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from statistics import mean
+from zipfile import ZipFile
 
 from viewer import MANIFEST, PUBLIC, build, load, prepare
 
@@ -103,3 +104,11 @@ class ViewerTests(unittest.TestCase):
                 MANIFEST["commit"],
             ]:
                 self.assertIn(item, report)
+
+    def test_published_bundle_matches_reviewed_files(self):
+        with ZipFile(PUBLIC / "UrbanFlowBench-v0.9.zip") as bundle:
+            expected = ["UrbanFlowBench.html", "UrbanFlowBench-report.pdf"]
+            self.assertEqual(bundle.namelist(), expected)
+            for name in expected:
+                self.assertEqual(bundle.read(name), (PUBLIC / name).read_bytes())
+            self.assertTrue(bundle.read(expected[1]).startswith(b"%PDF-"))

@@ -17,7 +17,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
-**Current status.** [v0.8 complete](RESULTS_08.md). Conditional rankings and remaining uncertainties are documented. Proceed to the v0.9 viewer and engineering report. Annual grades and design recommendations remain withheld.
+**Current status.** [v0.9 complete](RESULTS_09.md). The offline explorer and engineering report share the archived evidence. Proceed to v1.0 release preparation. Annual grades and design recommendations remain withheld.
 
 ## What counts as finished
 
@@ -37,7 +37,7 @@ Working days are planning caps, not elapsed-time promises. Stop each study at it
 | v0.6 | 2–3 days | [Complete](RESULTS_06.md). Three interventions, two directions and matched baselines. All 396 paired changes and hotspot checks are archived. |
 | v0.7 | 3–4 days | [Complete](RESULTS_07.md). Joint speed and direction weighting verified on three synthetic climates. All 264 layout and probe pairs have incomplete directional coverage. |
 | v0.8 | 2–3 days | [Complete](RESULTS_08.md). Separate mesh, closure, inflow, measurement and climate checks, 720 Case C omissions and paired layout rankings. |
-| v0.9 | 3–5 days | Interactive viewer and engineering report reading the same results. Show units, sample counts, failed checks and download links. |
+| v0.9 | 3–5 days | [Complete](RESULTS_09.md). Sixteen offline views, probe CSV downloads, shared engineering report, browser checks and printable PDF. |
 | v1.0 | 2–3 days | Clean-checkout replay, manuscript, release manifest, licence and attribution audit, tagged release and archival DOI. Verify public links before calling the release archived. |
 
 Only a correctness or reproducibility defect reopens a closed analysis. Keep the original result, document the correction and version the replacement. Case E, buoyancy, facade pressure, ventilation, solar and thermal work stay outside v1.0.
