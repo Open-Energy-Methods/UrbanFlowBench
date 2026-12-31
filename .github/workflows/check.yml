@@ -114,3 +114,57 @@ jobs:
           path: ${{ runner.temp }}/preview
           retention-days: 7
           if-no-files-found: warn
+  publish-v1:
+    name: Publish reviewed v1.0.0 after both checks
+    if: >-
+      github.event_name == 'push' &&
+      github.repository == 'Open-Energy-Methods/UrbanFlowBench' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.before == '8401f9e955b7dd9cc4534b2142c15fa5843f724a' &&
+      github.event.head_commit.message == 'Publish UrbanFlowBench v1.0.0'
+    needs: [audit, viewer]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify the full release archive and repeat its tests
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/assets"
+          python release/check.py --zip "$RUNNER_TEMP/assets/UrbanFlowBench-v1.0.0.zip"
+          cp paper/UrbanFlowBench-v1.0.0.pdf docs/UrbanFlowBench-v0.9.zip "$RUNNER_TEMP/assets/"
+          cd "$RUNNER_TEMP/assets"
+          sha256sum *.zip *.pdf > SHA256SUMS
+          unzip -q UrbanFlowBench-v1.0.0.zip -d "$RUNNER_TEMP/extracted"
+          cd "$RUNNER_TEMP/extracted/UrbanFlowBench-v1.0.0"
+          python release/check.py
+          python -m unittest discover -s tests
+      - name: Create the tag and release without replacing an existing version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          test -z "$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v1.0.0" --jq '.[] | select(.ref == "refs/tags/v1.0.0") | .ref')"
+          gh release create v1.0.0 "$RUNNER_TEMP"/assets/* \
+            --target "$GITHUB_SHA" --title "UrbanFlowBench v1.0.0" \
+            --notes-file release/NOTES.md
+      - name: Confirm public release, version and asset checksums
+        run: |
+          set -euo pipefail
+          base="https://github.com/$GITHUB_REPOSITORY/releases"
+          curl -fsSL --retry 4 --retry-all-errors "$base/tag/v1.0.0" -o /dev/null
+          mkdir "$RUNNER_TEMP/public"
+          cd "$RUNNER_TEMP/public"
+          for file in SHA256SUMS UrbanFlowBench-v1.0.0.pdf UrbanFlowBench-v1.0.0.zip UrbanFlowBench-v0.9.zip; do
+            curl -fsSL --retry 4 --retry-all-errors "$base/download/v1.0.0/$file" -o "$file"
+          done
+          cmp SHA256SUMS "$RUNNER_TEMP/assets/SHA256SUMS"
+          sha256sum --check SHA256SUMS

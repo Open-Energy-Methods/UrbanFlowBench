@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 480 176" font-family="Liberation Sans,Arial,sans-serif"><title>Figure 3. Advantage of CFD over zero change. Dots show all 120 points. Horizontal ranges span the 120 single-location omissions per case. The failed D run at 0° is retained in Table 2 only. The inset expands the close comparison at 22.5°.</title><rect width="480" height="176" fill="white"/>
+<text x="4.00" y="11.00" font-size="9" fill="#18354b" font-weight="700" text-anchor="start">Centre · wind</text>
+<text x="282.00" y="11.00" font-size="9" fill="#18354b" font-weight="700" text-anchor="middle">Mean advantage of CFD, G (m/s)</text>
+<path d="M100.50 18.00L100.50 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="100.50" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">-0.05</text>
+<path d="M151.00 18.00L151.00 114.00" stroke="#506778" stroke-width="0.7"/>
+<text x="151.00" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0</text>
+<path d="M201.50 18.00L201.50 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="201.50" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.05</text>
+<path d="M252.00 18.00L252.00 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="252.00" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M302.50 18.00L302.50 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="302.50" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.15</text>
+<path d="M353.00 18.00L353.00 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="353.00" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M403.50 18.00L403.50 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="403.50" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.25</text>
+<path d="M454.00 18.00L454.00 114.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="454.00" y="125.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.3</text>
+<text x="4.00" y="30.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="start">D · 22.5°</text>
+<path d="M135.44 27.00L157.30 27.00" stroke="#b8481c" stroke-width="1.7"/>
+<path d="M135.44 23.00L135.44 31.00" stroke="#b8481c" stroke-width="1.2"/>
+<path d="M157.30 23.00L157.30 31.00" stroke="#b8481c" stroke-width="1.2"/>
+<circle cx="144.78" cy="27.00" r="3.1" fill="#b8481c"/>
+<text x="4.00" y="49.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="start">D · 45°</text>
+<path d="M94.42 46.00L116.24 46.00" stroke="#b8481c" stroke-width="1.7"/>
+<path d="M94.42 42.00L94.42 50.00" stroke="#b8481c" stroke-width="1.2"/>
+<path d="M116.24 42.00L116.24 50.00" stroke="#b8481c" stroke-width="1.2"/>
+<circle cx="107.32" cy="46.00" r="3.1" fill="#b8481c"/>
+<text x="4.00" y="68.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="start">2D · 0°</text>
+<path d="M99.21 65.00L120.51 65.00" stroke="#b8481c" stroke-width="1.7"/>
+<path d="M99.21 61.00L99.21 69.00" stroke="#b8481c" stroke-width="1.2"/>
+<path d="M120.51 61.00L120.51 69.00" stroke="#b8481c" stroke-width="1.2"/>
+<circle cx="111.52" cy="65.00" r="3.1" fill="#b8481c"/>
+<text x="4.00" y="87.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="start">2D · 22.5°</text>
+<path d="M403.13 84.00L430.41 84.00" stroke="#00766b" stroke-width="1.7"/>
+<path d="M403.13 80.00L403.13 88.00" stroke="#00766b" stroke-width="1.2"/>
+<path d="M430.41 80.00L430.41 88.00" stroke="#00766b" stroke-width="1.2"/>
+<circle cx="417.96" cy="84.00" r="3.1" fill="#00766b"/>
+<text x="4.00" y="106.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="start">2D · 45°</text>
+<path d="M408.66 103.00L440.61 103.00" stroke="#00766b" stroke-width="1.7"/>
+<path d="M408.66 99.00L408.66 107.00" stroke="#00766b" stroke-width="1.2"/>
+<path d="M440.61 99.00L440.61 107.00" stroke="#00766b" stroke-width="1.2"/>
+<circle cx="424.96" cy="103.00" r="3.1" fill="#00766b"/>
+<rect x="0.00" y="135.00" width="480.00" height="38.00" fill="#eff4f5"/>
+<text x="7.00" y="150.00" font-size="9" fill="#18354b" font-weight="700" text-anchor="start">D · 22.5° enlarged</text>
+<text x="7.00" y="163.00" font-size="8" fill="#506778" font-weight="400" text-anchor="start">Omission range crosses zero</text>
+<path d="M157.00 140.00L157.00 155.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="157.00" y="166.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">-0.02</text>
+<path d="M259.00 140.00L259.00 155.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="259.00" y="166.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">-0.01</text>
+<path d="M361.00 140.00L361.00 155.00" stroke="#506778" stroke-width="0.7"/>
+<text x="361.00" y="166.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0</text>
+<path d="M463.00 140.00L463.00 155.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="463.00" y="166.00" font-size="8" fill="#18354b" font-weight="400" text-anchor="middle">0.01</text>
+<path d="M203.89 148.00L424.61 148.00" stroke="#b8481c" stroke-width="1.7"/>
+<path d="M203.89 144.00L203.89 152.00" stroke="#b8481c" stroke-width="1.2"/>
+<path d="M424.61 144.00L424.61 152.00" stroke="#b8481c" stroke-width="1.2"/>
+<circle cx="298.21" cy="148.00" r="3.1" fill="#b8481c"/>
+</svg>

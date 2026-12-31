@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 480 182" font-family="Liberation Sans,Arial,sans-serif"><title>Figure 2. Streamwise velocity on the wake centreline at z = 10 mm. Symbols mark sampled locations. The rear face lies at x = 40 mm. Lines connect samples and do not locate the point of wall reattachment.</title><rect width="480" height="182" fill="white"/>
+<text x="4.00" y="11.00" font-size="9" fill="#18354b" font-weight="700" text-anchor="start">U (m/s)</text>
+<path d="M41.00 143.00L465.00 143.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="146.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">-1.5</text>
+<path d="M41.00 124.00L465.00 124.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="127.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">-1</text>
+<path d="M41.00 105.00L465.00 105.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="108.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">-0.5</text>
+<path d="M41.00 86.00L465.00 86.00" stroke="#506778" stroke-width="0.7"/>
+<text x="33.00" y="89.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">0</text>
+<path d="M41.00 67.00L465.00 67.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="70.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">0.5</text>
+<path d="M41.00 48.00L465.00 48.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="51.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">1</text>
+<path d="M41.00 29.00L465.00 29.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<text x="33.00" y="32.00" font-size="8" fill="#506778" font-weight="400" text-anchor="end">1.5</text>
+<text x="51.00" y="161.00" font-size="8.5" fill="#18354b" font-weight="400" text-anchor="middle">60</text>
+<text x="131.40" y="161.00" font-size="8.5" fill="#18354b" font-weight="400" text-anchor="middle">100</text>
+<text x="252.00" y="161.00" font-size="8.5" fill="#18354b" font-weight="400" text-anchor="middle">160</text>
+<text x="453.00" y="161.00" font-size="8.5" fill="#18354b" font-weight="400" text-anchor="middle">260</text>
+<text x="248.00" y="177.00" font-size="9" fill="#18354b" font-weight="400" text-anchor="middle">Distance from building centre along +x (mm)</text>
+<path d="M91.00 8.00L105.00 8.00" stroke="#18354b" stroke-width="1.8"/>
+<text x="111.00" y="11.00" font-size="9" fill="#18354b" font-weight="700" text-anchor="start">Tunnel</text>
+<circle cx="51.00" cy="110.76" r="3.2" fill="#18354b"/>
+<path d="M51.00 110.76L131.40 112.41" stroke="#18354b" stroke-width="1.65"/>
+<circle cx="131.40" cy="112.41" r="3.2" fill="#18354b"/>
+<path d="M131.40 112.41L252.00 77.49" stroke="#18354b" stroke-width="1.65"/>
+<circle cx="252.00" cy="77.49" r="3.2" fill="#18354b"/>
+<path d="M252.00 77.49L453.00 33.31" stroke="#18354b" stroke-width="1.65"/>
+<circle cx="453.00" cy="33.31" r="3.2" fill="#18354b"/>
+<path d="M184.00 8.00L198.00 8.00" stroke="#00766b" stroke-width="1.8"/>
+<text x="204.00" y="11.00" font-size="9" fill="#00766b" font-weight="700" text-anchor="start">Measured inlet</text>
+<circle cx="51.00" cy="119.49" r="3.2" fill="#00766b"/>
+<path d="M51.00 119.49L131.40 143.96" stroke="#00766b" stroke-width="1.65"/>
+<circle cx="131.40" cy="143.96" r="3.2" fill="#00766b"/>
+<path d="M131.40 143.96L252.00 133.27" stroke="#00766b" stroke-width="1.65"/>
+<circle cx="252.00" cy="133.27" r="3.2" fill="#00766b"/>
+<path d="M252.00 133.27L453.00 94.89" stroke="#00766b" stroke-width="1.65"/>
+<circle cx="453.00" cy="94.89" r="3.2" fill="#00766b"/>
+<path d="M324.00 8.00L338.00 8.00" stroke="#b8481c" stroke-width="1.8"/>
+<text x="344.00" y="11.00" font-size="9" fill="#b8481c" font-weight="700" text-anchor="start">Equilibrium inlet</text>
+<circle cx="51.00" cy="117.17" r="3.2" fill="#b8481c"/>
+<path d="M51.00 117.17L131.40 144.28" stroke="#b8481c" stroke-width="1.65"/>
+<circle cx="131.40" cy="144.28" r="3.2" fill="#b8481c"/>
+<path d="M131.40 144.28L252.00 140.26" stroke="#b8481c" stroke-width="1.65"/>
+<circle cx="252.00" cy="140.26" r="3.2" fill="#b8481c"/>
+<path d="M252.00 140.26L453.00 105.97" stroke="#b8481c" stroke-width="1.65"/>
+<circle cx="453.00" cy="105.97" r="3.2" fill="#b8481c"/>
+</svg>

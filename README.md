@@ -1,6 +1,12 @@
 # UrbanFlowBench
 
-How well does a steady RANS baseline studied on an isolated building reproduce pedestrian wind speeds among neighbouring buildings?
+## When does steady RANS improve on a no-change prediction of pedestrian wind?
+
+**[Read the research paper · PDF](paper/UrbanFlowBench-v1.0.0.pdf)** · [Manuscript with figures](paper/manuscript.md) · [Release and downloads](https://github.com/Open-Energy-Methods/UrbanFlowBench/releases/tag/v1.0.0) · [Reproduce the study](release/README.md)
+
+UrbanFlowBench compares steady CFD with three AIJ wind-tunnel datasets. In the nine-position building array the model beat a prediction of zero change in **two of six** comparisons. Both involved the double-height centre at oblique angles. Mean absolute error fell by 41.1% at 22.5° and 41.4% at 45°. One of the other four runs failed numerical checks.
+
+The eight-page working paper is the main v1.0.0 report. It presents the methods, results, discussion, limitations and references. The incident-flow tests remain unsuccessful, so the comparisons are exploratory. [Cite the software](CITATION.cff) and [credit the original data](release/ATTRIBUTION.md).
 
 ## Explore the results · v0.9
 
@@ -20,7 +26,7 @@ Start with the podium at 22.5°. At probe 58, speed rose from 0.473 to 2.973 m/s
 
 In Case C both taller-centre CFD wins survived every single-location omission. One equal-height comparison changed sign. The [Case A ranking](results/uncertainty/case_a_ranks.csv) changed by region. These findings support specific comparisons only.
 
-**Next is v1.0.** The [release checklist](docs/PLAN.md) covers the manuscript, reproducibility, attribution, tagged release and archival DOI.
+The [release guide](release/README.md) connects each figure and table to its inputs. The [study plan](docs/PLAN.md) records the stopping rules.
 
 ## Wind climate and comfort
 

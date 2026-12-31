@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this software version and credit the original AIJ datasets for any reused measurements. See release/ATTRIBUTION.md for the separate terms."
+title: "UrbanFlowBench: pedestrian wind comparisons across AIJ Cases A, C and D"
+authors:
+  - family-names: Sivaprasadan
+    given-names: Abhijith
+version: "1.0.0"
+date-released: 2026-12-31
+repository-code: "https://github.com/Open-Energy-Methods/UrbanFlowBench"
+url: "https://github.com/Open-Energy-Methods/UrbanFlowBench/releases/tag/v1.0.0"
+license: MIT
+abstract: >-
+  UrbanFlowBench compares steady RANS predictions of pedestrian wind with
+  wind-tunnel observations. The package includes an independent working paper,
+  reproducible scoring, archived probes and a portable viewer. The software
+  licence applies to original code. Measurements and derived observation
+  summaries retain their CC BY 4.0 terms. No site or safety rating is provided.
+keywords:
+  - computational fluid dynamics
+  - pedestrian wind
+  - OpenFOAM
+  - wind tunnel
+  - benchmarking

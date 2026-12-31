@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 480 148" font-family="Liberation Sans,Arial,sans-serif"><title>Figure 1. Model plans in their respective coordinate frames. Dark footprints identify the isolated building, the variable centre and the district tower. The district view is cropped around the tower. Length scales differ between panels.</title><rect width="480" height="148" fill="white"/>
+<text x="77.00" y="11.00" font-size="10" fill="#18354b" font-weight="700" text-anchor="middle">A   Isolated prism</text>
+<text x="77.00" y="141.00" font-size="8.5" fill="#506778" font-weight="400" text-anchor="middle">80 mm wide</text>
+<text x="240.00" y="11.00" font-size="10" fill="#18354b" font-weight="700" text-anchor="middle">C   Array</text>
+<text x="240.00" y="141.00" font-size="8.5" fill="#506778" font-weight="400" text-anchor="middle">200 mm cubes</text>
+<text x="403.00" y="11.00" font-size="10" fill="#18354b" font-weight="700" text-anchor="middle">D   District</text>
+<text x="403.00" y="141.00" font-size="8.5" fill="#506778" font-weight="400" text-anchor="middle">62.5 mm tower width</text>
+<rect x="57.00" y="49.00" width="40.00" height="40.00" fill="#18354b"/>
+<rect x="190.00" y="19.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="190.00" y="59.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="190.00" y="99.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="230.00" y="19.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="230.00" y="59.00" width="20.00" height="20.00" fill="#18354b"/>
+<rect x="230.00" y="99.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="270.00" y="19.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="270.00" y="59.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="270.00" y="99.00" width="20.00" height="20.00" fill="#d8e3e7"/>
+<rect x="340.31" y="91.12" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="340.31" y="54.25" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="340.31" y="17.38" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="384.56" y="91.12" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="384.56" y="17.38" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="390.09" y="59.78" width="18.44" height="18.44" fill="#18354b"/>
+<rect x="436.19" y="91.12" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="436.19" y="54.25" width="29.50" height="29.50" fill="#d8e3e7"/>
+<rect x="436.19" y="17.38" width="29.50" height="29.50" fill="#d8e3e7"/>
+<path d="M155.00 3.00L155.00 144.00" stroke="#d8e3e7" stroke-width="0.7"/>
+<path d="M325.00 3.00L325.00 144.00" stroke="#d8e3e7" stroke-width="0.7"/>
+</svg>

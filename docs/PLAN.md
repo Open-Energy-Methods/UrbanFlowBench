@@ -17,7 +17,7 @@ This is the working roadmap for the repository. Plan versions and software miles
 | v0.3.7 | Verify neutral-layer source and wall consistency, then check transfer to stress18. | [Seven solves complete](RESULTS_037.md). The local wall correction passed its checks. No inlet qualified. |
 | v0.3.8 | Close Case A and freeze the exploratory comparison before any Case C solve or scoring. | [Method frozen](PROTOCOL_04.md) |
 
-**Current status.** [v0.9 complete](RESULTS_09.md). The offline explorer and engineering report share the archived evidence. Proceed to v1.0 release preparation. Annual grades and design recommendations remain withheld.
+**Current status.** [v1.0.0 release package](../release/README.md). The research manuscript, offline replay, manifest and attribution audit use the v0.9 evidence. The [GitHub release](https://github.com/Open-Energy-Methods/UrbanFlowBench/releases/tag/v1.0.0) and a verified archival DOI are separate milestones. No project DOI is asserted in this snapshot. Annual grades and design recommendations remain withheld.
 
 ## What counts as finished
 
